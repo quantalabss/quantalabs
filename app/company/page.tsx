@@ -23,7 +23,7 @@ export default function AboutUsPage() {
             QuantaLabs <br/><span className="text-gray-400">Private Limited.</span>
           </h1>
           <p className="mt-8 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
-            We are a deep tech engineering lab securing critical infrastructure with post-quantum cryptography and building the execution layer for the autonomous AI economy.
+            We are a frontier cryptography research and engineering laboratory securing critical infrastructure with post-quantum standards, consensus verification, and mathematical protocol assurance.
           </p>
         </div>
 
@@ -48,10 +48,11 @@ export default function AboutUsPage() {
                   Focus Areas
                 </h3>
                 <ul className="text-sm font-medium text-gray-600 space-y-2">
-                  <li>Enterprise AI Integration</li>
-                  <li>AI Autonomous Agents</li>
-                  <li>NIST FIPS 203/204/205</li>
-                  <li>Sovereign Blockchain</li>
+                  <li>Post-Quantum Cryptography (FIPS 203/204)</li>
+                  <li>Cryptographic Agility &amp; Migration</li>
+                  <li>Consensus &amp; State Machine Audits</li>
+                  <li>Formal Verification (Lean4 &amp; Coq)</li>
+                  <li>Zero-Knowledge Proofs &amp; FHE</li>
                 </ul>
               </div>
               <div className="relative z-10">
@@ -75,23 +76,23 @@ export default function AboutUsPage() {
                 Every RSA and ECC system in production today is on borrowed time. As adversaries harvest encrypted data now to decrypt later, organizations face an urgent need to transition to quantum-resistant architectures. QuantaLabs was founded to build this sovereign infrastructure.
               </p>
               <p className="mb-6">
-                Through <strong>QuantaCipher</strong>, we provide a zero-trust PQC encryption API built on ML-KEM (Kyber-1024), the NIST standardized lattice cryptography. Currently live and independently audited, it enables telecom operators, BFSI institutions, and critical infrastructure to achieve quantum compliance with just four lines of code.
+                Through <strong>QuantaCipher</strong>, we provide automated PQC migration, continuous CBOM discovery, and zero-trust encryption built on NIST FIPS 203/204 (ML-KEM and ML-DSA). Currently live and independently audited, it enables telecom operators, BFSI institutions, and critical cloud backbones to achieve quantum compliance with zero operational downtime.
               </p>
 
               <h2 className="text-2xl font-display font-medium text-[#141413] mt-12 mb-6">
-                Securing the Autonomous AI Economy
+                Consensus Audits &amp; Mathematical Protocol Assurance
               </h2>
               <p className="mb-6">
-                As the internet transitions into a Machine-to-Machine (M2M) economy, AI agents must coordinate, transact, and execute logic with deterministic finality. However, the infrastructure they rely on was built for classical threats, making this gap a real risk to autonomous systems.
+                Distributed networks, cross-chain communication, and sovereign state machines fail not because of simple syntax bugs, but due to subtle mathematical flaws in consensus transitions, incentive models, and cryptographic assumptions.
               </p>
               <p className="mb-6">
-                Enter <strong>QuantaChain</strong>, a quantum-safe execution layer built specifically for the AI agent economy. Securing transactions with Falcon-512 lattice signatures, it provides autonomous agents with protocol-native primitives for escrow, identity, bidding, and payments. Our testnet is currently live, finalizing over 160K+ blocks across a decentralized network.
+                Through <strong>NULLBYTE</strong> and <strong>QuantaChain</strong>, we conduct exhaustive state-space fuzzing, formal invariant verification in Lean4 and Coq, and post-quantum execution upgrades. We verify that distributed protocols remain resilient against Byzantine faults, adaptive reorg attacks, and harvest-now-decrypt-later vectors.
               </p>
 
               <blockquote className="border-l-4 border-[#C04A2B] pl-6 my-10 py-4 italic text-lg text-[#141413] bg-white border border-y-gray-200 border-r-gray-200 shadow-sm relative overflow-hidden group">
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
                 <div className="relative z-10 p-4">
-                  &quot;We do not build speculative cryptography. We build the deterministic, mathematically verified infrastructure necessary for machines to trust each other.&quot;
+                  &quot;We do not build speculative cryptography. We build the deterministic, mathematically verified infrastructure necessary for sovereign systems to trust each other.&quot;
                 </div>
               </blockquote>
 
@@ -99,7 +100,7 @@ export default function AboutUsPage() {
                 The QuantaLabs Difference
               </h2>
               <p className="mb-6">
-                As a DPIIT-recognized deep tech startup, we sit at the intersection of advanced cryptography and applied AI engineering. Whether we are migrating your telecom API gateways to quantum-safe tunneling or orchestrating zero-knowledge agent networks on QuantaChain, we don&apos;t just write reports; we deploy sovereign, production-ready code.
+                As a DPIIT-recognized deep tech startup, we sit at the frontier of theoretical mathematics and battle-tested systems engineering. Whether we are migrating carrier-grade 5G telecom backbones to quantum-safe tunneling via QuantaCipher, proving protocol invariance with NULLBYTE, or designing post-quantum consensus layers, we don&apos;t just write reports; we deliver verifiable, production-hardened code.
               </p>
             </article>
           </div>

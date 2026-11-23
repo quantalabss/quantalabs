@@ -10,21 +10,21 @@ const staticAsciiArt = (() => {
   const cols = 64;
   let art = "";
   const chars = [" ", ".", ":", "-", "=", "+", "*", "#", "%", "@"];
-  
+
   for (let y = 0; y < rows; y++) {
     for (let x = 0; x < cols; x++) {
       const nx = x * 0.12;
       const ny = y * 0.18;
-      
+
       const wave1 = Math.sin(nx + ny);
       const wave2 = Math.cos(nx * 0.5 - ny);
       const wave3 = Math.sin(x * 0.05);
-      
+
       const value = (wave1 + wave2 + wave3) / 3;
-      
+
       const normalized = Math.floor(((value + 1) / 2) * (chars.length - 1));
       const charIndex = Math.max(0, Math.min(chars.length - 1, normalized));
-      
+
       art += chars[charIndex];
     }
     art += "\n";
@@ -106,7 +106,7 @@ export default function Hero() {
             </div>
 
             <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed font-normal max-w-2xl mb-10">
-              Quantalabs is a frontier <strong className="text-[#141413] font-semibold">Research-to-Product (R2P) deep-tech lab</strong>. Our core edge is closing the gap between fundamental scientific breakthroughs and real-world industrial deployment — taking cutting-edge research across <strong className="text-[#141413] font-semibold">post-quantum cryptography</strong>, <strong className="text-[#141413] font-semibold">autonomous AI agent execution</strong>, and <strong className="text-[#141413] font-semibold">atomistic materials discovery</strong> straight from the lab into scalable production-grade products and physical technologies.
+              Quantalabs is a frontier <strong className="text-[#141413] font-semibold">Research-to-Product (R2P) deep-tech lab</strong> specializing in sovereign cryptographic engineering. Our core edge is closing the gap between mathematical breakthroughs and mission-critical deployment - taking cutting-edge research across <strong className="text-[#141413] font-semibold">post-quantum lattice cryptography (PQC)</strong>, <strong className="text-[#141413] font-semibold">distributed consensus verification</strong>, and <strong className="text-[#141413] font-semibold">zero-knowledge &amp; homomorphic systems (ZKP/FHE)</strong> straight from the lab into scalable production infrastructure.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
@@ -114,7 +114,7 @@ export default function Hero() {
                 href="/contact"
                 className="group flex items-center justify-center gap-2 px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-all shadow-md"
               >
-                <span>Automate Now</span>
+                <span>Consult Cryptographers</span>
                 <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
               <Link
@@ -131,7 +131,7 @@ export default function Hero() {
             <div className="w-full max-w-lg aspect-[4/3] bg-[#141413] border border-[#C04A2B] shadow-md p-5 sm:p-6 relative overflow-hidden group transition-colors flex items-center justify-center">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
               <div className="absolute top-0 right-0 w-1.5 h-full bg-[#C04A2B]"></div>
-              
+
               <div className="relative z-10 overflow-hidden w-full h-full flex items-center justify-center bg-transparent">
                 <AsciiWaveArt />
               </div>

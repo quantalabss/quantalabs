@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#141413"/>
+  <rect x="18" y="24" width="28" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="54" y="24" width="28" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="18" y="38" width="40" height="8" rx="2" fill="#C04A2B"/>
+  <rect x="66" y="38" width="16" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="18" y="52" width="20" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="46" y="52" width="36" height="8" rx="2" fill="#C04A2B"/>
+  <text x="50" y="80" text-anchor="middle" font-size="16" font-weight="900" font-family="monospace" fill="#FFFFFF" letter-spacing="2">NIST</text>
+</svg>

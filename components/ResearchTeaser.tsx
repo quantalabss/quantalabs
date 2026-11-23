@@ -44,7 +44,7 @@ export default function ResearchTeaser() {
           </div>
           <h2 className="text-[2.5rem] md:text-[3.5rem] font-display font-medium tracking-tight leading-[1.1] text-[#141413] max-w-2xl">
             Advancing the frontier of <br className="hidden sm:block" />
-            AI & Post-Quantum Cryptography research.
+            Post-Quantum Cryptography &amp; Mathematical Protocol research.
           </h2>
         </div>
 

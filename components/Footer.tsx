@@ -56,7 +56,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-[10px] text-gray-500 font-mono leading-loose tracking-widest uppercase max-w-sm mb-8">
-              Building infrastructure for autonomous AI and quantum-safe enterprises.
+              Sovereign post-quantum cryptographic infrastructure, mathematical protocol assurance, and verifiable compute.
             </p>
 
             <div className="flex flex-col mb-8 gap-5">
@@ -107,25 +107,25 @@ export default function Footer() {
               <li>
                 <Link href="https://quantacipher.com" target="_blank" rel="noopener noreferrer" className="block group">
                   <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">QuantaCipher</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Enterprise PQC tunneling & encryption.</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Enterprise PQC tunneling, CBOM discovery & agility.</div>
                 </Link>
               </li>
               <li>
                 <Link href="https://quantachain.org" target="_blank" rel="noopener noreferrer" className="block group">
                   <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">QuantaChain</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">PQC blockchain for autonomous agents & M2M AI economy.</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Post-quantum state machine & consensus layer.</div>
                 </Link>
               </li>
               <li>
-                <Link href="https://ornyx.xyz" target="_blank" rel="noopener noreferrer" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">Ornyx</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Decentralized AI Agent marketplace.</div>
+                <Link href="/services/nullbyte" className="block group">
+                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">NULLBYTE Suite</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Formal verification, fuzzing harnesses & audits.</div>
                 </Link>
               </li>
               <li>
-                <Link href="https://www.ionze.xyz" target="_blank" rel="noopener noreferrer" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">IONZE</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">AI for sodium-ion hard carbon materials discovery.</div>
+                <Link href="/research" className="block group">
+                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">ZKP & FHE Foundry</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Hardware-accelerated privacy & verifiable computation.</div>
                 </Link>
               </li>
             </ul>
@@ -136,9 +136,15 @@ export default function Footer() {
             <h4 className="text-[10px] uppercase font-mono tracking-[0.2em] text-gray-400 mb-6 font-medium">Company</h4>
             <ul className="space-y-6">
               <li>
-                <Link href="/services" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">Engineering Services</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">AI & Cryptography implementations.</div>
+                <Link href="/services/pqc-migration" className="block group">
+                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">PQC Migration (QuantaCipher)</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Turnkey NIST FIPS 203/204 transition.</div>
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/nullbyte" className="block group">
+                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">NULLBYTE Security (nullbyte.xyz)</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Consensus audits & formal invariance.</div>
                 </Link>
               </li>
               <li>

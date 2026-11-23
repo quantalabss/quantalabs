@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Menu, X, ChevronDown, ArrowUpRight } from "lucide-react";
+import { Menu, X, ChevronDown, ArrowUpRight, ArrowRight } from "lucide-react";
 
 // Dropdown item interface
 interface DropdownItem {
@@ -21,27 +21,31 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   {
     name: "Products",
-    href: "/products",
+    href: "/#products",
     dropdown: [
       {
         title: "QuantaCipher",
-        description: "Zero-trust enterprise Kyber SDK",
+        description: "Zero-trust enterprise Kyber & Dilithium engine",
         href: "https://quantacipher.com",
+        badge: "quantacipher.com",
       },
       {
         title: "QuantaChain",
-        description: "PQC execution layer for AI agents",
+        description: "PQC execution layer for cryptographic state machines",
         href: "https://quantachain.org",
+        badge: "quantachain.org",
       },
       {
-        title: "Ornyx",
-        description: "Decentralized AI Agent marketplace",
-        href: "https://ornyx.xyz",
+        title: "NULLBYTE",
+        description: "Mathematical protocol audits & attack harnesses",
+        href: "/services/nullbyte",
+        badge: "nullbyte.xyz",
       },
       {
-        title: "IONZE",
-        description: "AI platform for battery materials discovery",
-        href: "https://www.ionze.xyz",
+        title: "ZKP & FHE Foundry",
+        description: "Hardware-accelerated privacy & verifiable compute",
+        href: "/research",
+        badge: "active r&d",
       },
     ],
   },
@@ -50,14 +54,16 @@ const NAV_ITEMS: NavItem[] = [
     href: "/services",
     dropdown: [
       {
-        title: "PQC Migrations",
-        description: "Protocol cryptographic upgrades",
-        href: "/services#pqc-migrations",
+        title: "PQC Migration",
+        description: "Turnkey FIPS 203/204 transition via QuantaCipher",
+        href: "/services/pqc-migration",
+        badge: "quantacipher.com",
       },
       {
-        title: "AI Engineering",
-        description: "Autonomous LLM agent frameworks",
-        href: "/services#ai-engineering",
+        title: "NULLBYTE Security",
+        description: "Mathematical protocol audits & consensus verification",
+        href: "/services/nullbyte",
+        badge: "nullbyte.xyz",
       },
     ],
   },
@@ -202,13 +208,15 @@ export default function Navbar() {
                         <Link
                           key={dropdownItem.title}
                           href={dropdownItem.href}
+                          target={dropdownItem.href.startsWith("http") ? "_blank" : undefined}
+                          rel={dropdownItem.href.startsWith("http") ? "noopener noreferrer" : undefined}
                           className="block p-5 bg-white border-l-2 border-transparent hover:border-[#C04A2B] hover:bg-[#FAF9F5] border-b border-gray-100 last:border-b-0 transition-all group/item"
                         >
                           <div className="text-sm font-display font-medium text-black transition-colors flex items-center justify-between mb-1">
                             <span className="flex items-center gap-2">
                               {dropdownItem.title}
                               {dropdownItem.badge && (
-                                <span className="text-[9px] font-mono uppercase tracking-wider px-1.5 py-0.5 bg-[#FAF9F5] text-[#C04A2B] border border-[#e8e6dc] rounded-full">
+                                <span className="text-[9px] font-mono tracking-wider px-1.5 py-0.5 bg-[#FAF9F5] text-[#C04A2B] border border-[#e8e6dc] rounded-full lowercase">
                                   {dropdownItem.badge}
                                 </span>
                               )}
@@ -216,7 +224,7 @@ export default function Navbar() {
                             {dropdownItem.href.startsWith("http") ? (
                               <ArrowUpRight className="w-4 h-4 opacity-0 -translate-x-2 translate-y-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 group-hover/item:translate-y-0 transition-all text-black" />
                             ) : (
-                              <span className="text-xs font-mono text-gray-400 group-hover/item:text-[#C04A2B] transition-colors">&rarr;</span>
+                              <ArrowRight className="w-3.5 h-3.5 text-gray-400 group-hover/item:text-[#C04A2B] group-hover/item:translate-x-0.5 transition-all" />
                             )}
                           </div>
                           <div className="text-xs text-gray-500 font-sans">
@@ -308,11 +316,18 @@ export default function Navbar() {
                       onClick={() => setMobileMenuOpen(false)}
                       className="flex items-center justify-between px-3 py-2 text-sm font-medium text-gray-600 hover:text-black"
                     >
-                      <span>{dropdownItem.title}</span>
-                      {dropdownItem.badge && (
-                        <span className="text-[9px] font-mono uppercase tracking-wider px-1.5 py-0.5 bg-[#FAF9F5] text-[#C04A2B] border border-[#e8e6dc] rounded-full">
-                          {dropdownItem.badge}
-                        </span>
+                      <span className="flex items-center gap-2">
+                        <span>{dropdownItem.title}</span>
+                        {dropdownItem.badge && (
+                          <span className="text-[9px] font-mono tracking-wider px-1.5 py-0.5 bg-[#FAF9F5] text-[#C04A2B] border border-[#e8e6dc] rounded-full lowercase">
+                            {dropdownItem.badge}
+                          </span>
+                        )}
+                      </span>
+                      {dropdownItem.href.startsWith("http") ? (
+                        <ArrowUpRight className="w-3.5 h-3.5 text-gray-400" />
+                      ) : (
+                        <ArrowRight className="w-3.5 h-3.5 text-gray-400" />
                       )}
                     </Link>
                   ))}
