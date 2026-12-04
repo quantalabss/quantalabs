@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Hero from "@/components/Hero";
-
+import StartupPartners from "@/components/StartupPartners";
 import ProductsShowcase from "@/components/ProductsShowcase";
 import WhoWeFor from "@/components/WhoWeFor";
+import ReadinessCTA from "@/components/ReadinessCTA";
 import ResearchTeaser from "@/components/ResearchTeaser";
-import StartupPartners from "@/components/StartupPartners";
 import BlogTeaser from "@/components/BlogTeaser";
 
 
@@ -15,32 +15,32 @@ const ogImage = "/seo/image.png";
 // DATE: 2026-11-23 | VERSION: 5.0
 export const metadata: Metadata = {
   title:
-    "QuantaLabs | Frontier Cryptography & Mathematical Protocol Lab",
+    "QuantaLabs | Quantum Computing & Post-Quantum Security",
   description:
-    "QuantaLabs is a frontier cryptography and mathematical protocol laboratory engineering post-quantum security (FIPS 203/204), consensus verification, and zero-knowledge infrastructure.",
+    "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security with QuantaCipher, alongside fault-tolerant quantum compilation tooling (QSynx).",
   alternates: {
     canonical: siteUrl,
   },
   openGraph: {
     title:
-      "QuantaLabs | Frontier Cryptography & Mathematical Protocol Lab",
+      "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "QuantaLabs is a frontier cryptography and mathematical protocol laboratory engineering post-quantum security (FIPS 203/204), consensus verification, and zero-knowledge infrastructure.",
+      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security with QuantaCipher.",
     url: siteUrl,
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "QuantaLabs | Frontier Cryptography & Mathematical Protocol Lab",
+        alt: "QuantaLabs | Quantum Computing & Post-Quantum Security",
       },
     ],
   },
   twitter: {
     title:
-      "QuantaLabs | Frontier Cryptography & Mathematical Protocol Lab",
+      "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "QuantaLabs is a frontier cryptography and mathematical protocol laboratory engineering post-quantum security (FIPS 203/204), consensus verification, and zero-knowledge infrastructure.",
+      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security with QuantaCipher.",
     images: [ogImage],
   },
 };
@@ -58,8 +58,8 @@ const jsonLd = {
         url: "https://www.quantalabs.cc/logo.png",
       },
       description:
-        "QuantaLabs is a frontier cryptography research laboratory engineering post-quantum cryptographic infrastructure, consensus state machine audits, and mathematical protocol assurance.",
-      foundingDate: "2026",
+        "QuantaLabs Private Limited builds post-quantum security software (QuantaCipher) and fault-tolerant quantum compilation tooling (QSynx).",
+      foundingDate: "2026-05",
       foundingLocation: {
         "@type": "Place",
         name: "Coimbatore, Tamil Nadu, India",
@@ -67,13 +67,11 @@ const jsonLd = {
       areaServed: ["IN", "Worldwide"],
       contactPoint: {
         "@type": "ContactPoint",
-        email: "quanta@quantachain.org",
-        contactType: "security",
+        email: "kishore@quantalabs.cc",
+        contactType: "technical",
       },
       sameAs: [
-        "https://quantachain.org",
         "https://quantacipher.com",
-        "https://nullbyte.xyz",
         "https://github.com/quantalabss",
       ],
     },
@@ -102,6 +100,7 @@ export default function Home() {
       <WhoWeFor />
       <BlogTeaser />
       <ResearchTeaser />
+      <ReadinessCTA />
     </>
   );
 }

@@ -5,12 +5,12 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Blog | QuantaLabs',
-  description: 'Deep-tech insights into post-quantum cryptography and autonomous AI agents.',
+  description: 'Engineering notes on quantum computing tooling and post-quantum cryptography.',
 };
 
 export default function BlogIndex() {
   const posts = getAllPosts();
-  
+
   if (!posts || posts.length === 0) {
     return <div className="min-h-screen pt-32 text-center text-gray-500">No posts found.</div>;
   }
@@ -38,7 +38,7 @@ export default function BlogIndex() {
             </div>
             <div className="hidden md:block mb-2">
               <div className="text-[10px] font-mono uppercase tracking-widest text-gray-400 text-right">
-                Total Articles <br/>
+                Total Articles <br />
                 <span className="text-[#141413] text-lg">{posts.length}</span>
               </div>
             </div>
@@ -50,15 +50,15 @@ export default function BlogIndex() {
         {/* Featured Post */}
         <Link href={`/blog/${featuredPost.slug}`} className="group block mb-16 md:mb-24">
           <article className="bg-white shadow-sm border border-[#e8e6dc] transition-all duration-500 hover:shadow-xl hover:-translate-y-1 hover:border-[#C04A2B] overflow-hidden flex flex-col lg:flex-row">
-            
+
             <div className="w-full lg:w-1/2 relative min-h-[300px] lg:min-h-[450px] overflow-hidden bg-gray-100">
-              <img 
-                src={featuredPost.image || "/images/blog/hybrid-hero.jpg"} 
-                alt={featuredPost.title} 
+              <img
+                src={featuredPost.image || "/images/blog/hybrid-hero.jpg"}
+                alt={featuredPost.title}
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute inset-0 bg-black/10"></div>
-              
+
               <div className="absolute top-4 right-4 md:top-8 md:right-8 z-20">
                 <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/90 backdrop-blur-md border border-white flex items-center justify-center transform group-hover:scale-110 group-hover:bg-[#C04A2B] group-hover:border-[#C04A2B] transition-all duration-300 shadow-sm">
                   <ArrowUpRight className="w-4 h-4 md:w-5 md:h-5 text-[#141413] group-hover:text-white transition-colors" />
@@ -70,7 +70,7 @@ export default function BlogIndex() {
                 </span>
               </div>
             </div>
-            
+
             <div className="w-full lg:w-1/2 p-8 md:p-14 flex flex-col justify-center bg-white relative">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
               <div className="relative z-10">
@@ -90,7 +90,7 @@ export default function BlogIndex() {
                 </div>
               </div>
             </div>
-            
+
           </article>
         </Link>
 
@@ -104,13 +104,13 @@ export default function BlogIndex() {
             <Link key={post.slug} href={`/blog/${post.slug}`} className="group flex h-full">
               <article className="flex flex-col h-full w-full bg-white border border-[#e8e6dc] overflow-hidden hover:border-[#C04A2B] hover:shadow-lg transition-all duration-500 relative">
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
-                
+
                 {post.image && (
                   <div className="h-48 md:h-56 w-full border-b border-[#e8e6dc] overflow-hidden relative z-10">
                     <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
                   </div>
                 )}
-                
+
                 <div className="p-6 md:p-8 flex flex-col flex-grow relative z-10">
                   <div className="flex items-center justify-between mb-4 md:mb-6">
                     <span className="text-[10px] font-mono uppercase tracking-widest text-gray-400">

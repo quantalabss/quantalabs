@@ -19,23 +19,23 @@ import Link from "next/link";
 const ogImage = "/seo/image.png";
 
 export const metadata: Metadata = {
-  title: "Engineering Services | Post-Quantum Migration & Cryptographic Security",
+  title: "Services | Post-Quantum Migration & Developer Program | QuantaLabs",
   description:
-    "QuantaLabs delivers mission-critical cryptographic engineering across two specialized practices: turnkey Post-Quantum Cryptography migration powered by QuantaCipher, and mathematical protocol assurance through NULLBYTE.",
+    "QuantaLabs delivers Post-Quantum Cryptography migration powered by QuantaCipher and zero-cost onboarding through the Quantum Security Developer Program.",
   alternates: {
     canonical: "https://quantalabs.cc/services",
   },
   openGraph: {
-    title: "Engineering Services | Post-Quantum Migration & Cryptographic Security | QuantaLabs",
+    title: "Services | Post-Quantum Migration & Developer Program | QuantaLabs",
     description:
-      "Turnkey PQC migrations via QuantaCipher and mathematical protocol assurance audits by NULLBYTE.",
+      "Turnkey PQC migrations via QuantaCipher and complimentary onboarding via the Quantum Security Developer Program.",
     url: "https://quantalabs.cc/services",
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "QuantaLabs Engineering Services | PQC Migration & NULLBYTE Security",
+        alt: "QuantaLabs Services | PQC Migration & Developer Program",
       },
     ],
   },
@@ -62,7 +62,7 @@ export default function ServicesPage() {
           </h1>
 
           <p className="text-lg md:text-xl text-gray-600 font-normal leading-relaxed max-w-3xl mx-auto mb-10">
-            QuantaLabs provides enterprise-grade protocol engineering and security verification across two dedicated pillars: turnkey <strong className="text-black font-semibold">Post-Quantum Cryptography (PQC) Migration</strong> powered by <strong className="text-black font-semibold">QuantaCipher</strong>, and elite mathematical security audits through <strong className="text-black font-semibold">NULLBYTE</strong>.
+            QuantaLabs provides <strong className="text-black font-semibold">Post-Quantum Cryptography (PQC) Migration</strong> powered by <strong className="text-black font-semibold">QuantaCipher</strong>, alongside zero-cost technical onboarding through our <strong className="text-black font-semibold">Quantum Security Developer Program</strong>.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4">
@@ -73,10 +73,10 @@ export default function ServicesPage() {
               <Lock className="w-3.5 h-3.5" /> PQC Migration (QuantaCipher)
             </Link>
             <Link
-              href="/services/nullbyte"
+              href="/developer-program"
               className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest px-6 py-3.5 bg-white border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white transition-all shadow-xs"
             >
-              <ShieldCheck className="w-3.5 h-3.5" /> NULLBYTE Security (nullbyte.xyz)
+              <ShieldCheck className="w-3.5 h-3.5" /> Join Developer Program
             </Link>
           </div>
         </div>
@@ -164,51 +164,51 @@ export default function ServicesPage() {
             </div>
           </div>
 
-          {/* SERVICE 2: NULLBYTE SECURITY */}
-          <div id="nullbyte" className="bg-white border border-[#141413] p-8 md:p-12 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all scroll-mt-28">
+          {/* SERVICE 2: QUANTUM SECURITY DEVELOPER PROGRAM */}
+          <div id="developer-program" className="bg-white border border-[#141413] p-8 md:p-12 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all scroll-mt-28">
             <div className="absolute top-0 right-0 w-2 h-full bg-[#141413]"></div>
 
             <div>
               <div className="flex items-center justify-between mb-6">
                 <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 bg-[#FAF9F5] border border-[#E5E0D4] text-black font-semibold">
-                  Service 02 &bull; NULLBYTE Cryptographic Security Firm
+                  Service 02 &bull; Zero-Cost Onboarding
                 </span>
-                <span className="text-xs font-mono text-gray-400">nullbyte.xyz</span>
+                <span className="text-xs font-mono text-gray-400">quantalabs.cc</span>
               </div>
 
               <h3 className="text-3xl font-display font-medium text-black mb-4">
-                NULLBYTE Cryptographic Security
+                Quantum Security Developer Program
               </h3>
 
               <p className="text-sm text-gray-600 leading-relaxed font-normal mb-8">
-                Elite mathematical verification, Layer-1 consensus auditing, and adversary emulation for mission-critical protocols. Backed by our provenance engineering <strong className="text-black font-semibold">QuantaChain</strong> and <strong className="text-black font-semibold">QuantaCipher</strong>.
+                Complimentary technical onboarding for engineering teams adopting <strong className="text-black font-semibold">QuantaCipher</strong>. Work directly with the core engineer who built it—no sales layers.
               </p>
 
               <div className="space-y-3.5 mb-8">
                 <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Network className="w-3.5 h-3.5 text-black" /> Consensus &amp; Distributed State Machines
+                    <Search className="w-3.5 h-3.5 text-black" /> Free Architecture Consultation
                   </h4>
                   <p className="text-xs text-gray-600">
-                    Formal modeling of 33% and 51% Byzantine validator collusion, liveness halts, and rollback resistance.
+                    20-minute technical review of your current RSA/ECC usage and PQC migration path.
                   </p>
                 </div>
 
                 <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Lock className="w-3.5 h-3.5 text-black" /> PQC Transition of Blockchain &amp; Consensus
+                    <Lock className="w-3.5 h-3.5 text-black" /> Complimentary CBOM Scan
                   </h4>
                   <p className="text-xs text-gray-600">
-                    Hardening wire formats, P2P gossip message fragmentation, block gas limits, and mempools under massive lattice keys.
+                    CycloneDX 1.6 cryptographic inventory on one repository, with clear remediation steps.
                   </p>
                 </div>
 
                 <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Terminal className="w-3.5 h-3.5 text-black" /> Adversary Emulation &amp; Weaponized PoCs
+                    <Terminal className="w-3.5 h-3.5 text-black" /> Direct Engineer Support
                   </h4>
                   <p className="text-xs text-gray-600">
-                    Symbolic bytecode execution, ISO 20022 clearing race conditions, and reproducible exploit scripts.
+                    Hands-on help integrating ML-KEM-1024 and ML-DSA into your staging environment.
                   </p>
                 </div>
               </div>
@@ -216,21 +216,18 @@ export default function ServicesPage() {
 
             <div className="pt-6 border-t border-[#E5E0D4] flex flex-col sm:flex-row items-center gap-4">
               <Link
-                href="/services/nullbyte"
+                href="/developer-program"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-black text-white font-mono text-xs uppercase tracking-widest hover:bg-[#C04A2B] transition-colors"
               >
-                <span>Full NULLBYTE Audit Details</span>
+                <span>Join Developer Program</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
-              <a
-                href="https://nullbyte.xyz"
-                target="_blank"
-                rel="noopener noreferrer"
+              <Link
+                href="/developer-program/terms"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-5 py-3.5 text-xs font-mono uppercase tracking-widest text-gray-600 hover:text-black transition-colors"
               >
-                <span>nullbyte.xyz</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
+                <span>Program Terms</span>
+              </Link>
             </div>
           </div>
         </div>
@@ -354,41 +351,41 @@ export default function ServicesPage() {
               <tr className="bg-[#FAF9F5] border-b border-[#E5E0D4]">
                 <th className="p-4 font-mono uppercase text-gray-500 tracking-wider">Dimension</th>
                 <th className="p-4 font-mono uppercase text-[#C04A2B] tracking-wider">PQC Migration (QuantaCipher)</th>
-                <th className="p-4 font-mono uppercase text-black tracking-wider">NULLBYTE Assurance (nullbyte.xyz)</th>
+                <th className="p-4 font-mono uppercase text-black tracking-wider">Developer Program (Zero Cost)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E5E0D4] text-gray-700">
               <tr>
                 <td className="p-4 font-semibold text-black">Primary Objective</td>
                 <td className="p-4">Turnkey migration of algorithms &amp; ciphertexts to NIST FIPS 203/204</td>
-                <td className="p-4">Mathematical security auditing, invariant proofs &amp; exploit reproduction</td>
+                <td className="p-4">Free PQC architecture consultation &amp; staging onboarding</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-black">Core Engine / Tooling</td>
                 <td className="p-4">QuantaCipher pure Rust/WASM runtime, CycloneDX CBOM scanner</td>
-                <td className="p-4">Custom symbolic execution, Lean/Coq theorem provers, Rust fuzzers</td>
+                <td className="p-4">QuantaCipher SDKs (PyPI, crates.io, GitHub MIT)</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-black">Target Systems</td>
-                <td className="p-4">Enterprise databases, cloud storage, API gateways, TLS endpoints</td>
-                <td className="p-4">L1/L2 consensus networks, bridges, ZK circuits, payment rails</td>
+                <td className="p-4">Enterprise databases, cloud storage, API gateways, 5G core</td>
+                <td className="p-4">Engineering teams, startups, and security architects</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-black">Deliverables</td>
                 <td className="p-4">CycloneDX 1.6 CBOM, zeroized re-wrapped data, Rekor ledger receipts</td>
-                <td className="p-4">Mathematical invariance proofs, weaponized PoC harnesses, audit reports</td>
+                <td className="p-4">20-min consultation, 1-repo CBOM scan, direct engineer guidance</td>
               </tr>
               <tr>
-                <td className="p-4 font-semibold text-black">Live Platform</td>
+                <td className="p-4 font-semibold text-black">Access</td>
                 <td className="p-4">
                   <a href="https://quantacipher.com" target="_blank" rel="noopener noreferrer" className="text-[#C04A2B] hover:underline font-mono">
                     quantacipher.com &nearr;
                   </a>
                 </td>
                 <td className="p-4">
-                  <a href="https://nullbyte.xyz" target="_blank" rel="noopener noreferrer" className="text-black hover:underline font-mono">
-                    nullbyte.xyz &nearr;
-                  </a>
+                  <Link href="/developer-program" className="text-black hover:underline font-mono">
+                    /developer-program &rarr;
+                  </Link>
                 </td>
               </tr>
             </tbody>
@@ -452,7 +449,7 @@ export default function ServicesPage() {
             Ready to secure your sovereign infrastructure?
           </h3>
           <p className="text-base text-gray-600 leading-relaxed max-w-2xl mx-auto mb-10">
-            Connect directly with QuantaLabs, QuantaCipher, and NULLBYTE engineers to scope your post-quantum migration or mathematical protocol audit.
+            Connect directly with QuantaLabs and QuantaCipher engineers to scope your post-quantum migration or mathematical protocol audit.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

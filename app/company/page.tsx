@@ -1,31 +1,28 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { 
-  ShieldCheck, 
-  ArrowUpRight, 
-  ArrowRight, 
-  Cpu, 
-  Network, 
-  Terminal, 
-  FileCode2, 
-  MapPin, 
-  Building2, 
-  CheckCircle2, 
+import {
+  ShieldCheck,
+  ArrowUpRight,
+  ArrowRight,
+  Cpu,
+  Network,
+  MapPin,
+  Building2,
   Award,
   Layers
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Us | QuantaLabs - Research-to-Product Deep-Tech Lab",
+  title: "About Us | QuantaLabs - Quantum Computing Software & Post-Quantum Security",
   description:
-    "QuantaLabs is a frontier Research-to-Product (R2P) deep-tech lab specializing in sovereign cryptographic engineering, post-quantum migrations (FIPS 203/204), consensus verification, and mathematical protocol assurance.",
+    "QuantaLabs Private Limited is a research-led, founder-led quantum computing software company building fault-tolerant compilation tools and post-quantum security.",
 };
 
 export default function AboutUsPage() {
   return (
     <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Page Header */}
         <div className="mb-16 pb-12 border-b border-gray-200">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-gray-200 mb-8 shadow-sm">
@@ -34,13 +31,13 @@ export default function AboutUsPage() {
               About QuantaLabs &bull; R2P Foundry
             </span>
           </div>
-          
+
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-display font-medium tracking-tight text-[#141413] leading-[1.08] mb-8">
-            The Frontier <span className="text-[#C04A2B]">Research-to-Product</span> Lab for Sovereign Cryptography.
+            Quantum Computing Software <span className="text-[#C04A2B]">&amp;</span> Post-Quantum Security.
           </h1>
-          
+
           <p className="text-lg sm:text-xl text-gray-600 max-w-3xl font-normal leading-relaxed">
-            Quantalabs is a frontier <strong>Research-to-Product (R2P) deep-tech lab</strong> specializing in sovereign cryptographic engineering. Our core edge is closing the gap between mathematical breakthroughs and mission-critical deployment &mdash; taking cutting-edge research across <strong>post-quantum lattice cryptography (PQC)</strong>, <strong>distributed consensus verification</strong>, and <strong>zero-knowledge &amp; homomorphic systems (ZKP/FHE)</strong> straight from the lab into scalable production infrastructure.
+            <strong>QuantaLabs Private Limited</strong> is a research-led quantum computing software company based in Coimbatore, India (incorporated May 2026), engineering <strong>fault-tolerant quantum compilation tools</strong> alongside <strong>post-quantum cryptography and migration</strong>.
           </p>
         </div>
 
@@ -73,12 +70,12 @@ export default function AboutUsPage() {
 
         {/* Content Layout */}
         <div className="flex flex-col lg:flex-row gap-16 mb-24">
-          
+
           {/* Sidebar Meta */}
           <div className="w-full lg:w-1/3 space-y-6">
             <div className="bg-white border border-[#C04A2B] p-8 shadow-sm space-y-8 relative overflow-hidden group">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
-              
+
               <div className="relative z-10">
                 <h3 className="font-mono text-[10px] text-[#141413] font-semibold uppercase tracking-widest mb-2 flex items-center gap-2">
                   <Building2 className="w-3.5 h-3.5 text-[#C04A2B]" /> Legal Entity
@@ -87,7 +84,7 @@ export default function AboutUsPage() {
                   QuantaLabs Private Limited
                 </p>
                 <p className="text-[11px] font-mono text-gray-400 mt-1 uppercase tracking-wider">
-                  CIN / Reg: QL-IN-2026-9A
+                  Incorporated May 2026 &bull; Coimbatore, India
                 </p>
               </div>
 
@@ -110,20 +107,10 @@ export default function AboutUsPage() {
                   <div className="p-3 bg-[#FAF9F5] border border-[#e8e6dc] rounded">
                     <div className="flex items-center gap-2 text-xs font-semibold text-[#141413]">
                       <ShieldCheck className="w-3.5 h-3.5 text-[#C04A2B]" />
-                      DPIIT Recognized Startup
+                      DPIIT-Recognised Startup
                     </div>
                     <div className="text-[10px] text-gray-500 font-mono mt-0.5 uppercase tracking-wider">
-                      #StartupIndia &bull; Govt of India
-                    </div>
-                  </div>
-
-                  <div className="p-3 bg-[#FAF9F5] border border-[#e8e6dc] rounded">
-                    <div className="flex items-center gap-2 text-xs font-semibold text-[#141413]">
-                      <span className="w-2 h-2 rounded-full bg-[#76b900]"></span>
-                      NVIDIA Inception Member
-                    </div>
-                    <div className="text-[10px] text-gray-500 font-mono mt-0.5 uppercase tracking-wider">
-                      GPU Lattice &amp; Homomorphic Acceleration
+                      MSME/Udyam &bull; GeM Seller &bull; StartupTN (ACE)
                     </div>
                   </div>
                 </div>
@@ -136,23 +123,23 @@ export default function AboutUsPage() {
                 <ul className="text-xs font-mono text-gray-600 space-y-2">
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 bg-[#C04A2B]"></span>
+                    Fault-Tolerant Quantum Compilation (Clifford+T)
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <span className="w-1.5 h-1.5 bg-[#C04A2B]"></span>
                     NIST FIPS 203/204 Lattice Primitives
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 bg-[#C04A2B]"></span>
-                    5G Carrier Security (3GPP Rel 18/19)
+                    5G Carrier Security &amp; CBOM Discovery
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 bg-[#C04A2B]"></span>
-                    Lean4 &amp; Coq Mechanized Proofs
+                    Falcon-512 Threshold Signatures
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 bg-[#C04A2B]"></span>
-                    Asynchronous Byzantine Fault Tolerance
-                  </li>
-                  <li className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 bg-[#C04A2B]"></span>
-                    Lattice-Based FHE &amp; ZK Circuits
+                    Open-Access Preprints on Zenodo
                   </li>
                 </ul>
               </div>
@@ -162,7 +149,7 @@ export default function AboutUsPage() {
           {/* Main Article */}
           <div className="w-full lg:w-2/3">
             <article className="prose prose-gray max-w-none text-gray-600 font-normal leading-relaxed text-base space-y-8">
-              
+
               <div>
                 <h2 className="text-2xl sm:text-3xl font-display font-medium text-[#141413] mb-4">
                   The Research-to-Product (R2P) Imperative
@@ -227,9 +214,9 @@ export default function AboutUsPage() {
                       04
                     </div>
                     <div>
-                      <h4 className="text-sm font-semibold text-[#141413] mb-1">Sovereign Deployment &amp; Carrier Standard Compliance</h4>
+                      <h4 className="text-sm font-semibold text-[#141413] mb-1">Deployment &amp; Fixed-Scope Pilots</h4>
                       <p className="text-xs text-gray-600 leading-relaxed">
-                        Shipping enterprise-ready tools like <strong>QuantaCipher</strong> for zero-downtime PQC migration and <strong>NULLBYTE</strong> for institutional protocol verification and weaponized exploit testbeds.
+                        Delivering verified tooling across <strong>QSynx</strong> (Quantum Synthesis &amp; Execution, in development) and <strong>QuantaCipher</strong> for post-quantum cryptography and CBOM migration.
                       </p>
                     </div>
                   </div>
@@ -238,87 +225,56 @@ export default function AboutUsPage() {
 
               <div>
                 <h2 className="text-2xl sm:text-3xl font-display font-medium text-[#141413] mb-4">
-                  The Three Sovereign Pillars
+                  Two Core Capabilities
                 </h2>
                 <p>
-                  Our research foundry powers three interconnected platforms and services engineered for institutions that cannot afford security compromises:
+                  Our systems serve as proof of capability across quantum computing software and post-quantum security:
                 </p>
 
                 <div className="space-y-4 mt-6">
-                  {/* Pillar 1: QuantaCipher */}
-                  <div className="p-6 bg-white border border-[#e8e6dc] hover:border-[#C04A2B] transition-colors rounded-lg group">
-                    <div className="flex items-center justify-between mb-2">
-                      <div className="flex items-center gap-2">
-                        <Cpu className="w-4 h-4 text-[#C04A2B]" />
-                        <h3 className="text-lg font-display font-medium text-[#141413]">
-                          QuantaCipher
-                        </h3>
-                      </div>
-                      <span className="text-[10px] font-mono px-2 py-0.5 bg-[#FAF9F5] border border-[#e8e6dc] text-[#C04A2B] rounded">
-                        quantacipher.com
-                      </span>
-                    </div>
-                    <p className="text-sm text-gray-600 mb-3">
-                      Automated post-quantum migration and continuous Cryptographic Bill of Materials (CBOM) discovery. Integrates the 4 specialized 5G Telecom modules (QC-PQ-SUCI, QC-PQ-SBA, QC-PQ-SEPP, QC-PQ-CBOM) compliant with 3GPP TS 33.501 and TEC 910018:2025.
-                    </p>
-                    <div className="flex items-center gap-4 text-xs font-mono">
-                      <Link href="/services/pqc-migration" className="text-[#141413] hover:text-[#C04A2B] font-semibold flex items-center gap-1">
-                        PQC Migration Blueprint <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
-                      <Link href="https://quantacipher.com" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-black flex items-center gap-1">
-                        quantacipher.com <ArrowUpRight className="w-3.5 h-3.5" />
-                      </Link>
-                    </div>
-                  </div>
-
-                  {/* Pillar 2: NULLBYTE */}
-                  <div className="p-6 bg-white border border-[#e8e6dc] hover:border-[#C04A2B] transition-colors rounded-lg group">
-                    <div className="flex items-center justify-between mb-2">
-                      <div className="flex items-center gap-2">
-                        <Terminal className="w-4 h-4 text-[#C04A2B]" />
-                        <h3 className="text-lg font-display font-medium text-[#141413]">
-                          NULLBYTE Cryptographic Security Firm
-                        </h3>
-                      </div>
-                      <span className="text-[10px] font-mono px-2 py-0.5 bg-[#FAF9F5] border border-[#e8e6dc] text-black rounded font-semibold">
-                        nullbyte.xyz
-                      </span>
-                    </div>
-                    <p className="text-sm text-gray-600 mb-3">
-                      Institutional auditing firm specializing in distributed state machines, consensus-level Byzantine fault modeling, formal Lean4 &amp; Coq invariant proofs, and weaponized exploit testbeds for mission-critical protocols.
-                    </p>
-                    <div className="flex items-center gap-4 text-xs font-mono">
-                      <Link href="/services/nullbyte" className="text-[#141413] hover:text-[#C04A2B] font-semibold flex items-center gap-1">
-                        Audit Methodologies <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
-                      <Link href="https://nullbyte.xyz" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-black flex items-center gap-1">
-                        nullbyte.xyz <ArrowUpRight className="w-3.5 h-3.5" />
-                      </Link>
-                    </div>
-                  </div>
-
-                  {/* Pillar 3: QuantaChain */}
+                  {/* Pillar 1: QSynx */}
                   <div className="p-6 bg-white border border-[#e8e6dc] hover:border-[#C04A2B] transition-colors rounded-lg group">
                     <div className="flex items-center justify-between mb-2">
                       <div className="flex items-center gap-2">
                         <Network className="w-4 h-4 text-[#C04A2B]" />
                         <h3 className="text-lg font-display font-medium text-[#141413]">
-                          QuantaChain
+                          QSynx (Quantum Synthesis &amp; Execution)
+                        </h3>
+                      </div>
+                      <span className="text-[10px] font-mono px-2 py-0.5 bg-[#FAF9F5] border border-[#e8e6dc] text-[#C04A2B] rounded">
+                        In Development
+                      </span>
+                    </div>
+                    <p className="text-sm text-gray-600 mb-1">
+                      Fault-tolerant Clifford+T quantum circuit compiler with a Rust core and Python API. Compiled 45/45 test circuits, over 10&times; faster than pygridsynth and PyZX.
+                    </p>
+                  </div>
+
+                  {/* Pillar 2: QuantaCipher */}
+                  <div className="p-6 bg-white border border-[#e8e6dc] hover:border-[#C04A2B] transition-colors rounded-lg group">
+                    <div className="flex items-center justify-between mb-2">
+                      <div className="flex items-center gap-2">
+                        <Cpu className="w-4 h-4 text-[#C04A2B]" />
+                        <h3 className="text-lg font-display font-medium text-[#141413]">
+                          QuantaCipher (Post-Quantum Security)
                         </h3>
                       </div>
                       <span className="text-[10px] font-mono px-2 py-0.5 bg-[#FAF9F5] border border-[#e8e6dc] text-gray-600 rounded">
-                        quantachain.org
+                        quantacipher.com
                       </span>
                     </div>
                     <p className="text-sm text-gray-600 mb-3">
-                      Institutional Layer-1 blockchain executing transactions with post-quantum Falcon-512 lattice signatures and Asynchronous Byzantine Fault Tolerance (AlephBFT), providing sub-second finality and deterministic state execution.
+                      ML-KEM-1024 encryption, ML-DSA signing, crypto-agility, CBOM scanning, migration planning, and audit trails. Independently audited by QuantaKrypto (findings fixed); 220 NIST ACVP test cases (not CMVP-validated, not TEC certified). Provisional patent application filed 15 Sep 2026 (No. 202641110463).
                     </p>
-                    <div className="flex items-center gap-4 text-xs font-mono">
-                      <Link href="https://quantachain.org" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-black flex items-center gap-1">
-                        quantachain.org <ArrowUpRight className="w-3.5 h-3.5" />
+                    <div className="flex flex-wrap items-center gap-4 text-xs font-mono">
+                      <Link href="https://pypi.org/project/quantacipher" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-black flex items-center gap-1">
+                        PyPI <ArrowUpRight className="w-3.5 h-3.5" />
                       </Link>
-                      <Link href="https://quantachain.gitbook.io/quantachain-docs" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-black flex items-center gap-1">
-                        Documentation <ArrowUpRight className="w-3.5 h-3.5" />
+                      <Link href="https://github.com/quantalabss/quantacipher" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-black flex items-center gap-1">
+                        GitHub (MIT) <ArrowUpRight className="w-3.5 h-3.5" />
+                      </Link>
+                      <Link href="https://crates.io/crates/quantacipher-core" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-black flex items-center gap-1">
+                        crates.io <ArrowUpRight className="w-3.5 h-3.5" />
                       </Link>
                     </div>
                   </div>

@@ -24,28 +24,16 @@ const NAV_ITEMS: NavItem[] = [
     href: "/#products",
     dropdown: [
       {
+        title: "QSynx",
+        description: "Quantum Synthesis & Execution (in development)",
+        href: "/#qsynx",
+        badge: "in development",
+      },
+      {
         title: "QuantaCipher",
-        description: "Zero-trust enterprise Kyber & Dilithium engine",
-        href: "https://quantacipher.com",
+        description: "ML-KEM-1024, ML-DSA & CBOM security platform",
+        href: "/work#quantacipher",
         badge: "quantacipher.com",
-      },
-      {
-        title: "QuantaChain",
-        description: "PQC execution layer for cryptographic state machines",
-        href: "https://quantachain.org",
-        badge: "quantachain.org",
-      },
-      {
-        title: "NULLBYTE",
-        description: "Mathematical protocol audits & attack harnesses",
-        href: "/services/nullbyte",
-        badge: "nullbyte.xyz",
-      },
-      {
-        title: "ZKP & FHE Foundry",
-        description: "Hardware-accelerated privacy & verifiable compute",
-        href: "/research",
-        badge: "active r&d",
       },
     ],
   },
@@ -60,10 +48,10 @@ const NAV_ITEMS: NavItem[] = [
         badge: "quantacipher.com",
       },
       {
-        title: "NULLBYTE Security",
-        description: "Mathematical protocol audits & consensus verification",
-        href: "/services/nullbyte",
-        badge: "nullbyte.xyz",
+        title: "Developer Program",
+        description: "Free PQC consultation, CBOM scan & onboarding",
+        href: "/developer-program",
+        badge: "zero cost",
       },
     ],
   },
@@ -131,11 +119,10 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 font-sans border-b ${
-        isScrolled
-          ? "bg-[#FAF9F5]/90 backdrop-blur-md border-gray-200 shadow-sm"
-          : "bg-transparent border-transparent"
-      }`}
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 font-sans border-b ${isScrolled
+        ? "bg-[#FAF9F5]/90 backdrop-blur-md border-gray-200 shadow-sm"
+        : "bg-transparent border-transparent"
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
@@ -178,11 +165,10 @@ export default function Navbar() {
                   <button className="flex items-center gap-1.5 px-4 py-2 text-xs font-mono uppercase tracking-[0.15em] text-gray-500 hover:text-black transition-colors">
                     {item.name}
                     <ChevronDown
-                      className={`w-3.5 h-3.5 transition-transform duration-200 ${
-                        activeDropdown === item.name
-                          ? "rotate-180 text-black"
-                          : "text-gray-400"
-                      }`}
+                      className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === item.name
+                        ? "rotate-180 text-black"
+                        : "text-gray-400"
+                        }`}
                     />
                   </button>
                 ) : (
@@ -197,11 +183,10 @@ export default function Navbar() {
                 {/* Dropdown Menu */}
                 {item.dropdown && (
                   <div
-                    className={`absolute top-full left-0 w-72 pt-4 transition-all duration-200 origin-top-left ${
-                      activeDropdown === item.name
-                        ? "opacity-100 scale-100 translate-y-0 visible"
-                        : "opacity-0 scale-95 translate-y-2 invisible"
-                    }`}
+                    className={`absolute top-full left-0 w-72 pt-4 transition-all duration-200 origin-top-left ${activeDropdown === item.name
+                      ? "opacity-100 scale-100 translate-y-0 visible"
+                      : "opacity-0 scale-95 translate-y-2 invisible"
+                      }`}
                   >
                     <div className="bg-white border-t-2 border-t-black border-x border-b border-gray-200 shadow-xl overflow-hidden flex flex-col">
                       {item.dropdown.map((dropdownItem) => (
@@ -289,11 +274,10 @@ export default function Navbar() {
 
       {/* Mobile Navigation Menu */}
       <div
-        className={`md:hidden fixed inset-x-0 top-20 bg-white border-b border-gray-200 overflow-y-auto transition-all duration-300 ease-in-out ${
-          mobileMenuOpen
-            ? "max-h-[calc(100vh-80px)] opacity-100"
-            : "max-h-0 opacity-0 border-transparent overflow-hidden"
-        }`}
+        className={`md:hidden fixed inset-x-0 top-20 bg-white border-b border-gray-200 overflow-y-auto transition-all duration-300 ease-in-out ${mobileMenuOpen
+          ? "max-h-[calc(100vh-80px)] opacity-100"
+          : "max-h-0 opacity-0 border-transparent overflow-hidden"
+          }`}
       >
         <div className="px-4 pt-2 pb-6 space-y-1">
           {NAV_ITEMS.map((item) => (

@@ -1,20 +1,21 @@
-import { MetadataRoute } from 'next'
+import { MetadataRoute } from 'next';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'QuantaLabs - Post-Quantum Cryptography Migration',
+    name: 'QuantaLabs',
     short_name: 'QuantaLabs',
-    description: 'QuantaLabs engineers sovereign infrastructure for the autonomous AI economy. Enterprise AI Integrations and QuantaChain PQC blockchain.',
+    description:
+      'QuantaLabs Private Limited builds post-quantum security software (QuantaCipher) and fault-tolerant quantum compilation tooling (QSynx).',
     start_url: '/',
     display: 'standalone',
-    background_color: '#ffffff',
-    theme_color: '#ffffff',
+    background_color: '#FAF9F5',
+    theme_color: '#141413',
     icons: [
       {
-        src: '/favicon.ico',
+        src: '/icon.svg',
         sizes: 'any',
-        type: 'image/x-icon',
+        type: 'image/svg+xml',
       },
     ],
-  }
+  };
 }

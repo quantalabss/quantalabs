@@ -22,23 +22,20 @@ const siteUrl = "https://quantalabs.cc";
 const ogImage = "/seo/image.png";
 
 export const metadata: Metadata = {
-  title: "QuantaLabs | Quantum & AI Lab",
+  title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
   description:
-    "QuantaLabs is a Quantum & AI Lab engineering quantum-safe computing, autonomous AI infrastructure, and materials discovery.",
+    "QuantaLabs Private Limited builds post-quantum security software (QuantaCipher) and fault-tolerant quantum compilation tooling (QSynx).",
   keywords: [
-    "IONZE",
-    "AI for Materials Discovery",
-    "AI Engineering",
-    "Autonomous AI Agents",
+    "Quantum Computing",
     "Post-Quantum Cryptography",
-    "QuantaChain",
     "QuantaCipher",
-    "M2M Economy",
-    "Enterprise AI Integrations",
-    "LLM Architecture",
-    "FIPS 203/204 Compliance",
-    "Quantum Safe Blockchain",
-    "Zero-knowledge agent frameworks"
+    "QSynx",
+    "falcon-multisig",
+    "FIPS 203",
+    "FIPS 204",
+    "CBOM",
+    "Clifford+T Compiler",
+    "PQC Migration",
   ],
   authors: [{ name: "QuantaLabs Private Limited" }],
   creator: "QuantaLabs Private Limited",
@@ -52,25 +49,25 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://www.quantalabs.cc",
     siteName: "QuantaLabs",
-    title: "QuantaLabs | Quantum & AI Lab",
+    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "QuantaLabs is a Quantum & AI Lab engineering quantum-safe computing, autonomous AI infrastructure, and materials discovery.",
+      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security.",
     images: [
       {
         url: "/seo/image.png",
         width: 1200,
         height: 630,
-        alt: "QuantaLabs | AI Engineering & Quantum Security",
+        alt: "QuantaLabs | Quantum Computing & Post-Quantum Security",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "QuantaLabs | Quantum & AI Lab",
+    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "QuantaLabs is a Quantum & AI Lab engineering quantum-safe computing, autonomous AI infrastructure, and materials discovery.",
+      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security.",
     images: ["/seo/image.png"],
-    creator: "@quantalabs",
+    creator: "@quantalabss",
   },
   robots: {
     index: true,
@@ -108,7 +105,7 @@ export default function RootLayout({
               alternateName: "QuantaLabs Pvt Ltd",
               url: "https://www.quantalabs.cc",
               logo: "https://www.quantalabs.cc/logo/quantalabs-logo-white-bg.png",
-              sameAs: ["https://github.com/quantachain"],
+              sameAs: ["https://quantacipher.com", "https://github.com/quantalabss"],
             }),
           }}
         />
