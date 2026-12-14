@@ -118,7 +118,7 @@ export default function ContactPageForm() {
           Primary Objective
         </label>
         <div className="relative">
-          <select 
+          <select
             id="topic"
             required
             value={formData.topic}

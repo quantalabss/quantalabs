@@ -12,7 +12,7 @@ export default function ContactPage() {
   return (
     <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Page Header */}
         <div className="mb-16 pb-12 border-b border-gray-200">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-gray-200 mb-8 shadow-sm">
@@ -20,7 +20,7 @@ export default function ContactPage() {
             <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">Initiate Connection</span>
           </div>
           <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#141413] leading-[1.05]">
-            Secure your <br/><span className="text-gray-400">infrastructure.</span>
+            Secure your <br /><span className="text-gray-400">infrastructure.</span>
           </h1>
           <p className="mt-8 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
             Book a consultation with our protocol engineers to discuss your CBOM audit or PQC migration timeline.
@@ -29,7 +29,7 @@ export default function ContactPage() {
 
         {/* Contact Layout */}
         <div className="flex flex-col lg:flex-row gap-16">
-          
+
           {/* Form Side */}
           <div className="w-full lg:w-2/3">
             <ContactPageForm />
