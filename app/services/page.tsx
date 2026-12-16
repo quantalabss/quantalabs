@@ -19,17 +19,17 @@ import Link from "next/link";
 const ogImage = "/seo/image.png";
 
 export const metadata: Metadata = {
-  title: "Services | Post-Quantum Migration & Developer Program | QuantaLabs",
+  title: "Services",
   description:
     "QuantaLabs delivers Post-Quantum Cryptography migration powered by QuantaCipher and zero-cost onboarding through the Quantum Security Developer Program.",
   alternates: {
-    canonical: "https://quantalabs.cc/services",
+    canonical: "/services",
   },
   openGraph: {
-    title: "Services | Post-Quantum Migration & Developer Program | QuantaLabs",
+    title: "Services | QuantaLabs",
     description:
       "Turnkey PQC migrations via QuantaCipher and complimentary onboarding via the Quantum Security Developer Program.",
-    url: "https://quantalabs.cc/services",
+    url: "https://www.quantalabs.cc/services",
     images: [
       {
         url: ogImage,

@@ -56,7 +56,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-[10px] text-gray-500 font-mono leading-loose tracking-widest uppercase max-w-sm mb-8">
-              Sovereign post-quantum cryptographic infrastructure, mathematical protocol assurance, and verifiable compute.
+              Quantum &amp; AI Lab. AI-assisted post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.
             </p>
 
             <div className="flex flex-col mb-8 gap-5">
@@ -105,15 +105,15 @@ export default function Footer() {
             <h4 className="text-[10px] uppercase font-mono tracking-[0.2em] text-gray-400 mb-6 font-medium">Products</h4>
             <ul className="space-y-6">
               <li>
-                <Link href="/#qsynx" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">QSynx</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Quantum Synthesis &amp; Execution compiler (in development).</div>
+                <Link href="/#quantacipher" className="block group">
+                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">QuantaCipher</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">AI-assisted CBOM discovery, PQC migration, monitoring &amp; compliance.</div>
                 </Link>
               </li>
               <li>
-                <Link href="/work#quantacipher" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">QuantaCipher</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Post-quantum cryptography, CBOM scanning &amp; migration.</div>
+                <Link href="/#dashboard-preview" className="block group">
+                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">Platform Preview</div>
+                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Interactive Discover, Migrate, Monitor &amp; Comply walkthrough.</div>
                 </Link>
               </li>
             </ul>
@@ -159,7 +159,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li><Link href="https://github.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><GithubIcon className="w-3.5 h-3.5 text-gray-400" /> GitHub <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
               <li><Link href="https://x.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><TwitterIcon className="w-3.5 h-3.5 text-gray-400" /> Twitter <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
-              <li><Link href="https://linkedin.com/company/quantachain" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><LinkedinIcon className="w-3.5 h-3.5 text-gray-400" /> LinkedIn <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
+              <li><Link href="https://linkedin.com/company/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><LinkedinIcon className="w-3.5 h-3.5 text-gray-400" /> LinkedIn <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
               <li><Link href="https://www.facebook.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><FacebookIcon className="w-3.5 h-3.5 text-gray-400" /> Facebook <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
               <li><Link href="https://instagram.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><InstagramIcon className="w-3.5 h-3.5 text-gray-400" /> Instagram <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
             </ul>

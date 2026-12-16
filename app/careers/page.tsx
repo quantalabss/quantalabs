@@ -4,7 +4,8 @@ import { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Careers | QuantaLabs",
+  title: "Careers",
+  alternates: { canonical: "/careers" },
   description:
     "Join the protocol engineering team securing the post-quantum future.",
 };

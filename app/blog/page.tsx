@@ -4,7 +4,8 @@ import { ArrowUpRight, ChevronRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Blog | QuantaLabs',
+  title: 'Blog',
+  alternates: { canonical: '/blog' },
   description: 'Engineering notes on quantum computing tooling and post-quantum cryptography.',
 };
 

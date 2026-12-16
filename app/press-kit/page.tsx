@@ -5,7 +5,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: "Press Kit & Brand Assets | Quantalabs",
+  title: "Press Kit",
+  alternates: { canonical: "/press-kit" },
   description: "Official Quantalabs logos, brand assets, and media guidelines.",
 };
 

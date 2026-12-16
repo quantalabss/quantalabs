@@ -22,50 +22,50 @@ const siteUrl = "https://quantalabs.cc";
 const ogImage = "/seo/image.png";
 
 export const metadata: Metadata = {
-  title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
+  title: {
+    default: "QuantaLabs | Quantum & AI Lab",
+    template: "%s | QuantaLabs",
+  },
   description:
-    "QuantaLabs Private Limited builds post-quantum security software (QuantaCipher) and fault-tolerant quantum compilation tooling (QSynx).",
+    "QuantaLabs is a Quantum & AI Lab building QuantaCipher, an all-in-one AI-assisted platform for post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.",
   keywords: [
-    "Quantum Computing",
+    "Quantum & AI Lab",
     "Post-Quantum Cryptography",
     "QuantaCipher",
-    "QSynx",
-    "falcon-multisig",
+    "PQC Migration",
+    "AI CBOM",
+    "Cryptographic Bill of Materials",
     "FIPS 203",
     "FIPS 204",
-    "CBOM",
-    "Clifford+T Compiler",
-    "PQC Migration",
+    "India TEC PQC",
+    "NQM",
   ],
   authors: [{ name: "QuantaLabs Private Limited" }],
   creator: "QuantaLabs Private Limited",
   publisher: "QuantaLabs Private Limited",
   metadataBase: new URL("https://www.quantalabs.cc"),
-  alternates: {
-    canonical: "https://www.quantalabs.cc",
-  },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://www.quantalabs.cc",
     siteName: "QuantaLabs",
-    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
+    title: "QuantaLabs | Quantum & AI Lab",
     description:
-      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security.",
+      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
     images: [
       {
         url: "/seo/image.png",
         width: 1200,
         height: 630,
-        alt: "QuantaLabs | Quantum Computing & Post-Quantum Security",
+        alt: "QuantaLabs | Quantum & AI Lab",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
+    title: "QuantaLabs | Quantum & AI Lab",
     description:
-      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security.",
+      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
     images: ["/seo/image.png"],
     creator: "@quantalabss",
   },

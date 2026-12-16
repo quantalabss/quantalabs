@@ -3,7 +3,8 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | QuantaLabs",
+  title: "Privacy",
+  alternates: { canonical: "/privacy" },
   description: "Privacy policy for QuantaLabs Private Limited.",
 };
 

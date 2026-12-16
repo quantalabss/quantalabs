@@ -3,7 +3,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Developer Program Terms & Conditions | QuantaLabs",
+  title: "Program Terms",
+  alternates: { canonical: "/developer-program/terms" },
   description:
     "Clear terms and conditions governing participation in the QuantaLabs Developer Program.",
 };

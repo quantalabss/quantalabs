@@ -12,21 +12,18 @@ export default function ResearchTeaser() {
       title: "Split-Token Authorization: A Lifecycle Protocol for Offline Delegation, Modeled on the Tiger Tally",
       date: "NOV 2026",
       type: "PREPRINT",
-      zenodoUrl: "https://zenodo.org/records/24455880",
+      href: "https://zenodo.org/records/24455880",
+      external: true,
+      cta: "Read Preprint",
     },
     {
-      id: "PQS-2026-04",
-      title: "PQ-Sortition: A Post-Quantum Cryptographic Sortition Protocol from NTRU Lattices with Applications to Proof-of-Stake Blockchains",
-      date: "AUG 2026",
-      type: "PREPRINT",
-      zenodoUrl: "https://zenodo.org/records/22040423",
-    },
-    {
-      id: "NTV-2026-05",
-      title: "NTRU-VRF: A Verifiable Random Function from NTRU Lattices with Applications to Post-Quantum Leader Election in Proof-of-Stake Blockchains",
-      date: "JUL 2026",
-      type: "PREPRINT",
-      zenodoUrl: "https://zenodo.org/records/21289851",
+      id: "QC-CBOM-2026",
+      title: "Layer-Wise Cryptographic Bill of Materials (CBOM) for PQC Readiness & India TEC Alignment",
+      date: "2026",
+      type: "TECHNICAL NOTE",
+      href: "/services/pqc-migration",
+      external: false,
+      cta: "View Blueprint",
     },
   ];
 
@@ -81,12 +78,12 @@ export default function ResearchTeaser() {
                 </div>
                 <div className="shrink-0">
                   <Link
-                    href={paper.zenodoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href={paper.href}
+                    target={paper.external ? "_blank" : undefined}
+                    rel={paper.external ? "noopener noreferrer" : undefined}
                     className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] transition-colors"
                   >
-                    Read Preprint <ArrowUpRight className="w-4 h-4" />
+                    {paper.cta} <ArrowUpRight className="w-4 h-4" />
                   </Link>
                 </div>
               </div>

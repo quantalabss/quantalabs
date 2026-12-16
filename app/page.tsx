@@ -2,45 +2,43 @@ import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import StartupPartners from "@/components/StartupPartners";
 import ProductsShowcase from "@/components/ProductsShowcase";
+import WhyLayerWiseCBOM from "@/components/WhyLayerWiseCBOM";
 import WhoWeFor from "@/components/WhoWeFor";
 import ReadinessCTA from "@/components/ReadinessCTA";
 import ResearchTeaser from "@/components/ResearchTeaser";
 import BlogTeaser from "@/components/BlogTeaser";
 
 
-const siteUrl = "https://quantalabs.cc";
+const siteUrl = "https://www.quantalabs.cc";
 const ogImage = "/seo/image.png";
 
-// CHANGED: Positioned as pure-play Frontier Cryptography & Mathematical Protocol Lab
-// DATE: 2026-11-23 | VERSION: 5.0
 export const metadata: Metadata = {
-  title:
-    "QuantaLabs | Quantum Computing & Post-Quantum Security",
+  title: {
+    absolute: "QuantaLabs | Quantum & AI Lab",
+  },
   description:
-    "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security with QuantaCipher, alongside fault-tolerant quantum compilation tooling (QSynx).",
+    "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
   alternates: {
-    canonical: siteUrl,
+    canonical: "/",
   },
   openGraph: {
-    title:
-      "QuantaLabs | Quantum Computing & Post-Quantum Security",
+    title: "QuantaLabs | Quantum & AI Lab",
     description:
-      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security with QuantaCipher.",
+      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
     url: siteUrl,
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "QuantaLabs | Quantum Computing & Post-Quantum Security",
+        alt: "QuantaLabs | Quantum & AI Lab",
       },
     ],
   },
   twitter: {
-    title:
-      "QuantaLabs | Quantum Computing & Post-Quantum Security",
+    title: "QuantaLabs | Quantum & AI Lab",
     description:
-      "Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security with QuantaCipher.",
+      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
     images: [ogImage],
   },
 };
@@ -58,7 +56,7 @@ const jsonLd = {
         url: "https://www.quantalabs.cc/logo.png",
       },
       description:
-        "QuantaLabs Private Limited builds post-quantum security software (QuantaCipher) and fault-tolerant quantum compilation tooling (QSynx).",
+        "QuantaLabs Private Limited is a Quantum & AI Lab building QuantaCipher, an all-in-one platform for post-quantum cryptography migration, AI-assisted CBOM discovery, monitoring, and compliance.",
       foundingDate: "2026-05",
       foundingLocation: {
         "@type": "Place",
@@ -71,8 +69,9 @@ const jsonLd = {
         contactType: "technical",
       },
       sameAs: [
-        "https://quantacipher.com",
+        "https://www.quantacipher.com",
         "https://github.com/quantalabss",
+        "https://linkedin.com/company/quantalabss",
       ],
     },
     {
@@ -97,6 +96,7 @@ export default function Home() {
       <Hero />
       <StartupPartners />
       <ProductsShowcase />
+      <WhyLayerWiseCBOM />
       <WhoWeFor />
       <BlogTeaser />
       <ResearchTeaser />

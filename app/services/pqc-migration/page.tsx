@@ -486,7 +486,7 @@ export default function PQCMigrationPage() {
               Patent &amp; Formal Verification
             </span>
             <h3 className="text-2xl sm:text-3xl font-display font-medium text-black mb-4">
-              Patent App No. 202641110463 &amp; NIST ACVP Certified
+              Patent App No. 202641110463 &amp; Tested vs NIST ACVP Vectors
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed mb-6 font-normal">
               Our PQC migration engine is not a wrapper over unvetted foreign dependencies. It is built in 100% pure Rust and WebAssembly, tested against over 220 official NIST ACVP validation vectors, and certified by independent cryptographic security audits.
@@ -525,7 +525,7 @@ export default function PQCMigrationPage() {
             5G Telecom Carrier Post-Quantum Suite
           </h2>
           <p className="text-gray-600 text-base leading-relaxed">
-            In partnership with QuantaCipher, we deliver four production-grade modules engineered specifically for telecom operators, mobile network operators (MNOs), and network equipment providers.
+            Through QuantaCipher, we are developing four telecom PQC modules (prototype / in development) engineered for telecom operators, mobile network operators (MNOs), and network equipment providers.
           </p>
         </div>
 

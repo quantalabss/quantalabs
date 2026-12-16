@@ -4,7 +4,8 @@ import { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Research | QuantaLabs",
+  title: "Research",
+  alternates: { canonical: "/research" },
   description:
     "Applied research on lattice-based cryptography, ZKPs, and PQC migration strategies.",
 };

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Work | QuantaLabs",
+  title: "Work",
+  alternates: { canonical: "/work" },
   description:
-    "Proof of capability: qsynx fault-tolerant Clifford+T compiler, QuantaCipher post-quantum security platform, falcon-multisig, and QUANTA research artifact.",
+    "QuantaCipher post-quantum security platform: AI-assisted layer-wise CBOM discovery, FIPS 203/204 encryption and signing APIs, monitoring, and compliance.",
 };
 
 export default function WorkPage() {
@@ -19,88 +21,62 @@ export default function WorkPage() {
             </span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#141413] mb-4">
-            Software &amp; Research Artifacts
+            QuantaCipher &amp; PQC Engineering
           </h1>
           <p className="text-base sm:text-lg text-gray-600 max-w-2xl leading-relaxed">
-            Exact implementation scope, measured benchmarks, and public package links.
+            Verified implementation scope, NIST ACVP vector testing, and independent audit status.
           </p>
         </div>
 
         <div className="space-y-8">
-          <section id="qsynx" className="bg-white border border-[#e8e6dc] p-8 shadow-sm scroll-mt-24">
-            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <h2 className="text-2xl font-display font-medium text-[#141413]">
-                QSynx <span className="text-sm font-mono text-gray-500 font-normal">(Quantum Synthesis &amp; Execution)</span>
-              </h2>
-              <span className="text-[10px] font-mono uppercase px-2.5 py-1 bg-[#FAF9F5] border border-[#e8e6dc] text-[#C04A2B]">
-                In Development &bull; Fault-Tolerant Compiler
-              </span>
-            </div>
-            <p className="text-sm text-gray-600 leading-relaxed mb-5">
-              Rust core with Python API (<code className="font-mono text-xs">OpenQASM 2.0/3.0 &rarr; optimized Clifford+T + JSON resource report</code>). Compiled 45/45 test circuits, over 10&times; faster than <code className="font-mono text-xs">pygridsynth</code> and <code className="font-mono text-xs">PyZX</code>.
-            </p>
-            <div className="p-4 bg-[#FAF9F5] border border-[#e8e6dc] text-xs font-mono text-gray-600 space-y-1.5">
-              <div>Platform: Linux-6.8.0-1073-azure-x86_64-with-glibc2.35 &bull; rustc 1.98.0 &bull; Python 3.10.12</div>
-              <div>Method: 15 circuits &times; 3 epsilons (1e-3, 1e-5, 1e-7) vs pygridsynth==2.0.0 &amp; pyzx==0.10.7</div>
-              <div>Script: .venv/bin/python bench/run_killtest.py</div>
-            </div>
-          </section>
-
           <section id="quantacipher" className="bg-white border border-[#e8e6dc] p-8 shadow-sm scroll-mt-24">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <h2 className="text-2xl font-display font-medium text-[#141413]">QuantaCipher</h2>
-              <span className="text-[10px] font-mono uppercase px-2.5 py-1 bg-[#FAF9F5] border border-[#e8e6dc] text-gray-600">
-                Post-Quantum Security Platform
+              <span className="text-[10px] font-mono uppercase px-2.5 py-1 bg-[#FAF9F5] border border-[#e8e6dc] text-[#C04A2B]">
+                All-in-One PQC Migration Platform
               </span>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
-              ML-KEM-1024 encryption, ML-DSA signing, crypto-agility, CBOM scanning, migration planning, and audit trail. Audited independently by QuantaKrypto (findings fixed). 220 NIST ACVP test cases; implements FIPS 203/204 (not CMVP-validated, not TEC certified). Provisional patent application filed 15 Sep 2026 (No. 202641110463).
+              AI-assisted layer-wise CBOM discovery (dependencies, source code, configuration, certificates and keys), FIPS 203 ML-KEM-1024 encryption, FIPS 204 ML-DSA signing, continuous drift monitoring, and CycloneDX 1.6 compliance reporting. Tested against 220 NIST ACVP vectors and independently audited by QuantaKrypto. Implements FIPS 203/204 (not CMVP-validated, not TEC certified). Provisional patent application filed 15 Sep 2026 (No. 202641110463).
             </p>
             <div className="flex flex-wrap gap-4 text-xs font-mono pt-3 border-t border-gray-100">
-              <a href="https://pypi.org/project/quantacipher" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-[#C04A2B]">
-                PyPI <ArrowUpRight className="w-3.5 h-3.5" />
+              <a
+                href="https://www.quantacipher.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-[#C04A2B] hover:underline"
+              >
+                www.quantacipher.com <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
-              <a href="https://github.com/quantalabss/quantacipher" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-[#C04A2B]">
-                GitHub (MIT) <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
-              <a href="https://crates.io/crates/quantacipher-core" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-[#C04A2B]">
-                crates.io <ArrowUpRight className="w-3.5 h-3.5" />
-              </a>
+              <Link href="/services/pqc-migration" className="inline-flex items-center gap-1 hover:text-[#C04A2B]">
+                PQC Migration Blueprint <ArrowUpRight className="w-3.5 h-3.5" />
+              </Link>
             </div>
           </section>
 
-          <section id="falcon-multisig" className="bg-white border border-[#e8e6dc] p-8 shadow-sm scroll-mt-24">
+          <section id="telecom-pqc" className="bg-white border border-[#e8e6dc] p-8 shadow-sm scroll-mt-24">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <h2 className="text-2xl font-display font-medium text-[#141413]">falcon-multisig</h2>
-              <span className="text-[10px] font-mono uppercase px-2.5 py-1 bg-[#FAF9F5] border border-[#e8e6dc] text-[#141413]">
-                Rust Crate
-              </span>
-            </div>
-            <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              Open-source Rust library for Falcon-512 M-of-N threshold signatures.
-            </p>
-            <a href="https://docs.rs/crate/falcon-multisig/0.1.0" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs font-mono hover:text-[#C04A2B]">
-              docs.rs/crate/falcon-multisig/0.1.0 <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
-          </section>
-
-          <section id="quanta" className="bg-white border border-[#e8e6dc] p-8 shadow-sm scroll-mt-24">
-            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-              <h2 className="text-2xl font-display font-medium text-[#141413]">QUANTA</h2>
+              <h2 className="text-2xl font-display font-medium text-[#141413]">5G Telecom PQC Modules</h2>
               <span className="text-[10px] font-mono uppercase px-2.5 py-1 bg-[#FAF9F5] border border-[#e8e6dc] text-gray-600">
-                Research Artifact Only &bull; Not a Product
+                Prototype | In Development
               </span>
             </div>
-            <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              Post-quantum blockchain research artifact using Falcon-512 lattice signatures.
+            <p className="text-sm text-gray-600 leading-relaxed mb-4">
+              Post-quantum 5G core prototypes for SUCI identity concealment, SBA OAuth 2.0 token signing, N32 SEPP roaming interconnect, and telecom CBOM readiness aligned with India&apos;s TEC guidance.
             </p>
-            <a href="https://github.com/quantachain/quanta" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-xs font-mono hover:text-[#C04A2B]">
-              github.com/quantachain/quanta <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
+            <div className="flex flex-wrap gap-4 text-xs font-mono pt-3 border-t border-gray-100">
+              <a
+                href="https://www.quantacipher.com/products/5g"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[#C04A2B]"
+              >
+                quantacipher.com/products/5g <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
           </section>
         </div>
       </div>
     </div>
   );
 }
-

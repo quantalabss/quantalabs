@@ -24,16 +24,16 @@ const NAV_ITEMS: NavItem[] = [
     href: "/#products",
     dropdown: [
       {
-        title: "QSynx",
-        description: "Quantum Synthesis & Execution (in development)",
-        href: "/#qsynx",
-        badge: "in development",
+        title: "QuantaCipher",
+        description: "All-in-one AI-assisted PQC migration & CBOM platform",
+        href: "/#quantacipher",
+        badge: "www.quantacipher.com",
       },
       {
-        title: "QuantaCipher",
-        description: "ML-KEM-1024, ML-DSA & CBOM security platform",
-        href: "/work#quantacipher",
-        badge: "quantacipher.com",
+        title: "Dashboard Preview",
+        description: "See Discover, Migrate, Monitor & Comply in action",
+        href: "/#dashboard-preview",
+        badge: "live preview",
       },
     ],
   },
@@ -72,7 +72,7 @@ const NAV_ITEMS: NavItem[] = [
       {
         title: "Research",
         href: "/research",
-        description: "Peer-reviewed PQC and ZKP papers",
+        description: "PQC preprints and implementation reports",
       },
       {
         title: "Careers",
@@ -98,7 +98,7 @@ const NAV_ITEMS: NavItem[] = [
       {
         title: "LinkedIn",
         description: "Professional networking",
-        href: "https://linkedin.com/company/quantachain",
+        href: "https://linkedin.com/company/quantalabss",
       },
     ],
   },
@@ -227,7 +227,7 @@ export default function Navbar() {
           {/* 3. Action Buttons */}
           <div className="hidden md:flex items-center space-x-4">
             <a
-              href="https://linkedin.com/company/quantachain"
+              href="https://linkedin.com/company/quantalabss"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 text-gray-400 hover:text-black transition-colors"

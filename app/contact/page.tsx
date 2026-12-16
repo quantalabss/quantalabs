@@ -4,7 +4,8 @@ import { Metadata } from "next";
 import ContactPageForm from "@/components/ContactPageForm";
 
 export const metadata: Metadata = {
-  title: "Contact | QuantaLabs",
+  title: "Contact",
+  alternates: { canonical: "/contact" },
   description: "Get in touch for CBOM audits and PQC migration services.",
 };
 

@@ -13,9 +13,10 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Us | QuantaLabs - Quantum Computing Software & Post-Quantum Security",
+  title: "Company",
   description:
-    "QuantaLabs Private Limited is a research-led, founder-led quantum computing software company building fault-tolerant compilation tools and post-quantum security.",
+    "QuantaLabs Private Limited is a Quantum & AI Lab in Coimbatore building QuantaCipher for AI-assisted post-quantum cryptography migration.",
+  alternates: { canonical: "/company" },
 };
 
 export default function AboutUsPage() {
@@ -216,7 +217,7 @@ export default function AboutUsPage() {
                     <div>
                       <h4 className="text-sm font-semibold text-[#141413] mb-1">Deployment &amp; Fixed-Scope Pilots</h4>
                       <p className="text-xs text-gray-600 leading-relaxed">
-                        Delivering verified tooling across <strong>QSynx</strong> (Quantum Synthesis &amp; Execution, in development) and <strong>QuantaCipher</strong> for post-quantum cryptography and CBOM migration.
+                        Delivering AI-assisted CBOM discovery, migration planning, monitoring, and compliance reporting with <strong>QuantaCipher</strong>.
                       </p>
                     </div>
                   </div>
@@ -228,25 +229,25 @@ export default function AboutUsPage() {
                   Two Core Capabilities
                 </h2>
                 <p>
-                  Our systems serve as proof of capability across quantum computing software and post-quantum security:
+                  Our platform focuses on AI-defended post-quantum security:
                 </p>
 
                 <div className="space-y-4 mt-6">
-                  {/* Pillar 1: QSynx */}
+                  {/* Pillar 1: AI-Assisted PQC Migration */}
                   <div className="p-6 bg-white border border-[#e8e6dc] hover:border-[#C04A2B] transition-colors rounded-lg group">
                     <div className="flex items-center justify-between mb-2">
                       <div className="flex items-center gap-2">
                         <Network className="w-4 h-4 text-[#C04A2B]" />
                         <h3 className="text-lg font-display font-medium text-[#141413]">
-                          QSynx (Quantum Synthesis &amp; Execution)
+                          AI-Assisted PQC Migration &amp; CBOM
                         </h3>
                       </div>
                       <span className="text-[10px] font-mono px-2 py-0.5 bg-[#FAF9F5] border border-[#e8e6dc] text-[#C04A2B] rounded">
-                        In Development
+                        Core Focus
                       </span>
                     </div>
                     <p className="text-sm text-gray-600 mb-1">
-                      Fault-tolerant Clifford+T quantum circuit compiler with a Rust core and Python API. Compiled 45/45 test circuits, over 10&times; faster than pygridsynth and PyZX.
+                      Automated CycloneDX 1.6 Cryptographic Bill of Materials (CBOM) discovery, risk prioritization, continuous posture monitoring, and compliance reporting aligned with NIST, India&apos;s TEC, and NQM.
                     </p>
                   </div>
 

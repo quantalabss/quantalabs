@@ -41,7 +41,7 @@ export default function StartupPartners() {
     <section className="pt-4 pb-12 sm:pt-6 sm:pb-16 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className="text-center text-[11px] font-mono tracking-[0.22em] text-gray-500 uppercase mb-8">
-          Backed by leading startup programs
+          Supported by startup programs
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-8 items-center justify-items-center">

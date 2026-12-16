@@ -4,7 +4,8 @@ import { Check, ShieldCheck, ArrowRight } from "lucide-react";
 import DeveloperProgramForm from "@/components/DeveloperProgramForm";
 
 export const metadata: Metadata = {
-  title: "Developer Program | QuantaLabs",
+  title: "Developer Program",
+  alternates: { canonical: "/developer-program" },
   description:
     "Join the QuantaLabs Quantum Security Developer Program for a free PQC consultation, CBOM scan, and direct engineering support.",
 };

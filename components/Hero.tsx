@@ -100,20 +100,23 @@ export default function Hero() {
           {/* Left: Headline & Copy */}
           <div className="w-full lg:w-[55%] text-center lg:text-left flex flex-col items-center lg:items-start">
             <div className="max-w-3xl">
+              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-[0.2em] block mb-4 font-semibold">
+                Quantum &amp; AI Lab
+              </span>
               <h1 className="text-4xl sm:text-5xl lg:text-[3.85rem] font-display font-medium tracking-tight text-[#141413] mb-6 leading-[1.08]">
-                Quantum Computing
+                Quantum-Safe
                 <br />
-                <span className="text-[#C04A2B]">&amp;</span> Security<span className="text-[#C04A2B]">.</span>
+                Security<span className="text-[#C04A2B]">,</span> AI-Defended<span className="text-[#C04A2B]">.</span>
               </h1>
             </div>
 
             <p className="text-lg sm:text-xl text-gray-600 leading-relaxed font-normal max-w-xl mb-9">
-              Find quantum-vulnerable encryption in your codebase and upgrade to NIST post-quantum security.
+              AI-assisted, layer-wise Cryptographic Bill of Materials (CBOM) discovery first, then NIST PQC migration, continuous monitoring, and compliance with QuantaCipher.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
               <a
-                href="https://quantacipher.com"
+                href="https://www.quantacipher.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center justify-center gap-2 px-8 py-4 bg-transparent text-[#141413] border border-[#141413] font-mono text-xs uppercase tracking-widest hover:bg-[#141413] hover:text-white transition-all shadow-sm"
@@ -122,10 +125,10 @@ export default function Hero() {
                 <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
               <Link
-                href="/developer-program"
+                href="/services/pqc-migration"
                 className="group flex items-center justify-center gap-2 px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-all shadow-md"
               >
-                <span>Join Developer Program</span>
+                <span>PQC Migration</span>
               </Link>
             </div>
           </div>

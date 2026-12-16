@@ -2,7 +2,8 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "PQC Readiness Audit | QuantaLabs",
+  title: "PQC Audit",
+  alternates: { canonical: "/services/pqc-audit" },
   description:
     "Download the QuantaLabs Post-Quantum Cryptography Readiness Assessment template to prepare your organization for the PQC migration.",
 };

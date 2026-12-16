@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: 'QuantaLabs',
     short_name: 'QuantaLabs',
     description:
-      'QuantaLabs Private Limited builds post-quantum security software (QuantaCipher) and fault-tolerant quantum compilation tooling (QSynx).',
+      'QuantaLabs Private Limited is a Quantum & AI Lab building QuantaCipher for AI-assisted post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.',
     start_url: '/',
     display: 'standalone',
     background_color: '#FAF9F5',
