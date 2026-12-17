@@ -1,21 +1,22 @@
 import { NextResponse } from "next/server";
 import dbConnect from "@/lib/mongodb";
 import Contact from "@/models/Contact";
+import { escapeHtml, sendLeadEmail } from "@/lib/notify";
 
 export async function POST(req: Request) {
   try {
     await dbConnect();
-    
+
     const body = await req.json();
     const { name, company, email, topic, message } = body;
-    
+
     if (!name || !email || !topic || !message) {
       return NextResponse.json(
         { error: "Missing required fields" },
         { status: 400 }
       );
     }
-    
+
     const newContact = await Contact.create({
       name,
       company,
@@ -23,7 +24,22 @@ export async function POST(req: Request) {
       topic,
       message,
     });
-    
+
+    await sendLeadEmail({
+      subject: `[QuantaLabs] ${topic} from ${name}${company ? ` (${company})` : ""}`,
+      replyTo: email,
+      html: `
+        <h2>New Website Inquiry (quantalabs.cc)</h2>
+        <p><strong>Name:</strong> ${escapeHtml(String(name))}</p>
+        <p><strong>Company:</strong> ${escapeHtml(String(company || "—"))}</p>
+        <p><strong>Email:</strong> ${escapeHtml(String(email))}</p>
+        <p><strong>Topic:</strong> ${escapeHtml(String(topic))}</p>
+        <hr />
+        <p><strong>Message:</strong></p>
+        <p>${escapeHtml(String(message)).replace(/\n/g, "<br/>")}</p>
+      `,
+    });
+
     return NextResponse.json({ success: true, data: newContact }, { status: 201 });
   } catch (error: unknown) {
     console.error("Error creating contact:", error);
