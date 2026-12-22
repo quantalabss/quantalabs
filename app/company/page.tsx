@@ -265,7 +265,7 @@ export default function AboutUsPage() {
                       </span>
                     </div>
                     <p className="text-sm text-gray-600 mb-3">
-                      ML-KEM-1024 encryption, ML-DSA signing, crypto-agility, CBOM scanning, migration planning, and audit trails. Independently audited by QuantaKrypto (findings fixed); 220 NIST ACVP test cases (not CMVP-validated, not TEC certified). Provisional patent application filed 15 Sep 2026 (No. 202641110463).
+                      ML-KEM-1024 encryption, ML-DSA signing, crypto-agility, 8-layer CBOM scanning (<code className="font-mono text-xs">qcbom</code> + <code className="font-mono text-xs">cdxgen</code>), repository-wise migration planning, and audit trails. Member of the PKI Consortium (PKIC). Independently audited by QuantaKrypto (findings fixed); 220 NIST ACVP test cases (not CMVP-validated, not TEC certified). Provisional patent application filed 15 Sep 2026: <em>Cross-Runtime, Dual-Mode Post-Quantum Data Isolation</em> (No. 202641110463).
                     </p>
                     <div className="flex flex-wrap items-center gap-4 text-xs font-mono">
                       <Link href="https://pypi.org/project/quantacipher" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-black flex items-center gap-1">

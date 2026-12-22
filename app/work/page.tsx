@@ -37,7 +37,7 @@ export default function WorkPage() {
               </span>
             </div>
             <p className="text-sm text-gray-600 leading-relaxed mb-4">
-              AI-assisted layer-wise CBOM discovery (dependencies, source code, configuration, certificates and keys), FIPS 203 ML-KEM-1024 encryption, FIPS 204 ML-DSA signing, continuous drift monitoring, and CycloneDX 1.6 compliance reporting. Tested against 220 NIST ACVP vectors and independently audited by QuantaKrypto. Implements FIPS 203/204 (not CMVP-validated, not TEC certified). Provisional patent application filed 15 Sep 2026 (No. 202641110463).
+              8-layer CBOM discovery combining our proprietary <code className="font-mono text-xs">qcbom</code> engine and <code className="font-mono text-xs">cdxgen</code> (dependencies, source/AST, configuration, certificates and keys, binary inspection, static rules, AI triage, and explicit coverage gaps), FIPS 203 ML-KEM-1024 encryption, FIPS 204 ML-DSA signing, repository-wise drift monitoring, and CycloneDX 1.6 compliance reporting. Tested against 220 NIST ACVP vectors and independently audited by QuantaKrypto. Implements FIPS 203/204 (not CMVP-validated, not TEC certified). Provisional patent application filed 15 Sep 2026: <em>Cross-Runtime, Dual-Mode Post-Quantum Data Isolation</em> (No. 202641110463).
             </p>
             <div className="flex flex-wrap gap-4 text-xs font-mono pt-3 border-t border-gray-100">
               <a
@@ -47,6 +47,30 @@ export default function WorkPage() {
                 className="inline-flex items-center gap-1 text-[#C04A2B] hover:underline"
               >
                 www.quantacipher.com <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href="https://www.quantacipher.com/case-studies"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[#C04A2B]"
+              >
+                CBOM Case Studies <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href="https://www.quantacipher.com/cbom-viewer"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[#C04A2B]"
+              >
+                CBOM Viewer <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href="https://www.quantacipher.com/security"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-[#C04A2B]"
+              >
+                Security &amp; Trust Pack <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
               <Link href="/services/pqc-migration" className="inline-flex items-center gap-1 hover:text-[#C04A2B]">
                 PQC Migration Blueprint <ArrowUpRight className="w-3.5 h-3.5" />

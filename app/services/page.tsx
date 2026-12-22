@@ -181,7 +181,7 @@ export default function ServicesPage() {
               </h3>
 
               <p className="text-sm text-gray-600 leading-relaxed font-normal mb-8">
-                Complimentary technical onboarding for engineering teams adopting <strong className="text-black font-semibold">QuantaCipher</strong>. Work directly with the core engineer who built it—no sales layers.
+                Complimentary technical onboarding for engineering teams adopting <strong className="text-black font-semibold">QuantaCipher</strong>. Work directly with the core engineer who built it, with no sales layers.
               </p>
 
               <div className="space-y-3.5 mb-8">
