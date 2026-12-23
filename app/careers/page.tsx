@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
+import { CareersBoard, JobPosting } from "@/components/CareersBoard";
 
 export const metadata: Metadata = {
   title: "Careers",
@@ -8,17 +9,30 @@ export const metadata: Metadata = {
     "Post-quantum cryptography internships, strategic advisory, and contractual migration engineering opportunities at QuantaLabs.",
 };
 
-const OPEN_POSITIONS = [
+const OPEN_POSITIONS: JobPosting[] = [
   {
     id: "PQC-INTERN",
     role: "Post-Quantum Cryptography Intern",
     type: "1 - 3 MONTHS · UNPAID",
     location: "COIMBATORE / REMOTE",
     department: "TRAINING & RESEARCH",
-    lookingFor:
-      "College students and recent graduates with strong programming skills who want hands-on exposure to post-quantum cryptography and cryptographic migration.",
-    whatWeProvide:
-      "Structured PQC domain training pairing your coding foundation with applied cryptography expertise, plus an Internship Completion Certificate and course completion credentials.",
+    about:
+      "For college students and recent graduates with strong programming skills seeking hands-on exposure to post-quantum cryptography and migration tooling.",
+    responsibilities: [
+      "Implement and test cryptographic discovery workflows and PQC migration utilities.",
+      "Build test suites and benchmarks around NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and CycloneDX CBOMs.",
+      "Pair your software engineering foundation with structured applied-cryptography domain training.",
+    ],
+    requirements: [
+      "Currently enrolled in or recently graduated from CS, IT, ECE, EEE, or a related technical degree.",
+      "Solid coding fundamentals in Rust, Python, TypeScript, or Java.",
+      "Strong curiosity for cryptography, AppSec tooling, or systems programming.",
+    ],
+    terms: [
+      "Duration: 1 to 3 months (unpaid training internship).",
+      "Structured PQC domain training and coursework.",
+      "Internship Completion Certificate and course completion credentials upon completion.",
+    ],
   },
   {
     id: "PQC-ADVISOR",
@@ -26,10 +40,21 @@ const OPEN_POSITIONS = [
     type: "EQUITY-BASED",
     location: "REMOTE",
     department: "ADVISORY",
-    lookingFor:
-      "Industry leaders with 10+ years of experience in post-quantum migration, enterprise cybersecurity, or telecom networks who want to guide QuantaLabs' strategy and enterprise adoption.",
-    whatWeProvide:
-      "An equity-based advisory role collaborating directly with the founder on technical positioning, enterprise partnerships, and market expansion.",
+    about:
+      "For experienced industry leaders (10+ years) in post-quantum migration, enterprise cybersecurity, or telecom who want to advise QuantaLabs.",
+    responsibilities: [
+      "Advise the founder on enterprise PQC adoption, pilot positioning, and go-to-market strategy.",
+      "Review product direction and regulatory alignment across NIST, CNSA 2.0, CERT-In, and telecom standards.",
+      "Support strategic enterprise and partner introductions where appropriate.",
+    ],
+    requirements: [
+      "10+ years of leadership or principal experience in cybersecurity, PKI/cryptography, or telecom networks.",
+      "Track record working with enterprise CISOs, security architects, or standards bodies.",
+    ],
+    terms: [
+      "Equity-based advisory engagement.",
+      "Flexible cadence collaborating directly with the founder.",
+    ],
   },
   {
     id: "PQC-CONTRACT",
@@ -37,10 +62,21 @@ const OPEN_POSITIONS = [
     type: "CONTRACT · PROJECT-BASED",
     location: "REMOTE",
     department: "DELIVERY",
-    lookingFor:
-      "Experienced engineers with hands-on expertise in post-quantum cryptography, CBOM tooling, or cryptographic software migrations.",
-    whatWeProvide:
-      "Membership in our vetted contractor bench — when client migration engagements or pilot projects open, we engage you directly on a contractual basis.",
+    about:
+      "For experienced engineers in post-quantum software and cryptographic migrations to join our vetted contractor bench for client engagements.",
+    responsibilities: [
+      "Execute cryptographic inventory (CBOM) analysis and PQC migration planning on client codebases.",
+      "Replace classical RSA/ECC usage with NIST FIPS 203/204 and hybrid schemes using QuantaCipher SDKs.",
+      "Support enterprise and telecom pilot delivery alongside the core team.",
+    ],
+    requirements: [
+      "Hands-on experience with cryptography, PKI/TLS, or post-quantum migration engineering.",
+      "Production fluency in Rust, C/C++, Java, Python, or Go.",
+    ],
+    terms: [
+      "Project-based contractual engagement.",
+      "We contact you directly when client migration scopes match your expertise.",
+    ],
   },
 ];
 
@@ -50,86 +86,62 @@ export default function CareersPage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Page Header */}
-        <div className="mb-16 pb-12 border-b border-gray-200">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-gray-200 mb-8 shadow-sm">
+        <div className="mb-14 pb-10 border-b border-gray-200">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-gray-200 mb-6 shadow-sm">
             <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
             <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">
               Careers
             </span>
           </div>
-          <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#141413] leading-[1.05]">
-            Build the <br />
-            <span className="text-gray-400">safeguards.</span>
+          <h1 className="text-5xl md:text-6xl font-display font-medium tracking-tight text-[#141413] leading-[1.08]">
+            Work on post-quantum <br />
+            <span className="text-gray-400">security.</span>
           </h1>
-          <p className="mt-8 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
-            Three ways to work with QuantaLabs across post-quantum training, strategic advisory, and contractual migration delivery.
+          <p className="mt-6 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
+            Open opportunities at QuantaLabs across post-quantum training, strategic advisory, and contractual migration engineering.
           </p>
         </div>
 
-        {/* How to Apply notice */}
-        <div className="bg-white border border-[#C04A2B] p-8 mb-12 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6 relative overflow-hidden">
-          <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none" />
-          <div className="relative z-10">
-            <p className="text-sm font-medium text-[#141413] mb-1">
-              To apply, email your resume or profile to:
+        {/* Selection Process */}
+        <div className="grid md:grid-cols-3 gap-4 mb-12">
+          {[
+            { step: "01", title: "Apply Online or via Email", desc: "Submit your profile through the role form or email hr@quantalabs.cc." },
+            { step: "02", title: "Technical / Founder Chat", desc: "Direct conversation focused on your engineering or domain background." },
+            { step: "03", title: "Onboarding", desc: "Start your internship cohort, advisory cadence, or contractor bench onboarding." },
+          ].map((item) => (
+            <div key={item.step} className="bg-white border border-[#e8e6dc] p-5 shadow-sm">
+              <span className="font-mono text-[10px] text-[#C04A2B] uppercase tracking-widest">
+                Step {item.step}
+              </span>
+              <h2 className="text-base font-display font-medium text-[#141413] mt-1">
+                {item.title}
+              </h2>
+              <p className="text-xs text-gray-600 mt-1.5 leading-relaxed">
+                {item.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        {/* Job Postings */}
+        <CareersBoard positions={OPEN_POSITIONS} />
+
+        {/* Direct Email Footer */}
+        <div className="mt-12 bg-white border border-[#e8e6dc] p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-sm">
+          <div>
+            <p className="text-sm font-medium text-[#141413]">
+              Prefer to apply directly by email?
             </p>
-            <p className="text-xs text-gray-500 mt-1 font-normal">
-              Include the role title in the subject line.
+            <p className="text-xs text-gray-500 mt-1">
+              Send your resume or GitHub/LinkedIn profile with the role title in the subject line.
             </p>
           </div>
           <a
             href="mailto:hr@quantalabs.cc"
-            className="relative z-10 inline-flex items-center gap-2 px-6 py-3 bg-[#C04A2B] text-white font-mono text-[10px] uppercase tracking-widest hover:bg-[#141413] transition-all shadow-sm shrink-0"
+            className="inline-flex items-center gap-2 px-5 py-2.5 border border-[#141413] hover:bg-[#141413] hover:text-white text-[#141413] font-mono text-[11px] uppercase tracking-wider transition-colors shrink-0"
           >
-            hr@quantalabs.cc <ArrowUpRight className="w-4 h-4" />
+            hr@quantalabs.cc <ArrowUpRight className="w-3.5 h-3.5" />
           </a>
-        </div>
-
-        {/* Roles */}
-        <div className="flex flex-col gap-6">
-          {OPEN_POSITIONS.map((job) => (
-            <a
-              key={job.id}
-              href={`mailto:hr@quantalabs.cc?subject=${encodeURIComponent(`Application: ${job.role}`)}`}
-              className="group block p-6 md:p-8 bg-white border border-[#e8e6dc] hover:border-[#C04A2B] transition-colors shadow-sm relative overflow-hidden"
-            >
-              <div className="absolute top-0 right-0 w-1 h-full bg-[#C04A2B] opacity-0 group-hover:opacity-100 transition-opacity" />
-
-              <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="font-mono text-[9px] text-white bg-[#C04A2B] px-2 py-0.5 uppercase tracking-widest">
-                    {job.type}
-                  </span>
-                  <span className="font-mono text-[9px] text-gray-500 uppercase tracking-widest border border-gray-200 px-2 py-0.5">
-                    {job.department}
-                  </span>
-                  <span className="font-mono text-[9px] text-gray-500 uppercase tracking-widest border border-gray-200 px-2 py-0.5">
-                    {job.location}
-                  </span>
-                </div>
-                <ArrowUpRight className="w-4 h-4 text-gray-400 group-hover:text-[#C04A2B] transition-colors" />
-              </div>
-
-              <h2 className="text-2xl font-display font-medium text-[#141413] mb-4">
-                {job.role}
-              </h2>
-
-              <div className="grid md:grid-cols-2 gap-4 text-sm text-gray-600 leading-relaxed">
-                <div>
-                  <span className="block font-mono text-[10px] uppercase tracking-widest text-gray-400 mb-1">
-                    What we are looking for
-                  </span>
-                  <p>{job.lookingFor}</p>
-                </div>
-                <div>
-                  <span className="block font-mono text-[10px] uppercase tracking-widest text-gray-400 mb-1">
-                    What we provide
-                  </span>
-                  <p>{job.whatWeProvide}</p>
-                </div>
-              </div>
-            </a>
-          ))}
         </div>
       </div>
     </div>
