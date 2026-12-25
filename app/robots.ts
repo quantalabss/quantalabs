@@ -1,13 +1,29 @@
 import { MetadataRoute } from 'next'
 
-export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'https://www.quantalabs.cc'
+const BOT_AGENTS = [
+  '*',
+  'Googlebot',
+  'Google-Extended',
+  'Google-InspectionTool',
+  'Bingbot',
+  'GPTBot',
+  'OAI-SearchBot',
+  'ChatGPT-User',
+  'ClaudeBot',
+  'Claude-User',
+  'Claude-SearchBot',
+  'Claude-Web',
+  'PerplexityBot',
+  'Applebot',
+]
 
+export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: '*',
+    rules: BOT_AGENTS.map((userAgent) => ({
+      userAgent,
       allow: '/',
-    },
-    sitemap: `${baseUrl}/sitemap.xml`,
+    })),
+    sitemap: 'https://www.quantalabs.cc/sitemap.xml',
+    host: 'https://www.quantalabs.cc',
   }
 }
