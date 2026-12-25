@@ -12,16 +12,16 @@ export const metadata: Metadata = {
 const OPEN_POSITIONS: JobPosting[] = [
   {
     id: "PQC-INTERN",
-    role: "Post-Quantum Cryptography Intern",
+    role: "Quantum Security Intern",
     type: "1 - 3 MONTHS · UNPAID",
     location: "COIMBATORE / REMOTE",
     department: "TRAINING & RESEARCH",
     about:
-      "For college students and recent graduates with strong programming skills seeking hands-on exposure to post-quantum cryptography and migration tooling.",
+      "For college students and recent graduates interested in protecting software and infrastructure against quantum-era threats, with hands-on training in post-quantum cryptography, security tooling, and migration engineering.",
     responsibilities: [
-      "Implement and test cryptographic discovery workflows and PQC migration utilities.",
-      "Build test suites and benchmarks around NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and CycloneDX CBOMs.",
-      "Pair your software engineering foundation with structured applied-cryptography domain training.",
+      "Research quantum risks and help assess cryptographic assets across source code, systems, and dependencies.",
+      "Support cryptographic discovery, post-quantum migration tooling, and NIST FIPS 203/204 test workflows.",
+      "Build security tests and benchmarks for ML-KEM, ML-DSA, TLS, API security, and CycloneDX CBOMs.",
     ],
     requirements: [
       "Currently enrolled in or recently graduated from CS, IT, ECE, EEE, or a related technical degree.",
