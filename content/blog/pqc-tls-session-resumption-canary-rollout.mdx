@@ -1,0 +1,42 @@
+---
+title: "Shipping Post-Quantum TLS Without Breaking Production: Bottlenecks, Session Resumption, and Canary Rollouts"
+date: "2026-12-25"
+author: "QuantaLabs Engineering"
+excerpt: "How engineering teams ship NIST FIPS 203 (ML-KEM) and NSA CNSA 2.0 transitions in production using TLS session caching, session tickets, traffic shadowing, and canary rollouts — without downtime or latency spikes."
+image: "/images/blog/hybrid-hero.jpg"
+---
+
+NIST has already standardized the math (FIPS 203 ML-KEM and FIPS 204 ML-DSA), NSA CNSA 2.0 timelines are set, and Indian regulators across banking and telecom (RBI Q-SAFE, SEBI CSCRF, and DoT/TEC) are pushing enterprises toward quantum-safe readiness. Yet most post-quantum cryptography (PQC) rollouts stall before production — not because the math is unproven, but because shipping new cryptography into live traffic is a systems engineering problem.
+
+You cannot flip a production cluster from classical ECDHE/RSA to hybrid ML-KEM overnight. Here is how to engineer a zero-downtime migration using the same traffic-control patterns modern platform teams already trust.
+
+## 1. Where PQC Actually Hurts Performance (And Where It Doesn't)
+
+Before optimizing, measure where the real overhead sits:
+
+* **CPU (Symmetric stays fast):** AES-256-GCM and ChaCha20-Poly1305 remain quantum-resistant at 256-bit keys and run with negligible CPU impact thanks to AES-NI and ARMv8 crypto hardware acceleration.
+* **Memory (Larger handshake state):** Hybrid X25519 + ML-KEM-768 keys and ciphertexts are roughly 1,100–1,200 bytes each (versus 32 bytes for X25519 alone). At high concurrent connection counts, TLS termination proxies and ingress controllers hold noticeably more per-handshake memory.
+* **Latency (Concentrated in the initial handshake):** Almost all cryptographic latency happens during the **initial TLS handshake** (larger ClientHello/ServerHello messages and key encapsulation). Once the session is established, bulk data transmission adds zero extra cryptographic latency.
+
+## 2. Mitigation: TLS Session Caching & Session Tickets
+
+Because PQC overhead lives in the initial handshake, the cleanest way to eliminate repeat latency is **TLS session resumption**:
+
+* **Session Caching (Server-side):** The TLS terminator stores negotiated session parameters keyed by a session ID so returning clients resume without repeating full asymmetric PQC negotiation.
+* **Session Tickets (Stateless / Client-side):** Encrypted session state is handed to the client in a ticket (rotated regularly with strong symmetric ticket keys), allowing any backend edge node to resume the session statelessly.
+* **Result:** Repeat connections bypass full ML-KEM asymmetric negotiation entirely and drop straight back to fast symmetric encryption.
+
+## 3. Zero-Downtime Migration Pathways
+
+Never cut over 100% of production traffic in one step. Sequence the rollout in four stages:
+
+1. **Shadowing (Passive Verification):** Mirror live production traffic to a PQC-enabled staging or shadow ingress. Verify certificate chains, MTU/fragmentation behavior, and middlebox compatibility with zero user impact.
+2. **Canary Deployment:** Route a small slice (1%–5%) of real traffic through hybrid X25519 + ML-KEM-768 endpoints via your service mesh or ingress controller.
+3. **Cryptographic Telemetry:** Track handshake duration (p50/p95/p99), TLS alert rates, handshake fallback ratios, and session resumption hit rates throughout the canary window.
+4. **Traffic Splitting & Cutover:** Incrementally shift traffic (10% → 25% → 50% → 100%) as telemetry stays green, and only deprecate classical-only cipher suites after full client compatibility is confirmed.
+
+---
+
+### Start With an Accurate Cryptographic Inventory
+
+Before you can canary-test a TLS endpoint or upgrade an SDK, you need to know exactly where RSA, ECDSA, and legacy TLS live across your code, dependencies, configs, and certificates. [QuantaCipher](https://www.quantacipher.com) maps your codebase into a deterministic CycloneDX 1.6 CBOM and gives your team a prioritized migration plan — alongside pure-Rust, TypeScript, Python, and WebAssembly PQC SDKs.

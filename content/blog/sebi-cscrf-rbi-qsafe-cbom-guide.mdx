@@ -1,0 +1,33 @@
+---
+title: "SEBI CSCRF & RBI Q-SAFE: How to Build an Audit-Ready Cryptographic Bill of Materials (CBOM)"
+date: "2026-12-25"
+author: "QuantaLabs Engineering"
+excerpt: "A practical engineering checklist for Indian banks, NBFCs, fintechs, and market infrastructure institutions preparing cryptographic inventories under SEBI CSCRF and RBI Q-SAFE."
+image: "/images/blog/hybrid-hero.jpg"
+---
+
+For Indian financial institutions, NBFCs, payment aggregators, and telecom operators, post-quantum readiness is no longer a theoretical research topic — it is an **audit and governance requirement** under frameworks like **SEBI CSCRF**, **RBI Q-SAFE**, **ISO 27001 A.10**, and **CERT-In** guidelines.
+
+When an auditor asks *"Where is RSA, ECC, MD5, or TLS 1.1 used across your applications?"*, spreadsheets maintained by hand go stale in a week. You need an automated, reproducible **Cryptographic Bill of Materials (CBOM)** in CycloneDX 1.6 format.
+
+## What Auditors and Security Teams Actually Need to See
+
+A useful CBOM is not a wall of regex false positives from source comments. To pass internal security review and external audits, your inventory must separate:
+
+1. **Dependencies & Lockfiles:** Which third-party Java (`pom.xml`), Node.js (`package-lock.json`), Python (`requirements.txt`), or Go modules bring in crypto libraries like BouncyCastle, `jsonwebtoken`, or `cryptography`.
+2. **Active Source Code Calls:** Actual AST-verified calls to `Cipher.getInstance`, `Signature`, `crypto.createCipheriv`, `hashlib`, or OpenSSL `EVP_*` — with exact file paths and line numbers.
+3. **Configuration & TLS Profiles:** Hardcoded `TLSv1.0` / `TLSv1.1`, weak cipher suites, and JWT signing algorithms (`RS256`, `ES256`) in YAML, JSON, `.env`, and nginx configs.
+4. **Certificates & Keystores:** X.509 PEM/DER certificates, PKCS#12 (`.p12`), and Java KeyStores (`.jks`) — including test fixtures that should never reach production.
+
+## Real-World Example: Identity Providers (Keycloak)
+
+Identity providers are one of the highest-leverage PQC choke points in any BFSI stack because every OIDC ID token and SAML assertion relies on RSA or ECDSA. When we scanned [Keycloak 26.8.3](https://www.quantacipher.com/case-studies/keycloak) with [QuantaCipher](https://www.quantacipher.com), static analysis surfaced 1,679 packages, 34 confirmed source AST calls, and 24 X.509 certificate artifacts in a single deterministic report.
+
+## Step-by-Step Rollout for Engineering Teams
+
+1. **Baseline your top 5–10 repositories** (auth/IAM, payment gateways, API edges, mobile backends) with a deterministic CycloneDX 1.6 CBOM scanner.
+2. **Separate confirmed calls from noise** so developers only fix real cryptographic usage.
+3. **Gate pull requests in CI/CD** using SARIF 2.1.0 checks so new `MD5`, `SHA-1`, or `RSA-1024` regressions cannot merge.
+4. **Export CycloneDX 1.6 JSON + Executive PDF** for compliance tracking.
+
+You can explore live public inventories on [QuantaCipher](https://www.quantacipher.com/case-studies) or inspect any CycloneDX 1.6 CBOM directly in your browser using the [QuantaCipher CBOM Viewer](https://www.quantacipher.com/cbom-viewer).

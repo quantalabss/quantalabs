@@ -60,6 +60,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/blog/pqc-tls-session-resumption-canary-rollout`,
+      lastModified: new Date('2026-12-25T00:00:00Z'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blog/sebi-cscrf-rbi-qsafe-cbom-guide`,
+      lastModified: new Date('2026-12-25T00:00:00Z'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blog/cyclonedx-1-6-cbom-inspection-guide`,
+      lastModified: new Date('2026-12-25T00:00:00Z'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blog/hybrid-pqc-zero-downtime-migration`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/blog/cbom-quantacipher-insight-generation`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/blog/india-quantum-safe-compliance-timeline`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/company`,
       lastModified,
       changeFrequency: 'monthly',
