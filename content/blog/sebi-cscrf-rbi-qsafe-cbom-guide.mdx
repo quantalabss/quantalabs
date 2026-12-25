@@ -1,33 +1,67 @@
 ---
-title: "SEBI CSCRF & RBI Q-SAFE: How to Build an Audit-Ready Cryptographic Bill of Materials (CBOM)"
+title: "SEBI CSCRF, RBI Q-SAFE & DoT/TEC: What Indian Enterprises Actually Need for Quantum-Safe Compliance"
 date: "2026-12-25"
 author: "QuantaLabs Engineering"
-excerpt: "A practical engineering checklist for Indian banks, NBFCs, fintechs, and market infrastructure institutions preparing cryptographic inventories under SEBI CSCRF and RBI Q-SAFE."
+excerpt: "A practical breakdown of India's post-quantum regulatory push — RBI's SETU framework, SEBI CSCRF cryptographic inventory mandates, DoT/TEC telecom guides, and how to build an audit-ready CBOM."
 image: "/images/blog/hybrid-hero.jpg"
 ---
 
-For Indian financial institutions, NBFCs, payment aggregators, and telecom operators, post-quantum readiness is no longer a theoretical research topic — it is an **audit and governance requirement** under frameworks like **SEBI CSCRF**, **RBI Q-SAFE**, **ISO 27001 A.10**, and **CERT-In** guidelines.
+India's financial and telecom regulators have moved well past awareness papers on quantum computing. Between the **National Quantum Mission (NQM)**, the Reserve Bank of India's **Q-SAFE** committee, **SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF)**, and the **Department of Telecommunications (DoT) / TEC** technical guides, regulated Indian enterprises are now expected to demonstrate concrete **quantum-safe readiness**.
 
-When an auditor asks *"Where is RSA, ECC, MD5, or TLS 1.1 used across your applications?"*, spreadsheets maintained by hand go stale in a week. You need an automated, reproducible **Cryptographic Bill of Materials (CBOM)** in CycloneDX 1.6 format.
+For CISOs, security architects, and engineering leads at banks, NBFCs, brokers, payment aggregators, and telecom operators, the challenge is translating regulatory language into an engineering plan that actually survives an audit.
 
-## What Auditors and Security Teams Actually Need to See
+---
 
-A useful CBOM is not a wall of regex false positives from source comments. To pass internal security review and external audits, your inventory must separate:
+## 1. Why Regulators Are Moving Now: HNDL and TNFL
 
-1. **Dependencies & Lockfiles:** Which third-party Java (`pom.xml`), Node.js (`package-lock.json`), Python (`requirements.txt`), or Go modules bring in crypto libraries like BouncyCastle, `jsonwebtoken`, or `cryptography`.
-2. **Active Source Code Calls:** Actual AST-verified calls to `Cipher.getInstance`, `Signature`, `crypto.createCipheriv`, `hashlib`, or OpenSSL `EVP_*` — with exact file paths and line numbers.
-3. **Configuration & TLS Profiles:** Hardcoded `TLSv1.0` / `TLSv1.1`, weak cipher suites, and JWT signing algorithms (`RS256`, `ES256`) in YAML, JSON, `.env`, and nginx configs.
-4. **Certificates & Keystores:** X.509 PEM/DER certificates, PKCS#12 (`.p12`), and Java KeyStores (`.jks`) — including test fixtures that should never reach production.
+Indian policy documents focus on two distinct threats that exist **before** large-scale fault-tolerant quantum computers are publicly announced:
 
-## Real-World Example: Identity Providers (Keycloak)
+* **HNDL (Harvest Now, Decrypt Later):** Adversaries intercept and archive encrypted interbank traffic, customer KYC payloads, or telecom backhaul sessions today, waiting to decrypt them once cryptographically relevant quantum computers arrive. Any data that must remain confidential for 5–15 years is already at risk.
+* **TNFL (Trust Now, Forge Later):** Root certificates, code-signing keys, and long-lived asymmetric identities built on RSA or ECDSA can be forged once Shor's algorithm becomes practical, undermining trust across clearing systems, API gateways, and firmware updates.
 
-Identity providers are one of the highest-leverage PQC choke points in any BFSI stack because every OIDC ID token and SAML assertion relies on RSA or ECDSA. When we scanned [Keycloak 26.8.3](https://www.quantacipher.com/case-studies/keycloak) with [QuantaCipher](https://www.quantacipher.com), static analysis surfaced 1,679 packages, 34 confirmed source AST calls, and 24 X.509 certificate artifacts in a single deterministic report.
+Because replacing cryptographic roots across core banking and telecom networks takes years, national roadmaps target foundational readiness and testing in the near term, high-priority system migration next, and full Critical Information Infrastructure (CII) resilience by the end of the decade.
 
-## Step-by-Step Rollout for Engineering Teams
+---
 
-1. **Baseline your top 5–10 repositories** (auth/IAM, payment gateways, API edges, mobile backends) with a deterministic CycloneDX 1.6 CBOM scanner.
-2. **Separate confirmed calls from noise** so developers only fix real cryptographic usage.
-3. **Gate pull requests in CI/CD** using SARIF 2.1.0 checks so new `MD5`, `SHA-1`, or `RSA-1024` regressions cannot merge.
-4. **Export CycloneDX 1.6 JSON + Executive PDF** for compliance tracking.
+## 2. The Indian Regulatory Landscape at a Glance
 
-You can explore live public inventories on [QuantaCipher](https://www.quantacipher.com/case-studies) or inspect any CycloneDX 1.6 CBOM directly in your browser using the [QuantaCipher CBOM Viewer](https://www.quantacipher.com/cbom-viewer).
+### RBI Q-SAFE and the SETU Framework
+The Reserve Bank of India's Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (**Q-SAFE**) introduced the **SETU** ("bridge") transition framework — structured around guiding principles, pillars, and concrete operational recommendations for banks and financial institutions. Key expectations include:
+* Establishing a baseline **Cryptographic Bill of Materials (CBOM)** across critical payment, core banking, and treasury systems.
+* Moving away from hardcoded algorithms toward **crypto-agile architectures** where key exchange and signature algorithms can be rotated without rewriting business logic.
+* Phased testing and hybrid migration toward full financial-sector alignment.
+
+### SEBI CSCRF and IFSCA
+Under **SEBI CSCRF**, regulated entities — including stock exchanges, clearing corporations, depositories, brokers, and asset managers — must maintain visibility over cryptographic assets, identify weak or legacy primitives, and plan transitions for vulnerable asymmetric cryptography. **IFSCA** similarly enforces structured PQC readiness roadmaps for GIFT City market infrastructure.
+
+### DoT, TEC, and Telecom Core Readiness
+Because telecom networks carry every digital payment and identity verification flow, the **Telecommunication Engineering Centre (TEC)** has published dedicated migration and test guides recommending **hybrid cryptography** (pairing classical algorithms with standardized post-quantum ML-KEM and ML-DSA) during transition, alongside indigenous quantum-safe telecom hardware and network encryptor initiatives from **C-DOT**.
+
+---
+
+## 3. Why Most "Cryptographic Inventories" Fail Audit Review
+
+When teams scramble to produce a CBOM before an audit, two mistakes happen repeatedly:
+
+1. **Manual Spreadsheets Go Stale Immediately:** Asking application teams to self-report what TLS version or JWT signing algorithm they use misses transitive dependencies, test certificates left in repos, and config overrides.
+2. **Naive Regex Scans Destroy Developer Trust:** Running simple keyword searches across a codebase flags comments (`/* MD5 is not used */`), documentation strings, and variable names. When 70% of a report is noise, engineers ignore it.
+
+An **audit-ready CBOM** must inspect four distinct layers and keep evidence verifiable:
+
+* **Package & Lockfile Dependencies:** Which libraries in Java, Node.js, Python, Go, Rust, or C/C++ pull in cryptography (such as BouncyCastle, OpenSSL, `jsonwebtoken`, or `cryptography`) — including transitive dependencies.
+* **AST-Verified Source Calls:** Abstract Syntax Tree parsing that resolves variable aliases, imported constants, and cross-file wrappers so only **active** cryptographic calls are marked confirmed, with exact file paths and line numbers.
+* **Configuration & Protocol Settings:** Hardcoded `TLSv1.0` / `TLSv1.1`, SSH key-exchange lists, nginx cipher suites, and JWT algorithm settings in YAML, JSON, `.env`, and `.properties` files.
+* **Certificates, Keys & Compiled Binaries:** X.509 PEM and DER certificates, PKCS#12 bundles, Java KeyStores (JKS), and compiled ELF/PE binaries that link against OpenSSL or crypto libraries.
+
+---
+
+## 4. A Practical 4-Step Readiness Playbook
+
+If your organization falls under RBI, SEBI, IFSCA, or DoT/TEC oversight, start with a repeatable engineering workflow:
+
+1. **Inventory Your Highest-Risk Repositories First:** Begin with identity providers (OIDC/SAML), API gateways, payment connectors, and mobile backends. (For example, our public scan of [Keycloak](https://www.quantacipher.com/case-studies/keycloak) shows how quickly RSA/ECDSA token signing and embedded JKS keystores accumulate in real IAM stacks.)
+2. **Separate Immediate Classical Fixes from PQC Upgrades:** Fix broken classical primitives (`MD5`, `SHA-1`, `RC4`, `DES`, `TLS 1.0/1.1`) immediately — you don't need quantum computers to exploit those. Queue `RSA`, `ECDSA`, and `ECDH` for hybrid ML-KEM/ML-DSA migration.
+3. **Block Regressions in CI/CD:** Emit SARIF reports on pull requests so developers cannot accidentally introduce weak hashes or legacy TLS flags into reviewed branches.
+4. **Export Standardized Evidence:** Generate deterministic **CycloneDX JSON** and executive PDF summaries tied to your git commits so compliance teams have reproducible proof across re-scans.
+
+Explore real-world public inventories on [QuantaCipher](https://www.quantacipher.com/case-studies) or inspect any CycloneDX CBOM directly in your browser using the [QuantaCipher CBOM Viewer](https://www.quantacipher.com/cbom-viewer).

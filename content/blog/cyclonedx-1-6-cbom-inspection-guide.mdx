@@ -1,34 +1,56 @@
 ---
-title: "How to Inspect a CycloneDX 1.6 CBOM and Spot Quantum-Vulnerable Assets"
+title: "Inside a CycloneDX CBOM: How to Read Cryptographic Dependencies, Blast Radius, and Real Evidence"
 date: "2026-12-25"
 author: "QuantaLabs Engineering"
-excerpt: "A quick walkthrough of CycloneDX 1.6 cryptoProperties, how to separate quantum-vulnerable asymmetric primitives from symmetric ciphers, and how to benchmark CBOM scanners."
+excerpt: "How CycloneDX Cryptographic Bill of Materials (CBOM) models algorithms, certificates, keys, and cascading dependency blast radius — and how to tell real findings apart from scanner noise."
 image: "/images/blog/hybrid-hero.jpg"
 ---
 
-CycloneDX 1.6 introduced native **Cryptographic Bill of Materials (CBOM)** fields so security teams can represent algorithms, certificates, keys, and protocols in the same JSON standard they already use for SBOMs.
+Most security teams already know how to read a Software Bill of Materials (SBOM): it lists packages, versions, and known CVEs. A **Cryptographic Bill of Materials (CBOM)** extends that exact same supply-chain model to **cryptography** — documenting every algorithm, key length, certificate, protocol, and cryptographic library inside an application.
 
-If you are opening a CycloneDX 1.6 CBOM for the first time, here is what actually matters when triaging post-quantum risk.
+Yet when engineers open their first CBOM JSON file, it often feels overwhelming. A single microservice scan can contain hundreds of components. Knowing how to read the structure — and how to spot unreliable scanner output — turns raw JSON into a clear migration roadmap.
 
-## 1. Check `cryptoProperties.assetType`
+---
 
-Every cryptographic component in CycloneDX 1.6 carries an `assetType`:
+## 1. The Four Cryptographic Asset Types
 
-* `algorithm`: Symmetric ciphers (`AES-256-GCM`, `ChaCha20-Poly1305`), hashes (`SHA-256`, `MD5`), and asymmetric primitives (`RSA-2048`, `ECDSA-P256`, `ML-KEM-768`).
-* `certificate`: X.509 certificates (`.pem`, `.crt`, `.der`) whose signature algorithm and public key size determine whether they are exposed to Shor's algorithm.
-* `related-crypto-material`: Private keys, keystores (`.p12`, `.jks`), and parameters.
-* `protocol`: TLS versions (`TLSv1.2`, `TLSv1.3`) and cipher suites extracted from configs or live endpoints.
+In a standard CycloneDX CBOM, cryptographic entries live inside `components` with `cryptoProperties.assetType` telling you what kind of asset you are looking at:
 
-## 2. Prioritize Quantum-Vulnerable vs Classical vs Safe
+* **`algorithm`:** Primitives actually invoked or configured — symmetric ciphers (`AES-256-GCM`, `ChaCha20-Poly1305`), hashes (`SHA-256`, `MD5`), asymmetric schemes (`RSA`, `ECDSA`, `ECDH`, `Ed25519`), key derivation functions (`PBKDF2`, `Argon2`), and post-quantum primitives (`ML-KEM`, `ML-DSA`).
+* **`certificate`:** X.509 certificates (`.pem`, `.crt`, `.der`) extracted from repositories or live endpoints, capturing the subject, signature algorithm, and public key size (e.g., whether a cert still uses RSA-2048 or SHA-1).
+* **`related-crypto-material`:** Private keys, public keys, Diffie-Hellman parameters, and keystores (PKCS#12 `.p12`, Java `.jks`) discovered in source trees or deployment bundles.
+* **`protocol`:** Transport and session protocols (`TLS`, `SSH`, `IPsec`) along with allowed protocol versions and cipher suites.
 
-Not every finding has the same urgency:
+---
 
-* **Immediate / Broken Today:** `MD5`, `SHA-1`, `DES`, `RC4`, `TLS 1.0/1.1` — fix these regardless of quantum computers.
-* **Quantum-Vulnerable (Shor's Algorithm):** `RSA`, `ECDSA`, `ECDH`, `DSA`, `DH`, and `Ed25519` — these are the primary targets for **NIST FIPS 203 (ML-KEM)** and **FIPS 204 (ML-DSA)** migration, especially for data subject to *Harvest Now, Decrypt Later* attacks.
-* **Quantum-Safe / Adequate:** `AES-256-GCM`, `SHA-256`, `SHA-384`, `ML-KEM-768/1024`, `ML-DSA-44/65/87`.
+## 2. Why "Dependency Blast Radius" Matters More Than Raw Hit Counts
 
-## 3. Verify Evidence Before Filing Tickets
+Counting how many times `RSA` appears in a codebase is misleading. Ten occurrences of `RSA` inside an isolated test fixture carry very different risk from **one** `ECDSA` or `RSA` signing call inside a core authentication library imported by forty internal services.
 
-Good CBOM tooling attaches `evidence.occurrences` (exact file path and line number) to every asset. Always verify that your scanner ignores comments (`/* MD5 is not used */`) and dead strings; otherwise engineering teams lose trust in the inventory.
+That is why CycloneDX `dependencies` edges matter:
 
-You can paste or upload any CycloneDX 1.6 JSON into the free [QuantaCipher CBOM Viewer](https://www.quantacipher.com/cbom-viewer) to inspect its asset graph and risk breakdown locally in your browser, or compare scanner accuracy on [cbom-index](https://quantalabss.github.io/cbom-index/). For multi-layer automated scanning across repositories, binaries, and configs, see [QuantaCipher](https://www.quantacipher.com).
+* They map **which application modules depend on which packages**, and **which packages carry which cryptographic primitives**.
+* When you prioritize by **cascading impact** (how many upstream modules depend on a vulnerable component), a single JWT library or TLS wrapper jumps to the top of your migration plan, while dead or isolated test utilities drop to the bottom.
+
+---
+
+## 3. How to Spot Scanner Noise vs. Real Evidence
+
+Not all CBOM generators are equal. Before trusting a CBOM report enough to hand tickets to developers, check three things:
+
+1. **Does every source finding carry `evidence.occurrences` with file and line number?**
+   If a CBOM lists `MD5` without telling you the exact file and line, developers have to grep the repository themselves to figure out if it's real.
+2. **Are comments, docstrings, and unused constants filtered out?**
+   Pattern-only (regex) scanners frequently flag lines like `// Legacy note: MD5 was removed in 2024` or unused display labels like `LEGACY_LABEL = "RSA-1024"`. AST-based scanners parse the syntax tree and trace whether a constant actually reaches a cryptographic API call.
+3. **Is the output deterministic?**
+   If scanning the exact same commit twice produces different component counts, random UUIDs, or shifting timestamps, you cannot diff CBOMs cleanly in CI/CD pull requests.
+
+---
+
+## 4. Inspecting and Comparing CBOMs Yourself
+
+You do not need heavy infrastructure just to inspect a CBOM file or evaluate how accurate a scanner is:
+
+* **Visual Inspection:** Drop any CycloneDX CBOM JSON into the free [QuantaCipher CBOM Viewer](https://www.quantacipher.com/cbom-viewer) to inspect its asset breakdown, risk posture, and dependency graph locally in your browser without uploading source code.
+* **Scanner Benchmarking:** Check [cbom-index](https://quantalabss.github.io/cbom-index/) to compare how open-source and commercial CBOM scanners perform on recall, negative trap resistance, determinism, and real-world repositories.
+* **Full Multi-Layer Discovery:** For automated AST, lockfile, config, certificate, and compiled binary scanning with CI/CD SARIF gating, explore [QuantaCipher](https://www.quantacipher.com).
