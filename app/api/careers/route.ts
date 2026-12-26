@@ -19,14 +19,20 @@ export async function POST(req: Request) {
       );
     }
 
-    await dbConnect();
-    const saved = await Contact.create({
-      name,
-      company: profileUrl || undefined,
-      email,
-      topic: `Career Application: ${role}`,
-      message: `Role: ${role}\nProfile / Resume URL: ${profileUrl || "Not provided"}\n\n${note}`,
-    });
+    let savedId: string | undefined;
+    try {
+      await dbConnect();
+      const saved = await Contact.create({
+        name,
+        company: profileUrl || undefined,
+        email,
+        topic: `Career Application: ${role}`,
+        message: `Role: ${role}\nProfile / Resume URL: ${profileUrl || "Not provided"}\n\n${note}`,
+      });
+      savedId = String(saved._id);
+    } catch (dbErr) {
+      console.error("[api/careers] DB save skipped:", dbErr);
+    }
 
     await sendLeadEmail({
       subject: `[QuantaLabs Careers] ${role} — ${name}`,
@@ -43,7 +49,7 @@ export async function POST(req: Request) {
       `,
     });
 
-    return NextResponse.json({ success: true, id: saved._id }, { status: 201 });
+    return NextResponse.json({ success: true, id: savedId ?? "email-only" }, { status: 201 });
   } catch (error) {
     console.error("[api/careers]", error);
     return NextResponse.json({ error: "Failed to submit application." }, { status: 500 });

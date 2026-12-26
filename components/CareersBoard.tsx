@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, CheckCircle2, ChevronDown, ChevronUp, Loader2, X } from "lucide-react";
+import { ArrowUpRight, CheckCircle2, Loader2, X } from "lucide-react";
 
 export interface JobPosting {
   id: string;
@@ -16,7 +16,6 @@ export interface JobPosting {
 }
 
 export function CareersBoard({ positions }: { positions: JobPosting[] }) {
-  const [expandedId, setExpandedId] = useState<string | null>(positions[0]?.id ?? null);
   const [applyRole, setApplyRole] = useState<JobPosting | null>(null);
 
   const [name, setName] = useState("");
@@ -71,7 +70,6 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
     <>
       <div className="space-y-4">
         {positions.map((job) => {
-          const isOpen = expandedId === job.id;
           return (
             <div
               key={job.id}
@@ -102,32 +100,16 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                 <div className="flex items-center gap-3 shrink-0">
                   <button
                     type="button"
-                    onClick={() => setExpandedId(isOpen ? null : job.id)}
-                    className="inline-flex items-center gap-1.5 px-4 py-2.5 border border-gray-200 hover:border-[#141413] text-xs font-mono uppercase tracking-wider text-[#141413] transition-colors"
-                  >
-                    {isOpen ? (
-                      <>
-                        Hide details <ChevronUp className="w-3.5 h-3.5" />
-                      </>
-                    ) : (
-                      <>
-                        View role <ChevronDown className="w-3.5 h-3.5" />
-                      </>
-                    )}
-                  </button>
-                  <button
-                    type="button"
                     onClick={() => openApply(job)}
-                    className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#141413] hover:bg-[#C04A2B] text-white text-xs font-mono uppercase tracking-wider transition-colors"
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#141413] hover:bg-[#C04A2B] text-white text-xs font-mono uppercase tracking-wider transition-colors cursor-pointer"
                   >
                     Apply <ArrowUpRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
               </div>
 
-              {/* Expandable Job Description */}
-              {isOpen && (
-                <div className="px-6 md:px-8 pb-8 pt-6 border-t border-gray-100 grid md:grid-cols-3 gap-6 text-sm text-gray-600">
+              {/* Job Description (always visible) */}
+              <div className="px-6 md:px-8 pb-8 pt-6 border-t border-gray-100 grid md:grid-cols-3 gap-6 text-sm text-gray-600">
                   <div>
                     <h3 className="font-mono text-[10px] uppercase tracking-widest text-gray-400 mb-3">
                       What You&apos;ll Work On
@@ -159,7 +141,6 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                     </ul>
                   </div>
                 </div>
-              )}
             </div>
           );
         })}

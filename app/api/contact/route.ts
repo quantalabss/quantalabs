@@ -5,8 +5,6 @@ import { escapeHtml, sendLeadEmail } from "@/lib/notify";
 
 export async function POST(req: Request) {
   try {
-    await dbConnect();
-
     const body = await req.json();
     const { name, company, email, topic, message } = body;
 
@@ -17,13 +15,19 @@ export async function POST(req: Request) {
       );
     }
 
-    const newContact = await Contact.create({
-      name,
-      company,
-      email,
-      topic,
-      message,
-    });
+    let newContact: unknown = null;
+    try {
+      await dbConnect();
+      newContact = await Contact.create({
+        name,
+        company,
+        email,
+        topic,
+        message,
+      });
+    } catch (dbErr) {
+      console.error("[api/contact] DB save skipped:", dbErr);
+    }
 
     await sendLeadEmail({
       subject: `[QuantaLabs] ${topic} from ${name}${company ? ` (${company})` : ""}`,
