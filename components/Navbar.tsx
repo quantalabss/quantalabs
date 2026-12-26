@@ -81,6 +81,11 @@ const NAV_ITEMS: NavItem[] = [
         description: "PQC preprints and implementation reports",
       },
       {
+        title: "Workshops",
+        href: "/workshops",
+        description: "Upcoming quantum security sessions (2027)",
+      },
+      {
         title: "Careers",
         href: "/careers",
         description: "Join the frontier of protocol engineering",

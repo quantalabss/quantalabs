@@ -141,6 +141,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li><Link href="/company" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">About Us</Link></li>
               <li><Link href="/research" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Research</Link></li>
+              <li><Link href="/workshops" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Workshops</Link></li>
               <li><Link href="/blog" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Blog</Link></li>
               <li><Link href="/careers" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Careers</Link></li>
               <li><Link href="/press-kit" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Press Kit</Link></li>
