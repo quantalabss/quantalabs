@@ -105,6 +105,56 @@ export default function DeveloperProgramPage() {
             <DeveloperProgramForm />
           </div>
         </div>
+
+        {/* 3-Module Training Syllabus */}
+        <div className="mt-16 pt-12 border-t border-[#e8e6dc]">
+          <div className="mb-8">
+            <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-2">
+              Program Curriculum
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-display font-medium text-[#141413]">
+              3-Module PQC Migration Syllabus
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="bg-white border border-[#e8e6dc] p-7 shadow-sm">
+              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-widest font-semibold block mb-2">
+                Module 01
+              </span>
+              <h3 className="text-lg font-display font-medium text-[#141413] mb-2">
+                CBOM Discovery &amp; Auditing
+              </h3>
+              <p className="text-sm text-[#4a4843] leading-relaxed">
+                Locate RSA, ECC, and DH across source code, dependencies, configs, and X.509 certificates, and export CycloneDX 1.6 inventories.
+              </p>
+            </div>
+
+            <div className="bg-white border border-[#e8e6dc] p-7 shadow-sm">
+              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-widest font-semibold block mb-2">
+                Module 02
+              </span>
+              <h3 className="text-lg font-display font-medium text-[#141413] mb-2">
+                NIST FIPS 203/204 &amp; Hybrid TLS
+              </h3>
+              <p className="text-sm text-[#4a4843] leading-relaxed">
+                Understand ML-KEM key sizes, ML-DSA signatures, TLS handshake latency, and session resumption tuning without breaking production.
+              </p>
+            </div>
+
+            <div className="bg-white border border-[#e8e6dc] p-7 shadow-sm">
+              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-widest font-semibold block mb-2">
+                Module 03
+              </span>
+              <h3 className="text-lg font-display font-medium text-[#141413] mb-2">
+                Zero-Downtime Rollout &amp; Tooling
+              </h3>
+              <p className="text-sm text-[#4a4843] leading-relaxed">
+                Ship shadow testing, canary traffic splitting, and automated CI/CD gates—using QuantaCipher SDKs or your own internal implementations.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );

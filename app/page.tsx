@@ -17,28 +17,28 @@ export const metadata: Metadata = {
     absolute: "QuantaLabs | Quantum & AI Lab",
   },
   description:
-    "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
+    "Post-quantum cryptography (PQC) migration, CycloneDX 1.6 CBOM discovery with QuantaCipher, cloud security hardening, and free developer PQC training.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "QuantaLabs | Quantum & AI Lab",
+    title: "QuantaLabs | Post-Quantum Cryptography & Cloud Security",
     description:
-      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
+      "Post-quantum cryptography (PQC) migration, CycloneDX 1.6 CBOM discovery with QuantaCipher, cloud security hardening, and free developer PQC training.",
     url: siteUrl,
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "QuantaLabs | Quantum & AI Lab",
+        alt: "QuantaLabs | Post-Quantum Cryptography & Cloud Security",
       },
     ],
   },
   twitter: {
-    title: "QuantaLabs | Quantum & AI Lab",
+    title: "QuantaLabs | Post-Quantum Cryptography & Cloud Security",
     description:
-      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
+      "Post-quantum cryptography (PQC) migration, CycloneDX 1.6 CBOM discovery with QuantaCipher, cloud security hardening, and free developer PQC training.",
     images: [ogImage],
   },
 };
@@ -56,7 +56,7 @@ const jsonLd = {
         url: "https://www.quantalabs.cc/logo.png",
       },
       description:
-        "QuantaLabs Private Limited is a Quantum & AI Lab building QuantaCipher, an all-in-one platform for post-quantum cryptography migration, AI-assisted CBOM discovery, monitoring, and compliance.",
+        "QuantaLabs Private Limited builds QuantaCipher for CBOM discovery and post-quantum cryptography migration, alongside cloud security hardening and free PQC developer training.",
       foundingDate: "2026-05",
       foundingLocation: {
         "@type": "Place",

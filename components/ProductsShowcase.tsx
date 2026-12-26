@@ -357,6 +357,69 @@ export default function ProductsShowcase() {
             </div>
           </div>
         </div>
+
+        {/* Open Benchmark & Cloud Practice */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="bg-white border border-[#e8e6dc] p-8 flex flex-col justify-between hover:border-[#C04A2B] transition-colors shadow-sm">
+            <div>
+              <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-2">
+                Open Benchmark &amp; Tool Index
+              </span>
+              <h3 className="text-2xl font-display font-medium text-[#141413] mb-3">
+                cbom-index
+              </h3>
+              <p className="text-sm text-[#4a4843] leading-relaxed mb-6">
+                Our open, reproducible benchmark for CBOM cryptographic discovery tools—testing precision, recall, and determinism across Python, Java, JS/TS, Go, C, and Rust on public and blind suites.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-3 pt-4 border-t border-[#e8e6dc]">
+              <a
+                href="https://quantalabss.github.io/cbom-index/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] font-semibold transition-colors"
+              >
+                <span>View Benchmark</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+              <span className="text-gray-300">|</span>
+              <a
+                href="https://www.quantacipher.com/case-studies"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#4a4843] hover:text-[#C04A2B] transition-colors"
+              >
+                <span>Real-World Case Studies</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+
+          <div className="bg-white border border-[#e8e6dc] p-8 flex flex-col justify-between hover:border-[#C04A2B] transition-colors shadow-sm">
+            <div>
+              <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-2">
+                Cloud &amp; Security Engineering
+              </span>
+              <h3 className="text-2xl font-display font-medium text-[#141413] mb-3">
+                cloud.quantalabs.cc
+              </h3>
+              <p className="text-sm text-[#4a4843] leading-relaxed mb-6">
+                Fixed-scope production deployments, Cloudflare WAF/SSL hardening, CI/CD automation, and least-privilege IAM—built directly inside your own AWS, Azure, or GCP accounts.
+              </p>
+            </div>
+            <div className="pt-4 border-t border-[#e8e6dc]">
+              <a
+                href="https://cloud.quantalabs.cc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] font-semibold transition-colors"
+              >
+                <span>Explore Cloud Services</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

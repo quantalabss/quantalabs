@@ -89,6 +89,27 @@ export default async function BlogPost(props: { params: Promise<{ slug: string }
           <div className="mt-16 md:mt-20 pt-8 md:pt-10 border-t border-[#e8e6dc] flex flex-col sm:flex-row items-center justify-between gap-6">
             <ShareButton title={post.title} />
           </div>
+
+          {/* Inline Developer Training CTA */}
+          <div className="mt-12 bg-white border border-[#e8e6dc] border-t-2 border-t-[#C04A2B] p-8 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+            <div>
+              <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-2">
+                Free PQC Developer Training
+              </span>
+              <h3 className="text-xl sm:text-2xl font-display font-medium text-[#141413] mb-1.5">
+                Train your team for post-quantum migration.
+              </h3>
+              <p className="text-sm text-[#4a4843] leading-relaxed max-w-xl">
+                Learn CBOM auditing, NIST FIPS 203/204 integration, and zero-downtime rollout—using QuantaCipher or your own implementations.
+              </p>
+            </div>
+            <Link
+              href="/developer-program"
+              className="shrink-0 inline-flex items-center justify-center px-6 py-3.5 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-colors"
+            >
+              Enroll Free &rarr;
+            </Link>
+          </div>
         </div>
 
       </article>
