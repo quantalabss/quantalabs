@@ -21,7 +21,7 @@ export default function Footer() {
     <footer className="bg-transparent pt-20 pb-10 text-[#141413] font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-12 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 lg:gap-8 mb-16">
 
           {/* Brand Col */}
           <div className="lg:col-span-2">
@@ -110,13 +110,13 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Links Col 2 */}
+          {/* Links Col 2: Services */}
           <div>
-            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Services &amp; Company</h4>
+            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Services</h4>
             <ul className="space-y-6">
               <li>
                 <Link href="/services/pqc-migration" className="block group">
-                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">PQC Migration (QuantaCipher)</div>
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">PQC Migration</div>
                   <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Turnkey NIST FIPS 203/204 transition.</div>
                 </Link>
               </li>
@@ -132,31 +132,28 @@ export default function Footer() {
                   <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Free PQC migration training for devs &amp; teams.</div>
                 </Link>
               </li>
-              <li>
-                <Link href="/research" className="block group">
-                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Research</div>
-                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Papers &amp; implementation reports.</div>
-                </Link>
-              </li>
-              <li>
-                <Link href="/press-kit" className="block group">
-                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Press Kit</div>
-                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Logos and brand assets for media.</div>
-                </Link>
-              </li>
-              <li><Link href="/company" className="block text-sm text-gray-600 hover:text-black transition-colors">About Us</Link></li>
-              <li><Link href="/blog" className="block text-sm text-gray-600 hover:text-black transition-colors">Blog</Link></li>
-              <li><Link href="/careers" className="block text-sm text-gray-600 hover:text-black transition-colors">Careers</Link></li>
             </ul>
           </div>
 
-          {/* Links Col 3 */}
+          {/* Links Col 3: Company */}
           <div>
-            <h4 className="text-[10px] uppercase font-mono tracking-[0.2em] text-gray-400 mb-6 font-medium">Connect</h4>
+            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Company</h4>
             <ul className="space-y-4">
-              <li><Link href="https://github.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><GithubIcon className="w-3.5 h-3.5 text-gray-400" /> GitHub <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
-              <li><Link href="https://x.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><TwitterIcon className="w-3.5 h-3.5 text-gray-400" /> Twitter <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
-              <li><Link href="https://linkedin.com/company/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-gray-600 hover:text-black transition-colors"><LinkedinIcon className="w-3.5 h-3.5 text-gray-400" /> LinkedIn <ArrowUpRight className="w-3 h-3 text-gray-400" /></Link></li>
+              <li><Link href="/company" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">About Us</Link></li>
+              <li><Link href="/research" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Research</Link></li>
+              <li><Link href="/blog" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Blog</Link></li>
+              <li><Link href="/careers" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Careers</Link></li>
+              <li><Link href="/press-kit" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Press Kit</Link></li>
+            </ul>
+          </div>
+
+          {/* Links Col 4: Connect */}
+          <div>
+            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Connect</h4>
+            <ul className="space-y-4">
+              <li><Link href="https://github.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-[#4a4843] hover:text-[#141413] transition-colors"><GithubIcon className="w-3.5 h-3.5 text-[#55534d]" /> GitHub <ArrowUpRight className="w-3 h-3 text-[#55534d]" /></Link></li>
+              <li><Link href="https://x.com/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-[#4a4843] hover:text-[#141413] transition-colors"><TwitterIcon className="w-3.5 h-3.5 text-[#55534d]" /> Twitter <ArrowUpRight className="w-3 h-3 text-[#55534d]" /></Link></li>
+              <li><Link href="https://linkedin.com/company/quantalabss" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm text-[#4a4843] hover:text-[#141413] transition-colors"><LinkedinIcon className="w-3.5 h-3.5 text-[#55534d]" /> LinkedIn <ArrowUpRight className="w-3 h-3 text-[#55534d]" /></Link></li>
             </ul>
           </div>
 

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Download, ShieldCheck } from "lucide-react";
+import { ArrowUpRight, ShieldCheck } from "lucide-react";
 
 export default function ReadinessCTA() {
   return (
@@ -29,16 +29,17 @@ export default function ReadinessCTA() {
               href="/developer-program"
               className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#A63D21] transition-colors shadow-sm"
             >
-              <span>Join Developer Program</span>
+              <span>Enroll in Free Training</span>
               <ArrowUpRight className="w-4 h-4 shrink-0" />
             </Link>
             <a
-              href="/QuantaLabs_PQC_Readiness_Assessment_Template.docx"
-              download
+              href="https://www.quantacipher.com/case-studies"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-7 py-4 bg-[#FAF8F3] border border-[#E5E0D4] text-[#141413] font-mono text-xs uppercase tracking-widest hover:border-[#C04A2B] transition-colors"
             >
-              <Download className="w-4 h-4 shrink-0 text-[#C04A2B]" />
-              <span>Assessment (.docx)</span>
+              <span>Sample CBOM Case Studies</span>
+              <ArrowUpRight className="w-4 h-4 shrink-0 text-[#C04A2B]" />
             </a>
           </div>
         </div>

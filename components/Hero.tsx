@@ -131,6 +131,15 @@ export default function Hero() {
                 <span>PQC Migration</span>
               </Link>
             </div>
+
+            <div className="mt-5">
+              <Link
+                href="/developer-program"
+                className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-[#4a4843] hover:text-[#C04A2B] transition-colors"
+              >
+                <span>Free PQC Developer Training Program &rarr;</span>
+              </Link>
+            </div>
           </div>
 
           {/* Right: ASCII Art Container */}

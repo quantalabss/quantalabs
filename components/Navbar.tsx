@@ -62,6 +62,10 @@ const NAV_ITEMS: NavItem[] = [
     ],
   },
   {
+    name: "Dev Program",
+    href: "/developer-program",
+  },
+  {
     name: "Company",
     href: "/company",
     dropdown: [
