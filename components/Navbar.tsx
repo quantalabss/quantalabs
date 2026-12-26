@@ -135,6 +135,34 @@ export default function Navbar() {
         : "bg-transparent border-transparent"
         }`}
     >
+      {/* Subtle Top Announcement Ticker */}
+      <Link
+        href="/workshops"
+        className="block h-8 bg-[#141413] text-white border-b border-[#C04A2B]/60 overflow-hidden group"
+      >
+        <div className="h-full flex items-center whitespace-nowrap animate-marquee w-max">
+          {[0, 1].map((dup) => (
+            <div key={dup} className="flex items-center gap-8 px-4 text-[11px] font-mono uppercase tracking-[0.18em]">
+              <span className="inline-flex items-center gap-2">
+                <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
+                <span>Upcoming 2027: Free Quantum Security Workshops (Dates TBA)</span>
+              </span>
+              <span className="text-[#C04A2B]">&bull;</span>
+              <span className="group-hover:text-[#C04A2B] transition-colors">
+                Subscribe for Early Access &rarr;
+              </span>
+              <span className="text-[#C04A2B]">&bull;</span>
+              <span>Hands-On PQC, CBOM Discovery &amp; AI Security</span>
+              <span className="text-[#C04A2B]">&bull;</span>
+              <span className="group-hover:text-[#C04A2B] transition-colors">
+                Join the Waitlist &rarr;
+              </span>
+              <span className="text-[#C04A2B]">&bull;</span>
+            </div>
+          ))}
+        </div>
+      </Link>
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* 1. Logo */}
@@ -270,8 +298,8 @@ export default function Navbar() {
 
       {/* Mobile Navigation Menu */}
       <div
-        className={`md:hidden fixed inset-x-0 top-20 bg-white border-b border-gray-200 overflow-y-auto transition-all duration-300 ease-in-out ${mobileMenuOpen
-          ? "max-h-[calc(100vh-80px)] opacity-100"
+        className={`md:hidden fixed inset-x-0 top-28 bg-white border-b border-gray-200 overflow-y-auto transition-all duration-300 ease-in-out ${mobileMenuOpen
+          ? "max-h-[calc(100vh-112px)] opacity-100"
           : "max-h-0 opacity-0 border-transparent overflow-hidden"
           }`}
       >
