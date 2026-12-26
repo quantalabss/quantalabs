@@ -135,25 +135,18 @@ export default function Navbar() {
         : "bg-transparent border-transparent"
         }`}
     >
-      {/* Subtle Top Announcement Ticker */}
+      {/* Subtle Top Announcement Bar */}
       <Link
         href="/workshops"
-        className="block h-8 bg-[#141413] text-white border-b border-[#C04A2B]/60 overflow-hidden group"
+        className="flex items-center justify-center h-8 px-4 bg-[#141413] text-white border-b border-[#C04A2B]/60 group"
       >
-        <div className="h-full flex items-center whitespace-nowrap animate-marquee w-max">
-          {[0, 1, 2, 3].map((dup) => (
-            <div key={dup} className="flex items-center gap-10 px-5 text-[11px] font-mono uppercase tracking-[0.16em]">
-              <span className="inline-flex items-center gap-2">
-                <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
-                <span>Free Quantum Security Workshop (2027)</span>
-              </span>
-              <span className="text-[#C04A2B]">&bull;</span>
-              <span className="group-hover:text-[#C04A2B] transition-colors">
-                Get Notified &rarr;
-              </span>
-              <span className="text-[#C04A2B]">&bull;</span>
-            </div>
-          ))}
+        <div className="flex items-center gap-2.5 text-[11px] font-mono uppercase tracking-[0.14em] truncate">
+          <span className="w-1.5 h-1.5 bg-[#C04A2B] shrink-0" />
+          <span className="truncate">Free Quantum Security Workshop (2027)</span>
+          <span className="text-[#C04A2B] hidden sm:inline">&bull;</span>
+          <span className="text-[#C04A2B] group-hover:text-white transition-colors shrink-0 font-semibold">
+            Get Notified &rarr;
+          </span>
         </div>
       </Link>
 
