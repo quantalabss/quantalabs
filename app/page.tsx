@@ -4,6 +4,7 @@ import StartupPartners from "@/components/StartupPartners";
 import ProductsShowcase from "@/components/ProductsShowcase";
 import WhyLayerWiseCBOM from "@/components/WhyLayerWiseCBOM";
 import WhoWeFor from "@/components/WhoWeFor";
+import ServicesShowcase from "@/components/ServicesShowcase";
 import ReadinessCTA from "@/components/ReadinessCTA";
 import ResearchTeaser from "@/components/ResearchTeaser";
 import BlogTeaser from "@/components/BlogTeaser";
@@ -98,8 +99,9 @@ export default function Home() {
       <ProductsShowcase />
       <WhyLayerWiseCBOM />
       <WhoWeFor />
-      <BlogTeaser />
+      <ServicesShowcase />
       <ResearchTeaser />
+      <BlogTeaser />
       <ReadinessCTA />
     </>
   );

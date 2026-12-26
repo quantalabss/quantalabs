@@ -100,6 +100,41 @@ export default function ResearchTeaser() {
           ))}
         </div>
 
+        {/* Open Benchmark & Real-World Proof */}
+        <div className="mt-8 bg-white border border-[#e8e6dc] border-t-2 border-t-[#C04A2B] p-7 sm:p-9 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div className="max-w-2xl">
+            <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-2">
+              Open Benchmark &amp; Real-World Case Studies
+            </span>
+            <h3 className="text-2xl font-display font-medium text-[#141413] mb-2">
+              cbom-index
+            </h3>
+            <p className="text-sm text-[#4a4843] leading-relaxed">
+              Our open, reproducible benchmark for CBOM cryptographic discovery tools—testing precision, recall, and determinism across Python, Java, JS/TS, Go, C, and Rust on public and blind suites, alongside real-world Nginx, Keycloak, and Open5GS scans.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3 shrink-0">
+            <a
+              href="https://quantalabss.github.io/cbom-index/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-5 py-3 bg-[#141413] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#C04A2B] transition-colors"
+            >
+              <span>View Benchmark</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+            <a
+              href="https://www.quantacipher.com/case-studies"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-5 py-3 bg-white text-[#141413] border border-[#141413] font-mono text-xs uppercase tracking-widest hover:bg-[#141413] hover:text-white transition-colors"
+            >
+              <span>Case Studies</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
+          </div>
+        </div>
+
       </div>
     </section>
   );
