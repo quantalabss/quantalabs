@@ -17,13 +17,22 @@ export default function ResearchTeaser() {
       cta: "Read Preprint",
     },
     {
-      id: "QC-CBOM-2026",
-      title: "Layer-Wise Cryptographic Bill of Materials (CBOM) for PQC Readiness & India TEC Alignment",
-      date: "2026",
-      type: "TECHNICAL NOTE",
-      href: "/services/pqc-migration",
-      external: false,
-      cta: "View Blueprint",
+      id: "NTV-2026-05",
+      title: "NTRU-VRF: A Verifiable Random Function from NTRU Lattices with Applications to Post-Quantum Leader Election",
+      date: "JUL 2026",
+      type: "PREPRINT",
+      href: "https://zenodo.org/records/21289851",
+      external: true,
+      cta: "Read Preprint",
+    },
+    {
+      id: "LCE-2026-01",
+      title: "Learning with Correlated Errors: A New Lattice Hard Problem with Worst-Case Reductions and Public-Key Encryption",
+      date: "MAY 2026",
+      type: "PREPRINT",
+      href: "https://zenodo.org/records/20361875",
+      external: true,
+      cta: "Read Preprint",
     },
   ];
 
@@ -65,12 +74,12 @@ export default function ResearchTeaser() {
               <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-2.5">
-                    <span className="px-2.5 py-0.5 bg-[#FAF9F5] border border-[#e8e6dc] text-[11px] uppercase tracking-widest font-mono text-gray-600">
+                    <span className="px-2.5 py-0.5 bg-[#FAF9F5] border border-[#e8e6dc] text-[11px] uppercase tracking-widest font-mono text-[#4a4843]">
                       {paper.type}
                     </span>
-                    <span className="text-[11px] font-mono text-gray-400">{paper.date}</span>
-                    <span className="text-[11px] font-mono text-gray-300">|</span>
-                    <span className="text-[11px] font-mono text-gray-400">{paper.id}</span>
+                    <span className="text-[11px] font-mono text-[#6b6961]">{paper.date}</span>
+                    <span className="text-[11px] font-mono text-[#d4d1c7]">|</span>
+                    <span className="text-[11px] font-mono text-[#6b6961]">{paper.id}</span>
                   </div>
                   <h3 className="text-xl sm:text-2xl font-display font-medium text-[#141413] group-hover:text-[#C04A2B] transition-colors leading-snug">
                     {paper.title}

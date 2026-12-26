@@ -21,19 +21,25 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   {
     name: "Products",
-    href: "/#products",
+    href: "https://www.quantacipher.com",
     dropdown: [
       {
         title: "QuantaCipher",
-        description: "All-in-one AI-assisted PQC migration & CBOM platform",
-        href: "/#quantacipher",
-        badge: "www.quantacipher.com",
+        description: "CBOM discovery, PQC migration, monitoring & compliance",
+        href: "https://www.quantacipher.com",
+        badge: "quantacipher.com",
       },
       {
-        title: "Dashboard Preview",
-        description: "See Discover, Migrate, Monitor & Comply in action",
-        href: "/#dashboard-preview",
-        badge: "live preview",
+        title: "5G PQC Suite",
+        description: "Telecom SUCI, SBA, SEPP & CBOM security modules",
+        href: "https://www.quantacipher.com/products/5g",
+        badge: "telecom",
+      },
+      {
+        title: "Cloud & Security",
+        description: "AWS, Azure, GCP & Cloudflare production hardening",
+        href: "https://cloud.quantalabs.cc",
+        badge: "cloud.quantalabs.cc",
       },
     ],
   },

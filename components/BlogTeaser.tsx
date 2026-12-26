@@ -6,7 +6,8 @@ export default function BlogTeaser() {
   const posts = getAllPosts();
   if (!posts || posts.length === 0) return null;
 
-  const featuredPost = posts.find(p => p.slug.includes('hybrid')) || posts[0];
+  const featuredPost = posts.find(p => p.slug.includes('pqc-tls')) || posts.find(p => p.slug.includes('hybrid')) || posts[0];
+  const recentPosts = posts.filter(p => p.slug !== featuredPost.slug).slice(0, 2);
 
   return (
     <section className="py-20 sm:py-24 bg-transparent text-[#141413] font-sans">
@@ -51,15 +52,15 @@ export default function BlogTeaser() {
             </div>
 
             <div className="w-full md:w-3/5 p-8 md:p-10 flex flex-col justify-center bg-white">
-              <div className="flex items-center gap-3 text-[11px] font-mono uppercase tracking-widest text-gray-400 mb-3">
+              <div className="flex items-center gap-3 text-[11px] font-mono uppercase tracking-widest text-[#6b6961] mb-3">
                 <span className="text-[#C04A2B] font-semibold">{featuredPost.date}</span>
-                <span className="w-1 h-1 rounded-full bg-gray-300" />
+                <span className="w-1 h-1 rounded-full bg-[#d4d1c7]" />
                 <span>{featuredPost.author}</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-display font-medium text-[#141413] mb-3 leading-snug group-hover:text-[#C04A2B] transition-colors">
                 {featuredPost.title}
               </h3>
-              <p className="text-base text-gray-500 leading-relaxed line-clamp-2 mb-5">
+              <p className="text-base text-[#4a4843] leading-relaxed line-clamp-2 mb-5">
                 {featuredPost.excerpt}
               </p>
               <div className="flex items-center text-xs font-mono uppercase tracking-widest text-[#141413] group-hover:text-[#C04A2B] font-semibold transition-colors">
@@ -68,6 +69,29 @@ export default function BlogTeaser() {
             </div>
           </article>
         </Link>
+
+        {recentPosts.length > 0 && (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+            {recentPosts.map((post) => (
+              <Link key={post.slug} href={`/blog/${post.slug}`} className="group block">
+                <article className="h-full bg-white border border-[#e8e6dc] p-7 hover:border-[#C04A2B] transition-colors flex flex-col justify-between">
+                  <div>
+                    <div className="flex items-center justify-between text-[11px] font-mono uppercase tracking-widest text-[#6b6961] mb-3">
+                      <span className="text-[#C04A2B] font-semibold">{post.date}</span>
+                      <ArrowUpRight className="w-4 h-4 text-[#6b6961] group-hover:text-[#C04A2B] transition-colors" />
+                    </div>
+                    <h3 className="text-xl font-display font-medium text-[#141413] group-hover:text-[#C04A2B] transition-colors mb-2.5 leading-snug">
+                      {post.title}
+                    </h3>
+                    <p className="text-sm text-[#4a4843] leading-relaxed line-clamp-2">
+                      {post.excerpt}
+                    </p>
+                  </div>
+                </article>
+              </Link>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

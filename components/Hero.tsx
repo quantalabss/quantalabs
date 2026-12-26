@@ -104,9 +104,9 @@ export default function Hero() {
                 Quantum &amp; AI Lab
               </span>
               <h1 className="text-4xl sm:text-5xl lg:text-[3.85rem] font-display font-medium tracking-tight text-[#141413] mb-6 leading-[1.08]">
-                Quantum-Safe
+                Quantum-Safe Security<span className="text-[#C04A2B]">,</span>
                 <br />
-                Security<span className="text-[#C04A2B]">,</span> AI-Defended<span className="text-[#C04A2B]">.</span>
+                <span className="text-[#C04A2B]">AI-Defended.</span>
               </h1>
             </div>
 

@@ -46,17 +46,17 @@ export default function Footer() {
                 Quantalabs<span className="text-[#C04A2B]">.</span>
               </span>
             </div>
-            <p className="text-[10px] text-gray-500 font-mono leading-loose tracking-widest uppercase max-w-sm mb-8">
-              Quantum &amp; AI Lab. AI-assisted post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.
+            <p className="text-xs text-[#4a4843] font-mono leading-relaxed tracking-wider uppercase max-w-sm mb-8">
+              Quantum &amp; AI Lab. Post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.
             </p>
 
             <div className="flex flex-col mb-8 gap-5">
               <div>
                 <div className="flex items-center gap-2 mb-1.5">
                   <ShieldCheck className="w-4 h-4 text-[#C04A2B]" />
-                  <span className="text-[10px] uppercase font-mono tracking-[0.15em] text-gray-600 font-semibold">DPIIT Recognized Startup</span>
+                  <span className="text-[11px] uppercase font-mono tracking-[0.15em] text-[#141413] font-semibold">DPIIT Recognized Startup</span>
                 </div>
-                <span className="text-[10px] text-gray-400 font-mono tracking-[0.1em] uppercase pl-6">
+                <span className="text-[11px] text-[#55534d] font-mono tracking-[0.1em] uppercase pl-6">
                   #StartupIndia &bull; Govt. of India
                 </span>
               </div>
@@ -66,7 +66,7 @@ export default function Footer() {
                   <span className="w-4 h-4 flex items-center justify-center flex-shrink-0">
                     <span className="w-2 h-2 rounded-full bg-[#76b900]" />
                   </span>
-                  <span className="text-[10px] uppercase font-mono tracking-[0.15em] text-gray-600 font-semibold">NVIDIA Inception Member</span>
+                  <span className="text-[11px] uppercase font-mono tracking-[0.15em] text-[#141413] font-semibold">NVIDIA Inception Member</span>
                 </div>
                 <div className="pl-6 pt-0.5">
                   <img
@@ -81,9 +81,9 @@ export default function Footer() {
             <div className="max-w-sm">
               <div className="flex items-center gap-2 mb-3">
                 <MapPin className="w-4 h-4 text-[#C04A2B]" />
-                <span className="text-[10px] uppercase font-mono tracking-[0.15em] text-gray-600 font-semibold">Registered Office</span>
+                <span className="text-[11px] uppercase font-mono tracking-[0.15em] text-[#141413] font-semibold">Registered Office</span>
               </div>
-              <p className="text-[10px] text-gray-400 font-mono leading-relaxed tracking-wider uppercase pl-6">
+              <p className="text-[11px] text-[#55534d] font-mono leading-relaxed tracking-wider uppercase pl-6">
                 1st Floor, Smartspaces, 57-A, KS Ramasamy St,<br />
                 Kuppakonanpudur, Coimbatore North,<br />
                 Coimbatore &ndash; 641038, Tamil Nadu
@@ -93,49 +93,55 @@ export default function Footer() {
 
           {/* Links Col 1 */}
           <div>
-            <h4 className="text-[10px] uppercase font-mono tracking-[0.2em] text-gray-400 mb-6 font-medium">Products</h4>
+            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Products</h4>
             <ul className="space-y-6">
               <li>
-                <Link href="/#quantacipher" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">QuantaCipher</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">AI-assisted CBOM discovery, PQC migration, monitoring &amp; compliance.</div>
-                </Link>
+                <a href="https://www.quantacipher.com" target="_blank" rel="noopener noreferrer" className="block group">
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">QuantaCipher</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">CBOM discovery, PQC migration, monitoring &amp; compliance.</div>
+                </a>
               </li>
               <li>
-                <Link href="/#dashboard-preview" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">Platform Preview</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Interactive Discover, Migrate, Monitor &amp; Comply walkthrough.</div>
-                </Link>
+                <a href="https://www.quantacipher.com/products/5g" target="_blank" rel="noopener noreferrer" className="block group">
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">5G PQC Suite</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Telecom SUCI, SBA, SEPP &amp; CBOM security modules.</div>
+                </a>
+              </li>
+              <li>
+                <a href="https://cloud.quantalabs.cc" target="_blank" rel="noopener noreferrer" className="block group">
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Cloud &amp; Security</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Production AWS, Azure, GCP &amp; Cloudflare hardening.</div>
+                </a>
               </li>
             </ul>
           </div>
 
           {/* Links Col 2 */}
           <div>
-            <h4 className="text-[10px] uppercase font-mono tracking-[0.2em] text-gray-400 mb-6 font-medium">Company</h4>
+            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Company</h4>
             <ul className="space-y-6">
               <li>
                 <Link href="/services/pqc-migration" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">PQC Migration (QuantaCipher)</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Turnkey NIST FIPS 203/204 transition.</div>
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">PQC Migration (QuantaCipher)</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Turnkey NIST FIPS 203/204 transition.</div>
                 </Link>
               </li>
               <li>
                 <Link href="/developer-program" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">Developer Program</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Free PQC consultation &amp; CBOM scan.</div>
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Developer Program</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Free PQC consultation &amp; CBOM scan.</div>
                 </Link>
               </li>
               <li>
                 <Link href="/research" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">Research</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Papers & implementation reports.</div>
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Research</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Papers &amp; implementation reports.</div>
                 </Link>
               </li>
               <li>
                 <Link href="/press-kit" className="block group">
-                  <div className="text-sm text-gray-600 group-hover:text-black transition-colors font-medium mb-1">Press Kit</div>
-                  <div className="text-xs text-gray-400 leading-relaxed group-hover:text-gray-600 transition-colors">Logos and brand assets for media.</div>
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Press Kit</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Logos and brand assets for media.</div>
                 </Link>
               </li>
               <li><Link href="/company" className="block text-sm text-gray-600 hover:text-black transition-colors">About Us</Link></li>

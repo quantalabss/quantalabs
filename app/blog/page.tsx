@@ -27,18 +27,18 @@ export default function BlogIndex() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 border-b border-gray-200 pb-12">
             <div className="max-w-3xl">
-              <span className="text-gray-500 font-mono tracking-widest uppercase text-[10px] mb-6 block">
+              <span className="text-[#55534d] font-mono tracking-widest uppercase text-[10px] mb-6 block">
                 Research & Updates
               </span>
               <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight mb-6 leading-[1.05] text-[#141413]">
-                The <span className="text-gray-400">QuantaLabs</span> Blog.
+                The <span className="text-[#C04A2B]">QuantaLabs</span> Blog.
               </h1>
-              <p className="text-lg md:text-xl text-gray-500 font-normal leading-relaxed">
-                Technical guides, research, and deep-dives into M2M economies, cryptography, and QuantaCipher architecture.
+              <p className="text-lg md:text-xl text-[#4a4843] font-normal leading-relaxed">
+                Technical guides, research, and deep-dives into post-quantum cryptography, CBOM tooling, and QuantaCipher architecture.
               </p>
             </div>
             <div className="hidden md:block mb-2">
-              <div className="text-[10px] font-mono uppercase tracking-widest text-gray-400 text-right">
+              <div className="text-[10px] font-mono uppercase tracking-widest text-[#6b6961] text-right">
                 Total Articles <br />
                 <span className="text-[#141413] text-lg">{posts.length}</span>
               </div>
@@ -75,15 +75,15 @@ export default function BlogIndex() {
             <div className="w-full lg:w-1/2 p-8 md:p-14 flex flex-col justify-center bg-white relative">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
               <div className="relative z-10">
-                <div className="flex items-center gap-4 text-[10px] md:text-[11px] font-mono uppercase tracking-widest text-gray-400 mb-4 md:mb-6">
+                <div className="flex items-center gap-4 text-[10px] md:text-[11px] font-mono uppercase tracking-widest text-[#6b6961] mb-4 md:mb-6">
                   <span className="text-[#C04A2B] font-semibold">{featuredPost.date}</span>
-                  <span className="w-1 h-1 rounded-full bg-gray-300"></span>
+                  <span className="w-1 h-1 rounded-full bg-[#d4d1c7]"></span>
                   <span>{featuredPost.author}</span>
                 </div>
                 <h2 className="text-2xl md:text-4xl font-display font-medium text-[#141413] mb-4 md:mb-6 leading-tight md:leading-[1.1] group-hover:text-[#C04A2B] transition-colors duration-300">
                   {featuredPost.title}
                 </h2>
-                <p className="text-sm md:text-base text-gray-500 leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 md:mb-8">
+                <p className="text-sm md:text-base text-[#4a4843] leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 md:mb-8">
                   {featuredPost.excerpt}
                 </p>
                 <div className="flex items-center text-[10px] md:text-[11px] font-mono uppercase tracking-widest text-[#141413] group-hover:text-[#C04A2B] font-semibold transition-colors">
@@ -106,27 +106,21 @@ export default function BlogIndex() {
               <article className="flex flex-col h-full w-full bg-white border border-[#e8e6dc] overflow-hidden hover:border-[#C04A2B] hover:shadow-lg transition-all duration-500 relative">
                 <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
 
-                {post.image && (
-                  <div className="h-48 md:h-56 w-full border-b border-[#e8e6dc] overflow-hidden relative z-10">
-                    <img src={post.image} alt={post.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
-                  </div>
-                )}
-
                 <div className="p-6 md:p-8 flex flex-col flex-grow relative z-10">
                   <div className="flex items-center justify-between mb-4 md:mb-6">
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-gray-400">
+                    <span className="text-[10px] font-mono uppercase tracking-widest text-[#6b6961]">
                       {post.date}
                     </span>
-                    <ArrowUpRight className="w-4 h-4 text-gray-300 group-hover:text-[#C04A2B] group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all duration-300" />
+                    <ArrowUpRight className="w-4 h-4 text-[#6b6961] group-hover:text-[#C04A2B] group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all duration-300" />
                   </div>
                   <h2 className="text-lg md:text-xl font-display font-medium text-[#141413] mb-3 md:mb-4 leading-snug group-hover:text-[#C04A2B] transition-colors duration-300">
                     {post.title}
                   </h2>
-                  <p className="text-sm text-gray-500 leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 md:mb-8 flex-grow">
+                  <p className="text-sm text-[#4a4843] leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 md:mb-8 flex-grow">
                     {post.excerpt}
                   </p>
                   <div className="mt-auto pt-4 md:pt-6 border-t border-gray-100 flex items-center justify-between text-[10px] font-mono uppercase tracking-widest">
-                    <span className="text-gray-400">{post.author}</span>
+                    <span className="text-[#6b6961]">{post.author}</span>
                   </div>
                 </div>
               </article>
