@@ -62,10 +62,6 @@ const NAV_ITEMS: NavItem[] = [
     ],
   },
   {
-    name: "Dev Program",
-    href: "/developer-program",
-  },
-  {
     name: "Company",
     href: "/company",
     dropdown: [
@@ -235,31 +231,16 @@ export default function Navbar() {
           </nav>
 
           {/* 3. Action Buttons */}
-          <div className="hidden md:flex items-center space-x-4">
-            <a
-              href="https://linkedin.com/company/quantalabss"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 text-gray-400 hover:text-black transition-colors"
-              aria-label="LinkedIn"
+          <div className="hidden md:flex items-center space-x-3">
+            <Link
+              href="/developer-program"
+              className="px-4 py-2.5 bg-transparent border border-[#141413] text-[#141413] text-[10px] uppercase tracking-widest font-mono hover:bg-[#141413] hover:text-white transition-colors"
             >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="w-5 h-5"
-              >
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect width="4" height="12" x="2" y="9"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
-            </a>
+              Join Dev Program
+            </Link>
             <Link
               href="/contact"
-              className="px-6 py-2.5 bg-[#C04A2B] text-white text-[10px] uppercase tracking-widest font-mono hover:bg-[#141413] transition-colors"
+              className="px-5 py-2.5 bg-[#C04A2B] text-white text-[10px] uppercase tracking-widest font-mono hover:bg-[#141413] transition-colors"
             >
               Contact Us
             </Link>
@@ -330,6 +311,13 @@ export default function Navbar() {
             </div>
           ))}
           <div className="pt-6 pb-2 px-3 flex flex-col gap-3">
+            <Link
+              href="/developer-program"
+              onClick={() => setMobileMenuOpen(false)}
+              className="w-full text-center px-5 py-3 bg-white border border-[#141413] text-[#141413] text-xs uppercase tracking-widest font-mono hover:bg-[#141413] hover:text-white transition-colors"
+            >
+              Join Dev Program
+            </Link>
             <Link
               href="/contact"
               onClick={() => setMobileMenuOpen(false)}

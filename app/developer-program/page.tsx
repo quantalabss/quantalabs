@@ -95,7 +95,7 @@ export default function DeveloperProgramPage() {
           </div>
 
           {/* Right: Registration Form */}
-          <div className="lg:col-span-7 bg-white border border-[#e8e6dc] p-8 sm:p-10 shadow-sm">
+          <div className="lg:col-span-7 bg-white border border-[#e8e6dc] border-t-2 border-t-[#C04A2B] p-8 sm:p-10 shadow-sm">
             <h2 className="text-2xl font-display font-medium text-[#141413] mb-2">
               Enroll Yourself or Your Team
             </h2>

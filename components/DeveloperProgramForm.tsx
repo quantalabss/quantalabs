@@ -2,7 +2,51 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { CheckCircle2, ChevronDown } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
+import CustomSelect from "@/components/CustomSelect";
+
+const REGISTRATION_TYPES = [
+  {
+    value: "Organization / Engineering Team",
+    label: "Organization / Engineering Team",
+    desc: "Enroll your engineering team for free PQC training",
+  },
+  {
+    value: "Individual Developer",
+    label: "Individual Developer",
+    desc: "Sign up directly as an engineer or student",
+  },
+];
+
+const TEAM_SIZE_OPTIONS = [
+  { value: "1 (Individual Developer)", label: "1 (Individual Developer)" },
+  { value: "2–10 Developers", label: "2–10 Developers" },
+  { value: "11–50 Developers", label: "11–50 Developers" },
+  { value: "50+ Developers", label: "50+ Developers" },
+];
+
+const TRAINING_FOCUS_OPTIONS = [
+  {
+    value: "Full PQC Migration Training (FIPS 203 / 204)",
+    label: "Full PQC Migration Training (FIPS 203 / 204)",
+    desc: "End-to-end transition from RSA/ECC to ML-KEM & ML-DSA",
+  },
+  {
+    value: "CBOM Discovery & Crypto Auditing",
+    label: "CBOM Discovery & Crypto Auditing",
+    desc: "Inventory codebases, certificates & dependencies",
+  },
+  {
+    value: "Building Custom PQC Implementations & Tools",
+    label: "Building Custom PQC Implementations & Tools",
+    desc: "Design and ship your own PQC wrappers & internal tools",
+  },
+  {
+    value: "Using QuantaCipher SDKs & Migration Workflow",
+    label: "Using QuantaCipher SDKs & Migration Workflow",
+    desc: "Hands-on training with QuantaCipher tooling",
+  },
+];
 
 export default function DeveloperProgramForm() {
   const [formData, setFormData] = useState({
@@ -16,10 +60,11 @@ export default function DeveloperProgramForm() {
     goals: "",
     acceptedTerms: false,
   });
+  const [focusError, setFocusError] = useState(false);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
   ) => {
     const { id, value, type } = e.target;
     if (type === "checkbox") {
@@ -32,8 +77,13 @@ export default function DeveloperProgramForm() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!formData.focus) {
+      setFocusError(true);
+      return;
+    }
     if (!formData.acceptedTerms) return;
 
+    setFocusError(false);
     setStatus("loading");
 
     try {
@@ -82,7 +132,7 @@ export default function DeveloperProgramForm() {
 
   if (status === "success") {
     return (
-      <div className="py-12 bg-[#FAF9F5] border border-[#e8e6dc] p-8 shadow-sm">
+      <div className="py-12 bg-[#FAF9F5] border border-[#C04A2B]/40 p-8 shadow-xs">
         <div className="w-12 h-12 bg-white border border-[#e8e6dc] flex items-center justify-center mb-6">
           <CheckCircle2 className="w-6 h-6 text-[#C04A2B]" />
         </div>
@@ -95,7 +145,7 @@ export default function DeveloperProgramForm() {
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className="text-xs font-mono uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] border-b border-[#141413] pb-1"
+          className="text-xs font-mono uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] border-b border-[#141413] pb-1 cursor-pointer"
         >
           Register another developer or team
         </button>
@@ -106,60 +156,27 @@ export default function DeveloperProgramForm() {
   return (
     <form className="space-y-6" onSubmit={handleSubmit}>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <div className="space-y-2">
-          <label htmlFor="registrationType" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
-            Signing Up As *
-          </label>
-          <div className="relative">
-            <select
-              id="registrationType"
-              required
-              value={formData.registrationType}
-              onChange={handleChange}
-              disabled={status === "loading"}
-              className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors appearance-none disabled:opacity-50 cursor-pointer"
-            >
-              <option value="Organization / Engineering Team">
-                Organization / Engineering Team
-              </option>
-              <option value="Individual Developer">
-                Individual Developer
-              </option>
-            </select>
-            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#141413]">
-              <ChevronDown className="w-4 h-4" />
-            </div>
-          </div>
-        </div>
+        <CustomSelect
+          label="Signing Up As *"
+          value={formData.registrationType}
+          options={REGISTRATION_TYPES}
+          onChange={(val) => setFormData((prev) => ({ ...prev, registrationType: val }))}
+          disabled={status === "loading"}
+        />
 
-        <div className="space-y-2">
-          <label htmlFor="teamSize" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
-            Number of Developers
-          </label>
-          <div className="relative">
-            <select
-              id="teamSize"
-              value={formData.teamSize}
-              onChange={handleChange}
-              disabled={status === "loading"}
-              className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors appearance-none disabled:opacity-50 cursor-pointer"
-            >
-              <option value="">Select team size...</option>
-              <option value="1 (Individual Developer)">1 (Individual Developer)</option>
-              <option value="2–10 Developers">2–10 Developers</option>
-              <option value="11–50 Developers">11–50 Developers</option>
-              <option value="50+ Developers">50+ Developers</option>
-            </select>
-            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#141413]">
-              <ChevronDown className="w-4 h-4" />
-            </div>
-          </div>
-        </div>
+        <CustomSelect
+          label="Number of Developers"
+          placeholder="Select team size..."
+          value={formData.teamSize}
+          options={TEAM_SIZE_OPTIONS}
+          onChange={(val) => setFormData((prev) => ({ ...prev, teamSize: val }))}
+          disabled={status === "loading"}
+        />
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <label htmlFor="name" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
+          <label htmlFor="name" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
             Full Name *
           </label>
           <input
@@ -169,13 +186,13 @@ export default function DeveloperProgramForm() {
             value={formData.name}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="Jane Doe"
           />
         </div>
 
         <div className="space-y-2">
-          <label htmlFor="email" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
+          <label htmlFor="email" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
             Work / Developer Email *
           </label>
           <input
@@ -185,7 +202,7 @@ export default function DeveloperProgramForm() {
             value={formData.email}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="jane@company.com"
           />
         </div>
@@ -193,7 +210,7 @@ export default function DeveloperProgramForm() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <label htmlFor="company" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
+          <label htmlFor="company" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
             Organization / Team (Optional)
           </label>
           <input
@@ -202,49 +219,28 @@ export default function DeveloperProgramForm() {
             value={formData.company}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="Acme Systems / Independent"
           />
         </div>
 
-        <div className="space-y-2">
-          <label htmlFor="focus" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
-            Training Focus *
-          </label>
-          <div className="relative">
-            <select
-              id="focus"
-              required
-              value={formData.focus}
-              onChange={handleChange}
-              disabled={status === "loading"}
-              className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors appearance-none disabled:opacity-50 cursor-pointer"
-            >
-              <option value="" disabled>
-                Select a training track...
-              </option>
-              <option value="Full PQC Migration Training (FIPS 203 / 204)">
-                Full PQC Migration Training (FIPS 203 / 204)
-              </option>
-              <option value="CBOM Discovery & Crypto Auditing">
-                CBOM Discovery &amp; Crypto Auditing
-              </option>
-              <option value="Building Custom PQC Implementations & Tools">
-                Building Custom PQC Implementations &amp; Tools
-              </option>
-              <option value="Using QuantaCipher SDKs & Migration Workflow">
-                Using QuantaCipher SDKs &amp; Migration Workflow
-              </option>
-            </select>
-            <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#141413]">
-              <ChevronDown className="w-4 h-4" />
-            </div>
-          </div>
-        </div>
+        <CustomSelect
+          label="Training Focus *"
+          placeholder="Select a training track..."
+          value={formData.focus}
+          options={TRAINING_FOCUS_OPTIONS}
+          onChange={(val) => {
+            setFormData((prev) => ({ ...prev, focus: val }));
+            setFocusError(false);
+          }}
+          disabled={status === "loading"}
+          error={focusError}
+          errorMessage="Please select a training focus."
+        />
       </div>
 
       <div className="space-y-2">
-        <label htmlFor="stack" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
+        <label htmlFor="stack" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
           Primary Languages &amp; Stack
         </label>
         <input
@@ -253,13 +249,13 @@ export default function DeveloperProgramForm() {
           value={formData.stack}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+          className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
           placeholder="e.g. Java / Python / Go / Rust / TypeScript / TLS"
         />
       </div>
 
       <div className="space-y-2">
-        <label htmlFor="goals" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block">
+        <label htmlFor="goals" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
           What Your Developers Want to Learn &amp; Migrate *
         </label>
         <textarea
@@ -269,7 +265,7 @@ export default function DeveloperProgramForm() {
           value={formData.goals}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-white border border-gray-200 px-4 py-3 text-[#141413] focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 resize-none disabled:opacity-50"
+          className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 resize-none disabled:opacity-50"
           placeholder="Tell us whether your team wants to use QuantaCipher tools, build custom PQC implementations, or learn end-to-end migration..."
         />
       </div>
