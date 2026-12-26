@@ -129,7 +129,7 @@ export default function Footer() {
               <li>
                 <Link href="/developer-program" className="block group">
                   <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Developer Program</div>
-                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Free PQC consultation &amp; CBOM scan.</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Free PQC migration training for devs &amp; teams.</div>
                 </Link>
               </li>
               <li>

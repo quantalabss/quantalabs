@@ -11,13 +11,13 @@ export default function ReadinessCTA() {
           <div className="relative z-10 max-w-2xl">
             <div className="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold mb-3">
               <ShieldCheck className="w-4 h-4" />
-              <span>Quantum Security Developer Program</span>
+              <span>Free PQC Developer Training Program</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-display font-medium text-[#141413] tracking-tight mb-4 leading-[1.15]">
-              Get free post-quantum security help.
+              Train your developers for post-quantum migration.
             </h2>
-            <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-              Join the Developer Program for a free PQC consultation, layer-wise CBOM scan, and direct engineering support for QuantaCipher at zero cost.{" "}
+            <p className="text-base sm:text-lg text-[#4a4843] leading-relaxed">
+              Organizations and developers can enroll for free hands-on PQC training—use QuantaCipher tools or build your own implementations.{" "}
               <Link href="/developer-program/terms" className="underline text-[#141413] hover:text-[#C04A2B]">
                 Program Terms
               </Link>.

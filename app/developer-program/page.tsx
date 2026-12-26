@@ -7,25 +7,25 @@ export const metadata: Metadata = {
   title: "Developer Program",
   alternates: { canonical: "/developer-program" },
   description:
-    "Join the QuantaLabs Quantum Security Developer Program for a free PQC consultation, CBOM scan, and direct engineering support.",
+    "Free enterprise post-quantum cryptography (PQC) training for organizations and developers. Learn CBOM discovery, migration engineering, and how to use QuantaCipher or build your own PQC implementations.",
 };
 
-const PERKS = [
+const CURRICULUM = [
   {
-    title: "Free Architecture Consultation",
-    desc: "A 20-minute technical review of your current RSA/ECC usage and PQC migration path.",
+    title: "PQC Standards & Migration Engineering",
+    desc: "Practical transition from RSA and ECC to NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA), covering hybrid TLS, session resumption, and zero-downtime rollouts.",
   },
   {
-    title: "Direct Engineer Support",
-    desc: "Work directly with the engineer who built QuantaCipher—no sales layers.",
+    title: "CBOM Discovery & Risk Auditing",
+    desc: "How to inventory cryptographic usage across source code, dependencies, certificates, and configs so your team knows exactly what to migrate first.",
   },
   {
-    title: "Complimentary CBOM Scan",
-    desc: "CycloneDX 1.6 cryptographic inventory on one repository, with clear remediation steps.",
+    title: "Use Our Tools or Build Your Own",
+    desc: "Train your engineers to use QuantaCipher SDKs and CBOM tooling, or build your own internal PQC implementations, wrappers, and migration utilities.",
   },
   {
-    title: "Zero-Cost Pilot Onboarding",
-    desc: "Hands-on help integrating ML-KEM-1024 and ML-DSA into your staging environment.",
+    title: "Free for Organizations & Developers",
+    desc: "Companies can enroll their engineering teams and individual developers can sign up directly—completely free, with zero vendor lock-in.",
   },
 ];
 
@@ -37,37 +37,37 @@ export default function DeveloperProgramPage() {
         <div className="mb-14 pb-10 border-b border-[#e8e6dc] max-w-3xl">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#e8e6dc] mb-5 shadow-xs">
             <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
-            <span className="text-[11px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">
-              Quantum Security Developer Program
+            <span className="text-[11px] tracking-[0.2em] text-[#55534d] uppercase font-mono font-medium">
+              Free PQC Developer Training Program
             </span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#141413] leading-[1.1] mb-4">
-            Post-quantum security help, <span className="text-[#C04A2B]">at zero cost.</span>
+            Train your developers for <span className="text-[#C04A2B]">post-quantum migration.</span>
           </h1>
 
-          <p className="text-lg text-gray-600 leading-relaxed">
-            For engineering teams adopting QuantaCipher (ML-KEM-1024, ML-DSA, and CBOM scanning). Share your requirements below.
+          <p className="text-lg text-[#4a4843] leading-relaxed">
+            A free training program for organizations and individual developers. We teach your engineering team how to execute post-quantum cryptography migrations—using QuantaCipher tools or building their own implementations.
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-          {/* Left: Perks & Terms Link */}
+          {/* Left: Curriculum & Terms Link */}
           <div className="lg:col-span-5 space-y-8">
             <div className="bg-white border border-[#e8e6dc] p-8 shadow-sm">
               <h2 className="text-xl font-display font-medium text-[#141413] mb-6">
-                Included Perks
+                What Your Team Learns
               </h2>
               <ul className="space-y-5">
-                {PERKS.map((perk) => (
-                  <li key={perk.title} className="flex items-start gap-3">
+                {CURRICULUM.map((item) => (
+                  <li key={item.title} className="flex items-start gap-3">
                     <Check className="w-4 h-4 text-[#C04A2B] shrink-0 mt-1" />
                     <div>
                       <div className="text-sm font-semibold text-[#141413] mb-0.5">
-                        {perk.title}
+                        {item.title}
                       </div>
-                      <p className="text-sm text-gray-600 leading-relaxed">
-                        {perk.desc}
+                      <p className="text-sm text-[#4a4843] leading-relaxed">
+                        {item.desc}
                       </p>
                     </div>
                   </li>
@@ -82,7 +82,7 @@ export default function DeveloperProgramPage() {
                 <span>Clear Terms &amp; Boundaries</span>
               </div>
               <p className="text-sm text-gray-300 leading-relaxed mb-4">
-                You keep 100% ownership of your code and data. Participation is voluntary, complimentary, and governed by clear no-SLA terms.
+                You keep 100% ownership of your code, custom tooling, and implementations. Participation is voluntary, complimentary, and governed by clear no-SLA terms.
               </p>
               <Link
                 href="/developer-program/terms"
@@ -94,13 +94,13 @@ export default function DeveloperProgramPage() {
             </div>
           </div>
 
-          {/* Right: Requirements Form */}
+          {/* Right: Registration Form */}
           <div className="lg:col-span-7 bg-white border border-[#e8e6dc] p-8 sm:p-10 shadow-sm">
             <h2 className="text-2xl font-display font-medium text-[#141413] mb-2">
-              Submit Your Requirements
+              Enroll Yourself or Your Team
             </h2>
-            <p className="text-sm text-gray-500 mb-8">
-              Tell us what you are securing. We respond directly by email.
+            <p className="text-sm text-[#4a4843] mb-8">
+              Organizations can register engineering teams and individual developers can sign up directly—free of charge.
             </p>
             <DeveloperProgramForm />
           </div>

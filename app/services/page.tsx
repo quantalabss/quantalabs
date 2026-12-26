@@ -171,44 +171,44 @@ export default function ServicesPage() {
             <div>
               <div className="flex items-center justify-between mb-6">
                 <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 bg-[#FAF9F5] border border-[#E5E0D4] text-black font-semibold">
-                  Service 02 &bull; Zero-Cost Onboarding
+                  Service 02 &bull; Free Developer Training
                 </span>
-                <span className="text-xs font-mono text-gray-400">quantalabs.cc</span>
+                <span className="text-xs font-mono text-[#55534d]">quantalabs.cc</span>
               </div>
 
               <h3 className="text-3xl font-display font-medium text-black mb-4">
-                Quantum Security Developer Program
+                PQC Developer Training Program
               </h3>
 
-              <p className="text-sm text-gray-600 leading-relaxed font-normal mb-8">
-                Complimentary technical onboarding for engineering teams adopting <strong className="text-black font-semibold">QuantaCipher</strong>. Work directly with the core engineer who built it, with no sales layers.
+              <p className="text-sm text-[#4a4843] leading-relaxed font-normal mb-8">
+                Free hands-on post-quantum cryptography training for enterprise engineering teams and individual developers. Learn to migrate using <strong className="text-black font-semibold">QuantaCipher</strong> or build your own PQC implementations.
               </p>
 
               <div className="space-y-3.5 mb-8">
                 <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Search className="w-3.5 h-3.5 text-black" /> Free Architecture Consultation
+                    <Search className="w-3.5 h-3.5 text-black" /> PQC &amp; CBOM Engineering
                   </h4>
-                  <p className="text-xs text-gray-600">
-                    20-minute technical review of your current RSA/ECC usage and PQC migration path.
+                  <p className="text-xs text-[#4a4843]">
+                    Train developers to inventory RSA/ECC usage and plan zero-downtime NIST FIPS 203/204 migrations.
                   </p>
                 </div>
 
                 <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Lock className="w-3.5 h-3.5 text-black" /> Complimentary CBOM Scan
+                    <Lock className="w-3.5 h-3.5 text-black" /> QuantaCipher or Custom Tooling
                   </h4>
-                  <p className="text-xs text-gray-600">
-                    CycloneDX 1.6 cryptographic inventory on one repository, with clear remediation steps.
+                  <p className="text-xs text-[#4a4843]">
+                    Use QuantaCipher SDKs and CBOM scanners, or build your own internal PQC tools and wrappers.
                   </p>
                 </div>
 
                 <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Terminal className="w-3.5 h-3.5 text-black" /> Direct Engineer Support
+                    <Terminal className="w-3.5 h-3.5 text-black" /> Open to Orgs &amp; Individuals
                   </h4>
-                  <p className="text-xs text-gray-600">
-                    Hands-on help integrating ML-KEM-1024 and ML-DSA into your staging environment.
+                  <p className="text-xs text-[#4a4843]">
+                    Organizations enroll teams and developers sign up directly—100% free with zero lock-in.
                   </p>
                 </div>
               </div>
@@ -351,29 +351,29 @@ export default function ServicesPage() {
               <tr className="bg-[#FAF9F5] border-b border-[#E5E0D4]">
                 <th className="p-4 font-mono uppercase text-gray-500 tracking-wider">Dimension</th>
                 <th className="p-4 font-mono uppercase text-[#C04A2B] tracking-wider">PQC Migration (QuantaCipher)</th>
-                <th className="p-4 font-mono uppercase text-black tracking-wider">Developer Program (Zero Cost)</th>
+                <th className="p-4 font-mono uppercase text-black tracking-wider">Developer Program (Free Training)</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#E5E0D4] text-gray-700">
               <tr>
                 <td className="p-4 font-semibold text-black">Primary Objective</td>
                 <td className="p-4">Turnkey migration of algorithms &amp; ciphertexts to NIST FIPS 203/204</td>
-                <td className="p-4">Free PQC architecture consultation &amp; staging onboarding</td>
+                <td className="p-4">Free PQC &amp; migration training for developers and enterprise teams</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-black">Core Engine / Tooling</td>
                 <td className="p-4">QuantaCipher pure Rust/WASM runtime, CycloneDX CBOM scanner</td>
-                <td className="p-4">QuantaCipher SDKs (PyPI, crates.io, GitHub MIT)</td>
+                <td className="p-4">QuantaCipher tools or custom in-house PQC implementations</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-black">Target Systems</td>
                 <td className="p-4">Enterprise databases, cloud storage, API gateways, 5G core</td>
-                <td className="p-4">Engineering teams, startups, and security architects</td>
+                <td className="p-4">Enterprise engineering teams &amp; individual developers</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-black">Deliverables</td>
                 <td className="p-4">CycloneDX 1.6 CBOM, zeroized re-wrapped data, Rekor ledger receipts</td>
-                <td className="p-4">20-min consultation, 1-repo CBOM scan, direct engineer guidance</td>
+                <td className="p-4">Hands-on PQC, CBOM &amp; migration curriculum at zero cost</td>
               </tr>
               <tr>
                 <td className="p-4 font-semibold text-black">Access</td>

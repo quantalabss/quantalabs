@@ -55,9 +55,9 @@ const NAV_ITEMS: NavItem[] = [
       },
       {
         title: "Developer Program",
-        description: "Free PQC consultation, CBOM scan & onboarding",
+        description: "Free PQC migration training for devs & teams",
         href: "/developer-program",
-        badge: "zero cost",
+        badge: "free training",
       },
     ],
   },
