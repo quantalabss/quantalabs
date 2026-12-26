@@ -138,13 +138,17 @@ export default function Navbar() {
       {/* Subtle Top Announcement Bar */}
       <Link
         href="/workshops"
-        className="flex items-center justify-center h-8 px-4 bg-[#141413] text-white border-b border-[#C04A2B]/60 group"
+        className="flex items-center justify-center h-9 px-4 bg-[#C04A2B] text-white hover:bg-[#a83e22] transition-colors group"
       >
-        <div className="flex items-center gap-2.5 text-[11px] font-mono uppercase tracking-[0.14em] truncate">
-          <span className="w-1.5 h-1.5 bg-[#C04A2B] shrink-0" />
-          <span className="truncate">Free Quantum Security Workshop (2027)</span>
-          <span className="text-[#C04A2B] hidden sm:inline">&bull;</span>
-          <span className="text-[#C04A2B] group-hover:text-white transition-colors shrink-0 font-semibold">
+        <div className="flex items-center gap-3 text-[11px] font-mono uppercase tracking-[0.14em] truncate">
+          <span className="px-2 py-0.5 bg-white/15 border border-white/30 text-[9px] font-semibold tracking-widest shrink-0">
+            2027
+          </span>
+          <span className="truncate font-medium">
+            Free Quantum Security Workshop
+          </span>
+          <span className="opacity-60 hidden sm:inline">&bull;</span>
+          <span className="underline underline-offset-4 decoration-white/60 group-hover:decoration-white shrink-0 font-semibold">
             Get Notified &rarr;
           </span>
         </div>
