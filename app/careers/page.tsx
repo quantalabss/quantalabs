@@ -95,7 +95,7 @@ export default function CareersPage() {
           </div>
           <h1 className="text-5xl md:text-6xl font-display font-medium tracking-tight text-[#141413] leading-[1.08]">
             Work on post-quantum <br />
-            <span className="text-gray-400">security.</span>
+            <span className="text-[#C04A2B]">security.</span>
           </h1>
           <p className="mt-6 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
             Open opportunities at QuantaLabs across post-quantum training, strategic advisory, and contractual migration engineering.

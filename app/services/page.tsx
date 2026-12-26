@@ -58,7 +58,7 @@ export default function ServicesPage() {
 
           <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#141413] mb-8 leading-[1.05]">
             Engineering Sovereign <br />
-            <span className="text-gray-500 italic font-serif">Cryptographic Infrastructure.</span>
+            <span className="text-[#C04A2B] italic font-serif">Cryptographic Infrastructure.</span>
           </h1>
 
           <p className="text-lg md:text-xl text-gray-600 font-normal leading-relaxed max-w-3xl mx-auto mb-10">

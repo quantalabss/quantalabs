@@ -97,7 +97,7 @@ export default function ResearchPage() {
             <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">Applied Research</span>
           </div>
           <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#141413] leading-[1.05]">
-            Theory into <br /><span className="text-gray-400">production.</span>
+            Theory into <br /><span className="text-[#C04A2B]">production.</span>
           </h1>
           <p className="mt-8 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
             Our protocol engineering team regularly publishes findings on lattice-based cryptography, ZKPs, and secure migration strategies for the quantum era.

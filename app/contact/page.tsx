@@ -21,7 +21,7 @@ export default function ContactPage() {
             <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">Initiate Connection</span>
           </div>
           <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#141413] leading-[1.05]">
-            Secure your <br /><span className="text-gray-400">infrastructure.</span>
+            Secure your <br /><span className="text-[#C04A2B]">infrastructure.</span>
           </h1>
           <p className="mt-8 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
             Book a consultation with our protocol engineers to discuss your CBOM audit or PQC migration timeline.
