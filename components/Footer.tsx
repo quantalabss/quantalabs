@@ -107,24 +107,24 @@ export default function Footer() {
                   <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Telecom SUCI, SBA, SEPP &amp; CBOM security modules.</div>
                 </a>
               </li>
-              <li>
-                <a href="https://cloud.quantalabs.cc" target="_blank" rel="noopener noreferrer" className="block group">
-                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Cloud &amp; Security</div>
-                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Production AWS, Azure, GCP &amp; Cloudflare hardening.</div>
-                </a>
-              </li>
             </ul>
           </div>
 
           {/* Links Col 2 */}
           <div>
-            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Company</h4>
+            <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Services &amp; Company</h4>
             <ul className="space-y-6">
               <li>
                 <Link href="/services/pqc-migration" className="block group">
                   <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">PQC Migration (QuantaCipher)</div>
                   <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Turnkey NIST FIPS 203/204 transition.</div>
                 </Link>
+              </li>
+              <li>
+                <a href="https://cloud.quantalabs.cc" target="_blank" rel="noopener noreferrer" className="block group">
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Cloud &amp; Security</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Production AWS, Azure, GCP &amp; Cloudflare hardening.</div>
+                </a>
               </li>
               <li>
                 <Link href="/developer-program" className="block group">

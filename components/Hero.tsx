@@ -98,19 +98,19 @@ export default function Hero() {
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
 
           {/* Left: Headline & Copy */}
-          <div className="w-full lg:w-[55%] text-center lg:text-left flex flex-col items-center lg:items-start">
+          <div className="w-full lg:w-[58%] text-center lg:text-left flex flex-col items-center lg:items-start">
             <div className="max-w-3xl">
               <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-[0.2em] block mb-4 font-semibold">
                 Quantum &amp; AI Lab
               </span>
-              <h1 className="text-4xl sm:text-5xl lg:text-[3.85rem] font-display font-medium tracking-tight text-[#141413] mb-6 leading-[1.08]">
+              <h1 className="text-4xl sm:text-6xl lg:text-[4.5rem] font-display font-medium tracking-[-0.025em] text-[#141413] mb-6 leading-[1.04]">
                 Quantum-Safe Security<span className="text-[#C04A2B]">,</span>
                 <br />
                 <span className="text-[#C04A2B]">AI-Defended.</span>
               </h1>
             </div>
 
-            <p className="text-lg sm:text-xl text-gray-600 leading-relaxed font-normal max-w-xl mb-9">
+            <p className="text-lg sm:text-xl text-[#4a4843] leading-relaxed font-normal max-w-2xl mb-9">
               AI-assisted, layer-wise Cryptographic Bill of Materials (CBOM) discovery first, then NIST PQC migration, continuous monitoring, and compliance with QuantaCipher.
             </p>
 
@@ -133,8 +133,8 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right: ASCII Art Container (Enlarged) */}
-          <div className="w-full lg:w-[45%] flex justify-center lg:justify-end">
+          {/* Right: ASCII Art Container */}
+          <div className="w-full lg:w-[42%] flex justify-center lg:justify-end">
             <div className="w-full max-w-lg aspect-[4/3] bg-[#141413] border border-[#C04A2B] shadow-md p-5 sm:p-6 relative overflow-hidden group transition-colors flex items-center justify-center">
               <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
               <div className="absolute top-0 right-0 w-1.5 h-full bg-[#C04A2B]"></div>

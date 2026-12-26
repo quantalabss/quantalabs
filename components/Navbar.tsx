@@ -35,12 +35,6 @@ const NAV_ITEMS: NavItem[] = [
         href: "https://www.quantacipher.com/products/5g",
         badge: "telecom",
       },
-      {
-        title: "Cloud & Security",
-        description: "AWS, Azure, GCP & Cloudflare production hardening",
-        href: "https://cloud.quantalabs.cc",
-        badge: "cloud.quantalabs.cc",
-      },
     ],
   },
   {
@@ -52,6 +46,12 @@ const NAV_ITEMS: NavItem[] = [
         description: "Turnkey FIPS 203/204 transition via QuantaCipher",
         href: "/services/pqc-migration",
         badge: "quantacipher.com",
+      },
+      {
+        title: "Cloud & Security",
+        description: "AWS, Azure, GCP & Cloudflare production hardening",
+        href: "https://cloud.quantalabs.cc",
+        badge: "cloud.quantalabs.cc",
       },
       {
         title: "Developer Program",
