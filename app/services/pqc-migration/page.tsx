@@ -61,6 +61,25 @@ const telecomModules = [
   },
 ];
 
+const pqcFaqs = [
+  {
+    q: "What is a CycloneDX 1.6 Cryptographic Bill of Materials (CBOM)?",
+    a: "A CycloneDX 1.6 CBOM is a machine-readable inventory of every cryptographic asset in a system, including algorithms, libraries, TLS policies, and X.509 keys. QuantaCipher generates a categorized 4-layer AI-CBOM across dependencies, source code, configuration, and certificates so engineering teams can prioritize high-risk RSA and ECC exposure.",
+  },
+  {
+    q: "What are India's TEC, NQM, SEBI, and RBI post-quantum cryptography timelines?",
+    a: "India's DST and National Quantum Mission (NQM) roadmap expects critical sectors—including telecom (TEC) and financial infrastructure (RBI, SEBI CSCRF)—to build cryptographic inventories and transition foundations by 2027, with vendors expected to submit CBOMs starting FY 2027-28 ahead of broader quantum-safe mandates through 2030.",
+  },
+  {
+    q: "How do enterprises migrate to NIST FIPS 203 and FIPS 204 without downtime?",
+    a: "Zero-downtime PQC migration pairs classical algorithms with post-quantum standards in hybrid mode—such as X25519 + ML-KEM-768/1024 (FIPS 203) for key exchange and ML-DSA (FIPS 204) for signatures. QuantaLabs uses canary rollouts and policy checks so legacy clients stay compatible while quantum-safe traffic scales safely.",
+  },
+  {
+    q: "How does QuantaCipher automate PQC discovery, migration, and compliance?",
+    a: "QuantaCipher runs AI-assisted CBOM discovery across codebases, packages, configs, and keys, scores migration risk (including Harvest Now, Decrypt Later exposure), provides pure-software FIPS 203/204 SDKs tested against NIST ACVP vectors, monitors cryptographic drift across releases, and exports audit-ready evidence for NIST, TEC, NQM, and CERT-In.",
+  },
+];
+
 export default function PQCMigrationPage() {
   const [activeTab, setActiveTab] = useState<number>(0);
 
@@ -578,6 +597,52 @@ export default function PQCMigrationPage() {
             );
           })}
         </div>
+      </section>
+
+      {/* ── FREQUENTLY ASKED QUESTIONS (AEO / GEO) ────────────────── */}
+      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-[#E5E0D4]">
+        <div className="max-w-3xl mb-12">
+          <span className="text-[10px] font-mono text-[#C04A2B] tracking-widest uppercase block mb-3">
+            PQC &amp; Compliance FAQ
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-display font-medium tracking-tight text-black">
+            Common Questions from CISOs &amp; Engineering Teams
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {pqcFaqs.map((item, idx) => (
+            <div
+              key={idx}
+              className="bg-white border border-[#E5E0D4] p-7 rounded-sm"
+            >
+              <h3 className="text-lg font-display font-medium text-black mb-3">
+                {item.q}
+              </h3>
+              <p className="text-sm text-gray-600 leading-relaxed font-normal">
+                {item.a}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: pqcFaqs.map((item) => ({
+                "@type": "Question",
+                name: item.q,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: item.a,
+                },
+              })),
+            }),
+          }}
+        />
       </section>
 
       {/* ── FINAL CTA ────────────────────────────────────────────── */}
