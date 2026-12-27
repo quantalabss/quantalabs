@@ -8,6 +8,7 @@ import ServicesShowcase from "@/components/ServicesShowcase";
 import ReadinessCTA from "@/components/ReadinessCTA";
 import ResearchTeaser from "@/components/ResearchTeaser";
 import BlogTeaser from "@/components/BlogTeaser";
+import HomeFAQ from "@/components/HomeFAQ";
 
 
 const siteUrl = "https://www.quantalabs.cc";
@@ -102,6 +103,7 @@ export default function Home() {
       <ServicesShowcase />
       <ResearchTeaser />
       <BlogTeaser />
+      <HomeFAQ />
       <ReadinessCTA />
     </>
   );
