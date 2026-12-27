@@ -2,10 +2,24 @@ import { NextResponse } from "next/server";
 import dbConnect from "@/lib/mongodb";
 import Contact from "@/models/Contact";
 import { escapeHtml, sendLeadEmail } from "@/lib/notify";
+import { verifyTurnstileToken } from "@/lib/turnstile";
 
 export async function POST(req: Request) {
   try {
     const body = await req.json().catch(() => ({}));
+    const remoteip = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || undefined;
+    const verified = await verifyTurnstileToken({
+      token: body.turnstileToken,
+      expectedActions: ["careers"],
+      remoteip,
+    });
+    if (!verified) {
+      return NextResponse.json(
+        { error: "Bot verification failed. Please complete the Turnstile check and try again." },
+        { status: 403 }
+      );
+    }
+
     const name = String(body.name || "").trim();
     const email = String(body.email || "").trim();
     const role = String(body.role || "").trim();

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { ArrowUpRight, CheckCircle2, Loader2, X } from "lucide-react";
+import TurnstileWidget from "@/components/TurnstileWidget";
 
 export interface JobPosting {
   id: string;
@@ -22,6 +23,8 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
   const [email, setEmail] = useState("");
   const [profileUrl, setProfileUrl] = useState("");
   const [note, setNote] = useState("");
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReset, setTurnstileReset] = useState(0);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
@@ -30,6 +33,8 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
     setApplyRole(job);
     setSubmitted(false);
     setError(null);
+    setTurnstileToken("");
+    setTurnstileReset((c) => c + 1);
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -47,6 +52,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
           role: applyRole.role,
           profileUrl,
           note,
+          turnstileToken,
         }),
       });
       const data = await res.json();
@@ -63,6 +69,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
       setError("Network error. Please try again or email hr@quantalabs.cc.");
     } finally {
       setSubmitting(false);
+      setTurnstileReset((c) => c + 1);
     }
   };
 
@@ -241,6 +248,11 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                     className="w-full p-3 border border-gray-200 text-sm focus:outline-none focus:border-[#141413]"
                   />
                 </div>
+                <TurnstileWidget
+                  action="careers"
+                  onToken={setTurnstileToken}
+                  resetSignal={turnstileReset}
+                />
                 <div className="flex items-center justify-between gap-4 pt-2">
                   <span className="text-[11px] text-gray-500">
                     Or email{" "}
@@ -250,7 +262,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                   </span>
                   <button
                     type="submit"
-                    disabled={submitting}
+                    disabled={submitting || !turnstileToken}
                     className="px-6 py-2.5 bg-[#141413] hover:bg-[#C04A2B] text-white text-xs font-mono uppercase tracking-wider inline-flex items-center gap-2 transition-colors disabled:opacity-50"
                   >
                     {submitting ? <Loader2 className="w-4 h-4 animate-spin" /> : "Submit Application"}

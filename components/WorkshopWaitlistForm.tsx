@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { CheckCircle2 } from "lucide-react";
+import TurnstileWidget from "@/components/TurnstileWidget";
 
 export default function WorkshopWaitlistForm() {
   const [formData, setFormData] = useState({
@@ -9,6 +10,8 @@ export default function WorkshopWaitlistForm() {
     email: "",
     affiliation: "",
   });
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReset, setTurnstileReset] = useState(0);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -33,6 +36,7 @@ export default function WorkshopWaitlistForm() {
             "Subscribed for Upcoming Quantum Security Workshop (Dates TBA — 2027).",
             `Affiliation / College / Role: ${formData.affiliation || "Not specified"}`,
           ].join("\n"),
+          turnstileToken,
         }),
       });
 
@@ -45,6 +49,8 @@ export default function WorkshopWaitlistForm() {
     } catch (error) {
       console.error(error);
       setStatus("error");
+    } finally {
+      setTurnstileReset((c) => c + 1);
     }
   };
 
@@ -126,10 +132,16 @@ export default function WorkshopWaitlistForm() {
         </div>
       )}
 
+      <TurnstileWidget
+        action="workshops"
+        onToken={setTurnstileToken}
+        resetSignal={turnstileReset}
+      />
+
       <div className="pt-2">
         <button
           type="submit"
-          disabled={status === "loading"}
+          disabled={status === "loading" || !turnstileToken}
           className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-colors shadow-sm disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
         >
           {status === "loading" ? "Subscribing..." : "Notify Me When Dates Open"}

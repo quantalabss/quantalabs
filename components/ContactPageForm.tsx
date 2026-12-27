@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { CheckCircle2 } from "lucide-react";
 import CustomSelect from "@/components/CustomSelect";
+import TurnstileWidget from "@/components/TurnstileWidget";
 
 const TOPIC_OPTIONS = [
   {
@@ -46,6 +47,8 @@ export default function ContactPageForm() {
     message: "",
   });
   const [topicError, setTopicError] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReset, setTurnstileReset] = useState(0);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -67,7 +70,7 @@ export default function ContactPageForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({ ...formData, turnstileToken }),
       });
 
       if (res.ok) {
@@ -79,6 +82,8 @@ export default function ContactPageForm() {
     } catch (error) {
       console.error(error);
       setStatus("error");
+    } finally {
+      setTurnstileReset((c) => c + 1);
     }
   };
 
@@ -191,10 +196,16 @@ export default function ContactPageForm() {
         </div>
       )}
 
+      <TurnstileWidget
+        action="contact"
+        onToken={setTurnstileToken}
+        resetSignal={turnstileReset}
+      />
+
       <div className="pt-2">
         <button
           type="submit"
-          disabled={status === "loading"}
+          disabled={status === "loading" || !turnstileToken}
           className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-colors shadow-sm disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
         >
           {status === "loading" ? "Sending..." : "Send Inquiry"}

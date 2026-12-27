@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { CheckCircle2 } from "lucide-react";
 import CustomSelect from "@/components/CustomSelect";
+import TurnstileWidget from "@/components/TurnstileWidget";
 
 const REGISTRATION_TYPES = [
   {
@@ -61,6 +62,8 @@ export default function DeveloperProgramForm() {
     acceptedTerms: false,
   });
   const [focusError, setFocusError] = useState(false);
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileReset, setTurnstileReset] = useState(0);
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const handleChange = (
@@ -105,7 +108,7 @@ export default function DeveloperProgramForm() {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+        body: JSON.stringify({ ...payload, turnstileToken }),
       });
 
       if (res.ok) {
@@ -127,6 +130,8 @@ export default function DeveloperProgramForm() {
     } catch (error) {
       console.error(error);
       setStatus("error");
+    } finally {
+      setTurnstileReset((c) => c + 1);
     }
   };
 
@@ -298,10 +303,16 @@ export default function DeveloperProgramForm() {
         </div>
       )}
 
+      <TurnstileWidget
+        action="developer_program"
+        onToken={setTurnstileToken}
+        resetSignal={turnstileReset}
+      />
+
       <div className="pt-2">
         <button
           type="submit"
-          disabled={status === "loading" || !formData.acceptedTerms}
+          disabled={status === "loading" || !formData.acceptedTerms || !turnstileToken}
           className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-colors shadow-sm disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
         >
           {status === "loading" ? "Submitting..." : "Enroll in Free PQC Training"}
