@@ -20,7 +20,8 @@ import {
   Clock,
   Radio,
   Lock,
-  ChevronDown,
+  Plus,
+  Minus,
 } from "lucide-react";
 
 const telecomModules = [
@@ -602,44 +603,62 @@ export default function PQCMigrationPage() {
       </section>
 
       {/* ── FREQUENTLY ASKED QUESTIONS (AEO / GEO) ────────────────── */}
-      <section className="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-[#E5E0D4]">
-        <div className="mb-10">
-          <span className="text-[10px] font-mono text-[#C04A2B] tracking-widest uppercase block mb-3">
-            PQC &amp; Compliance FAQ
-          </span>
-          <h2 className="text-3xl sm:text-4xl font-display font-medium tracking-tight text-black">
-            Frequently Asked Questions
-          </h2>
-        </div>
+      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
+          <div className="w-full lg:w-5/12">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#e8e6dc] mb-4 shadow-xs">
+              <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
+              <span className="text-[11px] tracking-[0.2em] text-[#55534d] uppercase font-mono font-medium">
+                PQC &amp; Compliance FAQ
+              </span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-display font-medium tracking-tight text-[#141413] leading-[1.12] mb-4">
+              Frequently asked questions.
+            </h2>
+            <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-normal">
+              Direct answers on CycloneDX 1.6 CBOMs, India TEC/NQM/SEBI/RBI timelines, and zero-downtime FIPS 203/204 migration.
+            </p>
+          </div>
 
-        <div className="divide-y divide-[#E5E0D4] border-y border-[#E5E0D4] bg-white">
-          {pqcFaqs.map((item, idx) => {
-            const isOpen = openFaq === idx;
-            return (
-              <div key={idx}>
-                <button
-                  type="button"
-                  onClick={() => setOpenFaq(isOpen ? null : idx)}
-                  aria-expanded={isOpen}
-                  className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left hover:bg-[#FAF9F5]/60 transition-colors cursor-pointer"
+          <div className="w-full lg:w-7/12 space-y-3">
+            {pqcFaqs.map((item, idx) => {
+              const isOpen = openFaq === idx;
+              return (
+                <div
+                  key={idx}
+                  className={`bg-white border transition-colors shadow-xs ${
+                    isOpen ? "border-[#C04A2B]" : "border-[#e8e6dc] hover:border-[#C04A2B]/60"
+                  }`}
                 >
-                  <span className="text-base sm:text-lg font-display font-medium text-black">
-                    {item.q}
-                  </span>
-                  <ChevronDown
-                    className={`w-4 h-4 shrink-0 text-[#C04A2B] transition-transform duration-200 ${
-                      isOpen ? "rotate-180" : ""
-                    }`}
-                  />
-                </button>
-                {isOpen && (
-                  <div className="px-6 pb-6 text-sm text-gray-600 leading-relaxed font-normal">
-                    {item.a}
-                  </div>
-                )}
-              </div>
-            );
-          })}
+                  <button
+                    type="button"
+                    onClick={() => setOpenFaq(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
+                    className="w-full flex items-center justify-between gap-4 p-6 text-left cursor-pointer"
+                  >
+                    <div className="flex items-baseline gap-3">
+                      <span className="text-[11px] font-mono text-[#C04A2B] font-semibold shrink-0">
+                        0{idx + 1}
+                      </span>
+                      <span className="text-base sm:text-lg font-display font-medium text-[#141413]">
+                        {item.q}
+                      </span>
+                    </div>
+                    {isOpen ? (
+                      <Minus className="w-4 h-4 shrink-0 text-[#C04A2B]" />
+                    ) : (
+                      <Plus className="w-4 h-4 shrink-0 text-gray-400" />
+                    )}
+                  </button>
+                  {isOpen && (
+                    <div className="px-6 pb-6 pl-12 text-sm text-gray-600 leading-relaxed font-normal">
+                      {item.a}
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
 
         <script
