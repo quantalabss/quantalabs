@@ -44,6 +44,9 @@ export const metadata: Metadata = {
   creator: "QuantaLabs Private Limited",
   publisher: "QuantaLabs Private Limited",
   metadataBase: new URL("https://www.quantalabs.cc"),
+  alternates: {
+    canonical: "./",
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -100,12 +103,22 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
-              "@type": "Organization",
-              name: "QuantaLabs Private Limited",
-              alternateName: "QuantaLabs Pvt Ltd",
-              url: "https://www.quantalabs.cc",
-              logo: "https://www.quantalabs.cc/logo/quantalabs-logo-white-bg.png",
-              sameAs: ["https://quantacipher.com", "https://github.com/quantalabss"],
+              "@graph": [
+                {
+                  "@type": "WebSite",
+                  name: "QuantaLabs",
+                  alternateName: ["QuantaLabs Private Limited", "QuantaLabs Quantum & AI Lab"],
+                  url: "https://www.quantalabs.cc",
+                },
+                {
+                  "@type": "Organization",
+                  name: "QuantaLabs Private Limited",
+                  alternateName: "QuantaLabs Pvt Ltd",
+                  url: "https://www.quantalabs.cc",
+                  logo: "https://www.quantalabs.cc/logo/quantalabs-logo-white-bg.png",
+                  sameAs: ["https://quantacipher.com", "https://github.com/quantalabss"],
+                },
+              ],
             }),
           }}
         />
