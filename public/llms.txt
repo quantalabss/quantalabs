@@ -1,0 +1,20 @@
+# QuantaLabs Private Limited
+
+> Quantum & AI Lab based in Coimbatore, India. Builders of QuantaCipher, an AI-assisted platform for layer-wise Cryptographic Bill of Materials (CBOM) discovery, NIST FIPS 203/204 post-quantum cryptography (PQC) migration, drift monitoring, and compliance reporting.
+
+## Flagship Platform
+- [QuantaCipher](https://www.quantacipher.com): Layer-wise AI-CBOM discovery, NIST FIPS 203 (ML-KEM) & FIPS 204 (ML-DSA) migration, continuous monitoring, and compliance reporting aligned with NIST, India's TEC, NQM, and CERT-In.
+- [PQC Migration Services](https://www.quantalabs.cc/services/pqc-migration): End-to-end post-quantum cryptography migration engineering and advisory.
+- [PQC Audit Services](https://www.quantalabs.cc/services/pqc-audit): Cryptographic inventory and risk assessment.
+
+## Programs & Research
+- [Free PQC Developer Program](https://www.quantalabs.cc/developer-program): Free training for organizations and developers on PQC migration, CBOM discovery, and QuantaCipher SDKs.
+- [Quantum Security Workshops](https://www.quantalabs.cc/workshops): Upcoming 2027 virtual workshops on quantum security and PQC migration.
+- [Research](https://www.quantalabs.cc/research): Technical papers, open benchmarks (`cbom-index`), and implementation reports.
+- [Engineering Blog](https://www.quantalabs.cc/blog): Technical guides on CycloneDX 1.6 CBOM inspection, PQC TLS session resumption, and India's quantum-safe compliance timeline.
+
+## Company
+- [Company Overview](https://www.quantalabs.cc/company): About QuantaLabs Private Limited.
+- [About Us](https://www.quantalabs.cc/about): Lab mission and R&D focus.
+- [Careers](https://www.quantalabs.cc/careers): Open internships, advisory, and engineering roles.
+- [Contact](https://www.quantalabs.cc/contact): Reach QuantaLabs at kishore@quantalabs.cc.
