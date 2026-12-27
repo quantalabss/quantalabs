@@ -20,6 +20,7 @@ import {
   Clock,
   Radio,
   Lock,
+  ChevronDown,
 } from "lucide-react";
 
 const telecomModules = [
@@ -68,11 +69,11 @@ const pqcFaqs = [
   },
   {
     q: "What are India's TEC, NQM, SEBI, and RBI post-quantum cryptography timelines?",
-    a: "India's DST and National Quantum Mission (NQM) roadmap expects critical sectors—including telecom (TEC) and financial infrastructure (RBI, SEBI CSCRF)—to build cryptographic inventories and transition foundations by 2027, with vendors expected to submit CBOMs starting FY 2027-28 ahead of broader quantum-safe mandates through 2030.",
+    a: "India's DST and National Quantum Mission (NQM) roadmap expects critical sectors, including telecom (TEC) and financial infrastructure (RBI, SEBI CSCRF), to build cryptographic inventories and transition foundations by 2027, with vendors expected to submit CBOMs starting FY 2027-28 ahead of broader quantum-safe mandates through 2030.",
   },
   {
     q: "How do enterprises migrate to NIST FIPS 203 and FIPS 204 without downtime?",
-    a: "Zero-downtime PQC migration pairs classical algorithms with post-quantum standards in hybrid mode—such as X25519 + ML-KEM-768/1024 (FIPS 203) for key exchange and ML-DSA (FIPS 204) for signatures. QuantaLabs uses canary rollouts and policy checks so legacy clients stay compatible while quantum-safe traffic scales safely.",
+    a: "Zero-downtime PQC migration pairs classical algorithms with post-quantum standards in hybrid mode, such as X25519 + ML-KEM-768/1024 (FIPS 203) for key exchange and ML-DSA (FIPS 204) for signatures. QuantaLabs uses canary rollouts and policy checks so legacy clients stay compatible while quantum-safe traffic scales safely.",
   },
   {
     q: "How does QuantaCipher automate PQC discovery, migration, and compliance?",
@@ -82,6 +83,7 @@ const pqcFaqs = [
 
 export default function PQCMigrationPage() {
   const [activeTab, setActiveTab] = useState<number>(0);
+  const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   const lifecyclePhases = [
     {
@@ -600,30 +602,44 @@ export default function PQCMigrationPage() {
       </section>
 
       {/* ── FREQUENTLY ASKED QUESTIONS (AEO / GEO) ────────────────── */}
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-[#E5E0D4]">
-        <div className="max-w-3xl mb-12">
+      <section className="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-[#E5E0D4]">
+        <div className="mb-10">
           <span className="text-[10px] font-mono text-[#C04A2B] tracking-widest uppercase block mb-3">
             PQC &amp; Compliance FAQ
           </span>
           <h2 className="text-3xl sm:text-4xl font-display font-medium tracking-tight text-black">
-            Common Questions from CISOs &amp; Engineering Teams
+            Frequently Asked Questions
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {pqcFaqs.map((item, idx) => (
-            <div
-              key={idx}
-              className="bg-white border border-[#E5E0D4] p-7 rounded-sm"
-            >
-              <h3 className="text-lg font-display font-medium text-black mb-3">
-                {item.q}
-              </h3>
-              <p className="text-sm text-gray-600 leading-relaxed font-normal">
-                {item.a}
-              </p>
-            </div>
-          ))}
+        <div className="divide-y divide-[#E5E0D4] border-y border-[#E5E0D4] bg-white">
+          {pqcFaqs.map((item, idx) => {
+            const isOpen = openFaq === idx;
+            return (
+              <div key={idx}>
+                <button
+                  type="button"
+                  onClick={() => setOpenFaq(isOpen ? null : idx)}
+                  aria-expanded={isOpen}
+                  className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left hover:bg-[#FAF9F5]/60 transition-colors cursor-pointer"
+                >
+                  <span className="text-base sm:text-lg font-display font-medium text-black">
+                    {item.q}
+                  </span>
+                  <ChevronDown
+                    className={`w-4 h-4 shrink-0 text-[#C04A2B] transition-transform duration-200 ${
+                      isOpen ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
+                {isOpen && (
+                  <div className="px-6 pb-6 text-sm text-gray-600 leading-relaxed font-normal">
+                    {item.a}
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
 
         <script
