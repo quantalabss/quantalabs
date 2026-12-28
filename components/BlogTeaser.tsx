@@ -6,7 +6,7 @@ export default function BlogTeaser() {
   const posts = getAllPosts();
   if (!posts || posts.length === 0) return null;
 
-  const featuredPost = posts.find(p => p.slug.includes('pqc-tls')) || posts.find(p => p.slug.includes('hybrid')) || posts[0];
+  const featuredPost = posts.find(p => p.slug.includes('quantum-computing-ecosystem-map-2027')) || posts[0];
   const recentPosts = posts.filter(p => p.slug !== featuredPost.slug).slice(0, 2);
 
   return (
