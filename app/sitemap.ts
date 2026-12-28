@@ -66,6 +66,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/blog/quantum-computing-ecosystem-map-2027`,
+      lastModified: new Date('2026-12-28T00:00:00Z'),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/blog/pqc-tls-session-resumption-canary-rollout`,
       lastModified: new Date('2026-12-25T00:00:00Z'),
       changeFrequency: 'monthly',
