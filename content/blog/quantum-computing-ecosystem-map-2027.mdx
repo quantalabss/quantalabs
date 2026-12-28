@@ -1,14 +1,14 @@
 ---
-title: "The 2026–2027 Quantum Computing Ecosystem Map: Hardware, Error Correction, Compilers, and Applications"
+title: "The 2026-2027 Quantum Computing Ecosystem Map: Hardware, Error Correction, Compilers, and Applications"
 date: "2026-12-28"
 author: "QuantaLabs Research"
-excerpt: "A clear, categorized breakdown of the global quantum computing landscape across physical QPUs, quantum error correction, compilers, positive-impact chemistry and biology applications, and quantum security."
+excerpt: "A categorized directory of global quantum computing companies across physical QPUs, quantum error correction, compilers, positive-impact chemistry and biology applications, and quantum security."
 image: "/images/blog/hybrid-hero.jpg"
 ---
 
-Quantum computing is often discussed as a single monolithic industry, which makes it hard for engineers, founders, and enterprise teams to see who is actually building what—and where the real commercial bottlenecks sit.
+Quantum computing is often discussed as a single monolithic industry, which makes it hard for engineers, founders, and enterprise teams to see who is actually building what, and where the real commercial bottlenecks sit.
 
-Below is a practical, categorized map of the global quantum computing ecosystem entering 2027, spanning physical hardware, error correction, compilers, real-world scientific applications, and cryptography.
+Below is a categorized map of the global quantum computing ecosystem entering 2027, with direct links to the teams building physical hardware, error correction, compilers, real-world scientific applications, and cryptography.
 
 ---
 
@@ -16,11 +16,11 @@ Below is a practical, categorized map of the global quantum computing ecosystem 
 
 Building physical quantum processors requires $100M to $1B+ in fabrication facilities, cryostats, lasers, and vacuum systems. The field is split across five primary physical modalities:
 
-* **Superconducting:** IBM Quantum, Google Quantum AI, Rigetti, IQM, Oxford Quantum Circuits (OQC), Alice & Bob (cat qubits), Nord Quantique (bosonic cavities), Seeqc, and D-Wave (quantum annealing).
-* **Trapped-Ion:** IonQ, Quantinuum, Oxford Ionics, Universal Quantum, and AQT.
-* **Neutral Atoms:** QuEra, Pasqal, Atom Computing, Infleqtion, and Planqc.
-* **Photonic:** PsiQuantum, Xanadu, Orca Computing, and Quandela.
-* **Silicon Spin and Topological:** Diraq, Silicon Quantum Computing, Quantum Motion, and Microsoft Azure Quantum.
+* **Superconducting:** [IBM Quantum](https://www.ibm.com/quantum), [Google Quantum AI](https://quantumai.google/), [Rigetti](https://www.rigetti.com/), [IQM](https://www.meetiqm.com/), [Oxford Quantum Circuits (OQC)](https://oqc.tech/), [Alice & Bob](https://alice-bob.com/), [Nord Quantique](https://www.nordquantique.ca/), [Seeqc](https://seeqc.com/), and [D-Wave](https://www.dwavesys.com/).
+* **Trapped-Ion:** [IonQ](https://ionq.com/), [Quantinuum](https://www.quantinuum.com/), [Oxford Ionics](https://www.oxionics.com/), [Universal Quantum](https://universalquantum.com/), and [AQT](https://www.aqt.eu/).
+* **Neutral Atoms:** [QuEra](https://www.quera.com/), [Pasqal](https://www.pasqal.com/), [Atom Computing](https://atom-computing.com/), [Infleqtion](https://www.infleqtion.com/), and [Planqc](https://www.planqc.eu/).
+* **Photonic:** [PsiQuantum](https://www.psiquantum.com/), [Xanadu](https://www.xanadu.ai/), [Orca Computing](https://orcacomputing.com/), and [Quandela](https://www.quandela.com/).
+* **Silicon Spin and Topological:** [Diraq](https://diraq.com/), [Silicon Quantum Computing](https://www.sqc.com.au/), [Quantum Motion](https://quantummotion.com/), and [Microsoft Azure Quantum](https://azure.microsoft.com/en-us/solutions/quantum-computing).
 
 ---
 
@@ -28,8 +28,8 @@ Building physical quantum processors requires $100M to $1B+ in fabrication facil
 
 Physical qubits fail roughly once in every thousand operations. Turning noisy physical qubits into reliable logical qubits without classical decoders falling behind is the central systems-engineering bottleneck for fault-tolerant quantum computing.
 
-* **QEC Stack and Decoders:** Riverlane (Deltaflow and Ambiguity Clustering), Iceberg Quantum (qLDPC and co-compiled error-detection codes), and IBM's Relay-BP FPGA decoding architecture for bivariate bicycle codes.
-* **Noise Suppression and Control:** Q-CTRL (Fire Opal and Boulder Opal), QEDMA, and Quantum Machines.
+* **QEC Stack and Decoders:** [Riverlane](https://www.riverlane.com/) (Deltaflow and Ambiguity Clustering), [Iceberg Quantum](https://www.iceberg-quantum.com/) (qLDPC and co-compiled error-detection codes), and [IBM Quantum](https://www.ibm.com/quantum) (Relay-BP FPGA decoding for bivariate bicycle codes).
+* **Noise Suppression and Control:** [Q-CTRL](https://q-ctrl.com/) (Fire Opal and Boulder Opal), [QEDMA](https://www.qedma.com/), and [Quantum Machines](https://www.quantum-machines.co/).
 
 ---
 
@@ -37,8 +37,8 @@ Physical qubits fail roughly once in every thousand operations. Turning noisy ph
 
 These teams build the software layers that translate high-level quantum algorithms into hardware-native gate sequences and orchestrate hybrid workloads across cloud backends:
 
-* **Compilers and Modeling:** Classiq, Quantinuum (TKET / TKET2), Horizon Quantum Computing, Agnostiq (Covalent), Strangeworks, qBraid, and BlueQubit.
-* **Cloud and GPU Simulation:** AWS Braket, Microsoft Azure Quantum, and NVIDIA CUDA-Q / cuQuantum.
+* **Compilers and Modeling:** [Classiq](https://www.classiq.io/), [Quantinuum TKET](https://www.quantinuum.com/products-solutions/tket), [Horizon Quantum Computing](https://www.horizonquantum.com/), [Agnostiq](https://agnostiq.ai/) (Covalent), [Strangeworks](https://strangeworks.com/), [qBraid](https://www.qbraid.com/), and [BlueQubit](https://www.bluequbit.io/).
+* **Cloud and GPU Simulation:** [AWS Braket](https://aws.amazon.com/braket/), [Microsoft Azure Quantum](https://azure.microsoft.com/en-us/solutions/quantum-computing), and [NVIDIA CUDA-Q](https://developer.nvidia.com/cuda-quantum).
 
 ---
 
@@ -46,9 +46,9 @@ These teams build the software layers that translate high-level quantum algorith
 
 While quantum computers pose a well-known risk to classical RSA and ECC encryption, their largest long-term economic value lies in simulating nature and accelerating optimization:
 
-* **Materials and Chemistry (Batteries, Catalysts, Solar):** Phasecraft, QSimulate, Algorithmiq, and HQS Quantum Simulations.
-* **Drug Discovery and Biology:** Menten AI, ProteinQure, and Kipu Quantum.
-* **Quantum-Inspired AI and Optimization (Classical GPUs Today):** Multiverse Computing (tensor-network LLM compression), SandboxAQ, Terra Quantum, and 1QBit.
+* **Materials and Chemistry (Batteries, Catalysts, Solar):** [Phasecraft](https://www.phasecraft.io/), [QSimulate](https://qsimulate.com/), [Algorithmiq](https://algorithmiq.fi/), and [HQS Quantum Simulations](https://www.quantumsimulations.de/).
+* **Drug Discovery and Biology:** [Menten AI](https://menten.ai/), [ProteinQure](https://www.proteinqure.com/), and [Kipu Quantum](https://kipu-quantum.com/).
+* **Quantum-Inspired AI and Optimization (Classical GPUs Today):** [Multiverse Computing](https://multiversecomputing.com/), [SandboxAQ](https://www.sandboxaq.com/), [Terra Quantum](https://terraquantum.swiss/), and [1QBit](https://1qbit.com/).
 
 ---
 
@@ -56,8 +56,8 @@ While quantum computers pose a well-known risk to classical RSA and ECC encrypti
 
 Security splits into two distinct layers: physics-based hardware security and math-based software migration.
 
-* **Quantum Cryptography (QKD / QRNG Hardware):** ID Quantique, Toshiba, QuintessenceLabs, QNu Labs, and QIRIS (quantum communications and sensing).
-* **Post-Quantum Cryptography (Software and CBOM Migration):** QuantaLabs (QuantaCipher), PQShield, and CryptoNext.
+* **Quantum Cryptography (QKD and QRNG Hardware):** [ID Quantique](https://www.idquantique.com/), [Toshiba Quantum](https://www.global.toshiba/ww/products-solutions/security-ict/qkd.html), [QuintessenceLabs](https://www.quintessencelabs.com/), [QNu Labs](https://www.qnulabs.com/), and [QIRIS](https://qiris.in/).
+* **Post-Quantum Cryptography (Software and CBOM Migration):** [QuantaLabs](https://www.quantalabs.cc/) ([QuantaCipher](https://www.quantacipher.com/)), [PQShield](https://pqshield.com/), and [CryptoNext Security](https://www.cryptonext-security.com/).
 
 ---
 
