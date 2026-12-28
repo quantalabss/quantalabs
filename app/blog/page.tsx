@@ -16,8 +16,8 @@ export default function BlogIndex() {
     return <div className="min-h-screen pt-32 text-center text-gray-500">No posts found.</div>;
   }
 
-  // Force the Hybrid Migration post to be featured
-  const featuredPost = posts.find(p => p.slug.includes('hybrid')) || posts[0];
+  // Feature the 2027 Quantum Computing Ecosystem Map post
+  const featuredPost = posts.find(p => p.slug.includes('quantum-computing-ecosystem-map-2027')) || posts[0];
   const regularPosts = posts.filter(p => p.slug !== featuredPost.slug);
 
   return (
