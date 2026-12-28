@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import dbConnect from "@/lib/mongodb";
 import Contact from "@/models/Contact";
+import Workshop from "@/models/Workshop";
+import DeveloperProgram from "@/models/DeveloperProgram";
 import { escapeHtml, sendLeadEmail } from "@/lib/notify";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 
@@ -32,13 +34,32 @@ export async function POST(req: Request) {
     let newContact: unknown = null;
     try {
       await dbConnect();
-      newContact = await Contact.create({
-        name,
-        company,
-        email,
-        topic,
-        message,
-      });
+      const topicLower = String(topic).toLowerCase();
+      if (topicLower.includes("workshop")) {
+        newContact = await Workshop.create({
+          name,
+          affiliation: company,
+          email,
+          topic,
+          message,
+        });
+      } else if (topicLower.includes("developer")) {
+        newContact = await DeveloperProgram.create({
+          name,
+          company,
+          email,
+          topic,
+          message,
+        });
+      } else {
+        newContact = await Contact.create({
+          name,
+          company,
+          email,
+          topic,
+          message,
+        });
+      }
     } catch (dbErr) {
       console.error("[api/contact] DB save skipped:", dbErr);
     }

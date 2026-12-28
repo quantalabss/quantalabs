@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import dbConnect from "@/lib/mongodb";
-import Contact from "@/models/Contact";
+import Career from "@/models/Career";
 import { escapeHtml, sendLeadEmail } from "@/lib/notify";
 import { verifyTurnstileToken } from "@/lib/turnstile";
 
@@ -36,12 +36,12 @@ export async function POST(req: Request) {
     let savedId: string | undefined;
     try {
       await dbConnect();
-      const saved = await Contact.create({
+      const saved = await Career.create({
         name,
-        company: profileUrl || undefined,
         email,
-        topic: `Career Application: ${role}`,
-        message: `Role: ${role}\nProfile / Resume URL: ${profileUrl || "Not provided"}\n\n${note}`,
+        role,
+        profileUrl: profileUrl || undefined,
+        note,
       });
       savedId = String(saved._id);
     } catch (dbErr) {
