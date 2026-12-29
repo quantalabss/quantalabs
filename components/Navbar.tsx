@@ -54,10 +54,10 @@ const NAV_ITEMS: NavItem[] = [
     href: "/services",
     dropdown: [
       {
-        title: "PQC Practice",
-        description: "Layer-wise CBOM discovery, FIPS 203/204 migration & compliance",
-        href: "/pqc",
-        badge: "pqc",
+        title: "Quantum Computing & QEC",
+        description: "Clifford+T circuit compilation & quantum error correction research",
+        href: "/quantum",
+        badge: "quantum",
       },
       {
         title: "PQC Migration",
@@ -148,60 +148,45 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 font-sans border-b ${isScrolled
-        ? "bg-[#FAF9F5]/90 backdrop-blur-md border-gray-200 shadow-sm"
-        : "bg-transparent border-transparent"
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 font-sans ${isScrolled
+        ? "bg-white/90 backdrop-blur-md border-b border-[#E4E8DA] shadow-xs"
+        : "bg-transparent"
         }`}
     >
-      {/* Subtle Top Announcement Bar */}
-      <Link
-        href="/workshops"
-        className="flex items-center justify-center h-9 px-4 bg-[#F3F0E6] text-[#141413] border-b border-[#e8e6dc] hover:bg-[#ECE8DA] transition-colors group"
-      >
-        <div className="flex items-center gap-3 text-[11px] font-mono uppercase tracking-[0.14em] truncate">
-          <span className="px-2 py-0.5 bg-[#C04A2B] text-white text-[9px] font-semibold tracking-widest shrink-0">
-            2027
-          </span>
-          <span className="truncate font-medium text-[#141413]">
-            Free Quantum Security Workshop
-          </span>
-          <span className="text-[#b0aea5] hidden sm:inline">&bull;</span>
-          <span className="text-[#C04A2B] group-hover:underline underline-offset-4 shrink-0 font-semibold">
-            Get Notified &rarr;
-          </span>
-        </div>
-      </Link>
-
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-20 gap-6">
           {/* 1. Logo */}
           <div className="flex-shrink-0 flex items-center">
-            <Link href="/" className="flex items-center gap-3 group">
+            <Link href="/" className="flex items-center gap-2.5 group">
               <svg
-                width="32"
-                height="32"
-                viewBox="0 0 24 24"
+                width="40"
+                height="40"
+                viewBox="175 195 674 635"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 aria-hidden="true"
-                className="transition-transform duration-300 group-hover:scale-110 flex-shrink-0"
+                className="flex-shrink-0 transition-transform duration-300 group-hover:scale-105"
               >
-                {/* Rust-red cross frame with square hole */}
                 <path
-                  fillRule="evenodd"
-                  clipRule="evenodd"
-                  d="M6 2H18L17 7L22 6V18L17 17L18 22H6L7 17L2 18V6L7 7Z M9 9V15H15V9H9Z"
-                  fill="#C04A2B"
+                  d="M383.351 303.907C431.361 192.364 590.333 194.748 634.978 307.681L693.104 454.72C698.647 468.74 706.468 481.749 716.251 493.22L790.372 580.129C870.165 673.688 794.838 816.711 672.55 803.839L528.079 788.631C518.553 787.628 508.947 787.628 499.421 788.631L341.991 805.203C221.482 817.888 145.708 678.634 221.809 584.336L297.536 490.501C305.358 480.809 311.821 470.094 316.745 458.654L383.351 303.907Z"
+                  fill="#D9F94C"
+                  stroke="#0D0F0C"
+                  strokeWidth="1.5"
+                />
+                <ellipse cx="512" cy="589" rx="135" ry="139" fill="#0D0F0C" />
+                <path
+                  d="M564.5 588.613C564.5 616.503 541.89 639.113 514 639.113C486.11 639.113 463.5 616.503 463.5 588.613C463.5 560.722 486.11 538.113 514 538.113C541.89 538.113 564.5 560.722 564.5 588.613Z"
+                  fill="#D9F94C"
                 />
               </svg>
-              <span className="text-xl font-display font-medium tracking-tight text-[#141413]">
-                Quantalabs<span className="text-[#C04A2B]">.</span>
+              <span className="text-2xl font-display font-normal tracking-tight text-[#0D0F0C]">
+                Quantalabs<span className="text-[#4E6300]">.</span>
               </span>
             </Link>
           </div>
 
-          {/* 2. Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-1">
+          {/* 2. Desktop Navigation (Pill Container) */}
+          <nav className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#F6F8F0]/90 backdrop-blur-sm border border-[#E4E8DA]">
             {NAV_ITEMS.map((item) => (
               <div
                 key={item.name}
@@ -210,19 +195,26 @@ export default function Navbar() {
                 onMouseLeave={() => setActiveDropdown(null)}
               >
                 {item.dropdown ? (
-                  <button className="flex items-center gap-1.5 px-4 py-2 text-xs font-mono uppercase tracking-[0.15em] text-gray-500 hover:text-black transition-colors">
+                  <button
+                    type="button"
+                    className={`flex items-center gap-2 px-5 py-2 rounded-full text-sm font-medium transition-colors cursor-pointer ${
+                      activeDropdown === item.name
+                        ? "bg-white text-[#0D0F0C] shadow-xs"
+                        : "text-[#4A4F44] hover:text-[#0D0F0C]"
+                    }`}
+                  >
                     {item.name}
                     <ChevronDown
-                      className={`w-3.5 h-3.5 transition-transform duration-200 ${activeDropdown === item.name
-                        ? "rotate-180 text-black"
-                        : "text-gray-400"
+                      className={`w-4 h-4 transition-transform duration-200 ${activeDropdown === item.name
+                        ? "rotate-180 text-[#0D0F0C]"
+                        : "text-[#5E6457]"
                         }`}
                     />
                   </button>
                 ) : (
                   <Link
                     href={item.href}
-                    className="flex items-center gap-1.5 px-4 py-2 text-xs font-mono uppercase tracking-[0.15em] text-gray-500 hover:text-black transition-colors"
+                    className="flex items-center gap-1.5 px-4 py-2 rounded-full text-sm font-medium text-[#4A4F44] hover:text-[#0D0F0C] transition-colors"
                   >
                     {item.name}
                   </Link>
@@ -231,36 +223,36 @@ export default function Navbar() {
                 {/* Dropdown Menu */}
                 {item.dropdown && (
                   <div
-                    className={`absolute top-full left-0 w-72 pt-4 transition-all duration-200 origin-top-left ${activeDropdown === item.name
+                    className={`absolute top-full left-0 w-80 pt-3 transition-all duration-200 origin-top-left ${activeDropdown === item.name
                       ? "opacity-100 scale-100 translate-y-0 visible"
                       : "opacity-0 scale-95 translate-y-2 invisible"
                       }`}
                   >
-                    <div className="bg-white border-t-2 border-t-black border-x border-b border-gray-200 shadow-xl overflow-hidden flex flex-col">
+                    <div className="bg-white rounded-3xl border border-[#E4E8DA] shadow-xl p-2 flex flex-col gap-1">
                       {item.dropdown.map((dropdownItem) => (
                         <Link
                           key={dropdownItem.title}
                           href={dropdownItem.href}
                           target={dropdownItem.href.startsWith("http") ? "_blank" : undefined}
                           rel={dropdownItem.href.startsWith("http") ? "noopener noreferrer" : undefined}
-                          className="block p-5 bg-white border-l-2 border-transparent hover:border-[#C04A2B] hover:bg-[#FAF9F5] border-b border-gray-100 last:border-b-0 transition-all group/item"
+                          className="block p-4 rounded-2xl bg-white hover:bg-[#F6F8F0] transition-all group/item"
                         >
-                          <div className="text-sm font-display font-medium text-black transition-colors flex items-center justify-between mb-1">
+                          <div className="text-[15px] font-display font-medium text-[#0D0F0C] transition-colors flex items-center justify-between mb-1">
                             <span className="flex items-center gap-2">
                               {dropdownItem.title}
                               {dropdownItem.badge && (
-                                <span className="text-[9px] font-mono tracking-wider px-1.5 py-0.5 bg-[#FAF9F5] text-[#C04A2B] border border-[#e8e6dc] rounded-full lowercase">
+                                <span className="text-[10px] font-mono tracking-wider px-2.5 py-0.5 bg-[#F4FAD2] text-[#4E6300] border border-[#D9F94C] rounded-full lowercase">
                                   {dropdownItem.badge}
                                 </span>
                               )}
                             </span>
                             {dropdownItem.href.startsWith("http") ? (
-                              <ArrowUpRight className="w-4 h-4 opacity-0 -translate-x-2 translate-y-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 group-hover/item:translate-y-0 transition-all text-black" />
+                              <ArrowUpRight className="w-4 h-4 opacity-0 -translate-x-2 translate-y-2 group-hover/item:opacity-100 group-hover/item:translate-x-0 group-hover/item:translate-y-0 transition-all text-[#0D0F0C]" />
                             ) : (
-                              <ArrowRight className="w-3.5 h-3.5 text-gray-400 group-hover/item:text-[#C04A2B] group-hover/item:translate-x-0.5 transition-all" />
+                              <ArrowRight className="w-4 h-4 text-[#5E6457] group-hover/item:text-[#4E6300] group-hover/item:translate-x-0.5 transition-all" />
                             )}
                           </div>
-                          <div className="text-xs text-gray-500 font-sans">
+                          <div className="text-xs text-[#4A4F44] font-sans leading-relaxed">
                             {dropdownItem.description}
                           </div>
                         </Link>
@@ -273,16 +265,16 @@ export default function Navbar() {
           </nav>
 
           {/* 3. Action Buttons */}
-          <div className="hidden md:flex items-center space-x-3">
+          <div className="hidden md:flex items-center gap-3.5">
             <Link
               href="/developer-program"
-              className="px-4 py-2.5 bg-transparent border border-[#141413] text-[#141413] text-[10px] uppercase tracking-widest font-mono hover:bg-[#141413] hover:text-white transition-colors"
+              className="px-5 py-2.5 rounded-full bg-white border border-[#E4E8DA] text-[#0D0F0C] text-xs font-mono uppercase tracking-wider font-medium hover:border-[#0D0F0C] hover:bg-[#F6F8F0] transition-colors"
             >
-              Join Dev Program
+              Dev Program
             </Link>
             <Link
               href="/contact"
-              className="px-5 py-2.5 bg-[#C04A2B] text-white text-[10px] uppercase tracking-widest font-mono hover:bg-[#141413] transition-colors"
+              className="px-6 py-2.5 rounded-full bg-[#D9F94C] text-[#0D0F0C] text-xs font-mono uppercase tracking-wider font-semibold hover:bg-[#0D0F0C] hover:text-[#D9F94C] transition-colors"
             >
               Contact Us
             </Link>
@@ -307,8 +299,8 @@ export default function Navbar() {
 
       {/* Mobile Navigation Menu */}
       <div
-        className={`md:hidden fixed inset-x-0 top-28 bg-white border-b border-gray-200 overflow-y-auto transition-all duration-300 ease-in-out ${mobileMenuOpen
-          ? "max-h-[calc(100vh-112px)] opacity-100"
+        className={`md:hidden fixed inset-x-0 top-20 bg-white border-b border-gray-200 overflow-y-auto transition-all duration-300 ease-in-out ${mobileMenuOpen
+          ? "max-h-[calc(100vh-80px)] opacity-100"
           : "max-h-0 opacity-0 border-transparent overflow-hidden"
           }`}
       >
@@ -336,7 +328,7 @@ export default function Navbar() {
                       <span className="flex items-center gap-2">
                         <span>{dropdownItem.title}</span>
                         {dropdownItem.badge && (
-                          <span className="text-[9px] font-mono tracking-wider px-1.5 py-0.5 bg-[#FAF9F5] text-[#C04A2B] border border-[#e8e6dc] rounded-full lowercase">
+                          <span className="text-[9px] font-mono tracking-wider px-2 py-0.5 bg-[#F4FAD2] text-[#4E6300] border border-[#D9F94C] rounded-full lowercase">
                             {dropdownItem.badge}
                           </span>
                         )}
@@ -356,14 +348,14 @@ export default function Navbar() {
             <Link
               href="/developer-program"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full text-center px-5 py-3 bg-white border border-[#141413] text-[#141413] text-xs uppercase tracking-widest font-mono hover:bg-[#141413] hover:text-white transition-colors"
+              className="w-full text-center px-5 py-3 rounded-full bg-white border border-[#E4E8DA] text-[#0D0F0C] text-xs uppercase tracking-widest font-mono hover:border-[#0D0F0C] transition-colors"
             >
               Join Dev Program
             </Link>
             <Link
               href="/contact"
               onClick={() => setMobileMenuOpen(false)}
-              className="w-full text-center px-5 py-3 bg-[#C04A2B] text-white text-xs uppercase tracking-widest font-mono hover:bg-[#141413] transition-colors"
+              className="w-full text-center px-5 py-3 rounded-full bg-[#D9F94C] text-[#0D0F0C] font-medium text-xs uppercase tracking-widest font-mono hover:bg-[#0D0F0C] hover:text-[#D9F94C] transition-colors"
             >
               Contact Us
             </Link>

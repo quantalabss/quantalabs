@@ -137,11 +137,11 @@ export default function DeveloperProgramForm() {
 
   if (status === "success") {
     return (
-      <div className="py-12 bg-[#FAF9F5] border border-[#C04A2B]/40 p-8 shadow-xs">
-        <div className="w-12 h-12 bg-white border border-[#e8e6dc] flex items-center justify-center mb-6">
-          <CheckCircle2 className="w-6 h-6 text-[#C04A2B]" />
+      <div className="py-12 bg-[#F6F8F0] border border-[#4E6300]/40 p-8 shadow-xs">
+        <div className="w-12 h-12 bg-white border border-[#E4E8DA] flex items-center justify-center mb-6">
+          <CheckCircle2 className="w-6 h-6 text-[#4E6300]" />
         </div>
-        <h3 className="text-2xl font-display font-medium text-[#141413] mb-3">
+        <h3 className="text-2xl font-display font-medium text-[#0D0F0C] mb-3">
           Training Registration Received
         </h3>
         <p className="text-base text-[#4a4843] leading-relaxed max-w-md mb-6">
@@ -150,7 +150,7 @@ export default function DeveloperProgramForm() {
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className="text-xs font-mono uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] border-b border-[#141413] pb-1 cursor-pointer"
+          className="text-xs font-mono uppercase tracking-widest text-[#0D0F0C] hover:text-[#4E6300] border-b border-[#0D0F0C] pb-1 cursor-pointer"
         >
           Register another developer or team
         </button>
@@ -191,7 +191,7 @@ export default function DeveloperProgramForm() {
             value={formData.name}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="Jane Doe"
           />
         </div>
@@ -207,7 +207,7 @@ export default function DeveloperProgramForm() {
             value={formData.email}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="jane@company.com"
           />
         </div>
@@ -224,7 +224,7 @@ export default function DeveloperProgramForm() {
             value={formData.company}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="Acme Systems / Independent"
           />
         </div>
@@ -254,7 +254,7 @@ export default function DeveloperProgramForm() {
           value={formData.stack}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 disabled:opacity-50"
+          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
           placeholder="e.g. Java / Python / Go / Rust / TypeScript / TLS"
         />
       </div>
@@ -270,7 +270,7 @@ export default function DeveloperProgramForm() {
           value={formData.goals}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors placeholder-gray-400 resize-none disabled:opacity-50"
+          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 resize-none disabled:opacity-50"
           placeholder="Tell us whether your team wants to use QuantaCipher tools, build custom PQC implementations, or learn end-to-end migration..."
         />
       </div>
@@ -283,13 +283,13 @@ export default function DeveloperProgramForm() {
           checked={formData.acceptedTerms}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="mt-1 h-4 w-4 accent-[#C04A2B] cursor-pointer"
+          className="mt-1 h-4 w-4 accent-[#4E6300] cursor-pointer"
         />
         <label htmlFor="acceptedTerms" className="text-xs sm:text-sm text-[#4a4843] leading-relaxed cursor-pointer">
           I agree to the{" "}
           <Link
             href="/developer-program/terms"
-            className="text-[#141413] font-semibold underline hover:text-[#C04A2B]"
+            className="text-[#0D0F0C] font-semibold underline hover:text-[#4E6300]"
           >
             Developer Program Terms &amp; Conditions
           </Link>{" "}
@@ -313,7 +313,7 @@ export default function DeveloperProgramForm() {
         <button
           type="submit"
           disabled={status === "loading" || !formData.acceptedTerms || !turnstileToken}
-          className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-colors shadow-sm disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+          className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#D9F94C] text-[#0D0F0C] font-medium font-mono text-xs uppercase tracking-widest hover:bg-[#0D0F0C] transition-colors shadow-sm disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
         >
           {status === "loading" ? "Submitting..." : "Enroll in Free PQC Training"}
         </button>

@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import Hero from "@/components/Hero";
 import StartupPartners from "@/components/StartupPartners";
 import ProductsShowcase from "@/components/ProductsShowcase";
-import WhyLayerWiseCBOM from "@/components/WhyLayerWiseCBOM";
 import WhoWeFor from "@/components/WhoWeFor";
-import ServicesShowcase from "@/components/ServicesShowcase";
+import CompanyOverview from "@/components/ApproachSection";
 import ReadinessCTA from "@/components/ReadinessCTA";
-import ResearchTeaser from "@/components/ResearchTeaser";
-import BlogTeaser from "@/components/BlogTeaser";
+import ResearchAndInsights from "@/components/ResearchAndInsights";
 import HomeFAQ from "@/components/HomeFAQ";
+import MotionReveal from "@/components/MotionReveal";
 
 
 const siteUrl = "https://www.quantalabs.cc";
@@ -97,14 +96,24 @@ export default function Home() {
       />
       <Hero />
       <StartupPartners />
-      <ProductsShowcase />
-      <WhyLayerWiseCBOM />
-      <WhoWeFor />
-      <ServicesShowcase />
-      <ResearchTeaser />
-      <BlogTeaser />
-      <HomeFAQ />
-      <ReadinessCTA />
+      <MotionReveal>
+        <ProductsShowcase />
+      </MotionReveal>
+      <MotionReveal>
+        <CompanyOverview />
+      </MotionReveal>
+      <MotionReveal>
+        <WhoWeFor />
+      </MotionReveal>
+      <MotionReveal>
+        <ResearchAndInsights />
+      </MotionReveal>
+      <MotionReveal>
+        <HomeFAQ />
+      </MotionReveal>
+      <MotionReveal>
+        <ReadinessCTA />
+      </MotionReveal>
     </>
   );
 }

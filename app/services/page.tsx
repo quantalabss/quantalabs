@@ -43,22 +43,22 @@ export const metadata: Metadata = {
 
 export default function ServicesPage() {
   return (
-    <div className="pt-24 min-h-screen pb-32 bg-[#FAF9F5] text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
+    <div className="pt-24 min-h-screen pb-32 bg-transparent text-[#0D0F0C] font-sans selection:bg-[#D9F94C] selection:text-[#0D0F0C]">
       {/* ── PAGE HERO ──────────────────────────────────────────── */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-20 text-center pt-12 md:pt-20 relative border-b border-[#E5E0D4] pb-20">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#0000000a_1px,transparent_1px),linear-gradient(to_bottom,#0000000a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none"></div>
 
         <div className="relative z-10 max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-[#E5E0D4] rounded-full mb-6 shadow-xs">
-            <span className="w-2 h-2 rounded-full bg-[#C04A2B]"></span>
+            <span className="w-2 h-2 rounded-full bg-[#4E6300]"></span>
             <span className="text-[10px] font-mono uppercase tracking-widest text-gray-600">
               Institutional Capabilities &amp; R&amp;D
             </span>
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#141413] mb-8 leading-[1.05]">
+          <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#0D0F0C] mb-8 leading-[1.05]">
             Engineering Sovereign <br />
-            <span className="text-[#C04A2B] italic font-serif">Cryptographic Infrastructure.</span>
+            <span className="text-[#4E6300] italic font-serif">Cryptographic Infrastructure.</span>
           </h1>
 
           <p className="text-lg md:text-xl text-gray-600 font-normal leading-relaxed max-w-3xl mx-auto mb-10">
@@ -68,13 +68,13 @@ export default function ServicesPage() {
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               href="/services/pqc-migration"
-              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest px-6 py-3.5 bg-[#C04A2B] text-white hover:bg-[#141413] transition-all shadow-sm"
+              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest px-6 py-3.5 bg-[#D9F94C] text-[#0D0F0C] font-medium hover:bg-[#0D0F0C] transition-all shadow-sm"
             >
               <Lock className="w-3.5 h-3.5" /> PQC Migration (QuantaCipher)
             </Link>
             <Link
               href="/developer-program"
-              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest px-6 py-3.5 bg-white border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white transition-all shadow-xs"
+              className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest px-6 py-3.5 bg-white border border-[#0D0F0C] text-[#0D0F0C] hover:bg-[#0D0F0C] hover:text-white transition-all shadow-xs"
             >
               <ShieldCheck className="w-3.5 h-3.5" /> Join Developer Program
             </Link>
@@ -85,7 +85,7 @@ export default function ServicesPage() {
       {/* ── THE TWO FLAGSHIP SERVICES ──────────────────────────── */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="text-[10px] font-mono text-[#C04A2B] uppercase tracking-widest block mb-3 font-semibold">
+          <span className="text-[10px] font-mono text-[#4E6300] uppercase tracking-widest block mb-3 font-semibold">
             Our Two Flagship Practices
           </span>
           <h2 className="text-3xl md:text-5xl font-display font-medium tracking-tight text-black">
@@ -95,12 +95,12 @@ export default function ServicesPage() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {/* SERVICE 1: PQC MIGRATION */}
-          <div id="pqc-migrations" className="bg-white border border-[#C04A2B] p-8 md:p-12 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all scroll-mt-28">
-            <div className="absolute top-0 right-0 w-2 h-full bg-[#C04A2B]"></div>
+          <div id="pqc-migrations" className="bg-white border border-[#4E6300] p-8 md:p-12 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all scroll-mt-28">
+            <div className="absolute top-0 right-0 w-2 h-full bg-[#4E6300]"></div>
 
             <div>
               <div className="flex items-center justify-between mb-6">
-                <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 bg-[#FAF9F5] border border-[#E5E0D4] text-[#C04A2B] font-semibold">
+                <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-[#4E6300] font-semibold">
                   Service 01 &bull; QuantaCipher Platform
                 </span>
                 <span className="text-xs font-mono text-gray-400">quantacipher.com</span>
@@ -115,27 +115,27 @@ export default function ServicesPage() {
               </p>
 
               <div className="space-y-3.5 mb-8">
-                <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
+                <div className="p-4 bg-[#F6F8F0] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Search className="w-3.5 h-3.5 text-[#C04A2B]" /> CycloneDX 1.6 CBOM Discovery
+                    <Search className="w-3.5 h-3.5 text-[#4E6300]" /> CycloneDX 1.6 CBOM Discovery
                   </h4>
                   <p className="text-xs text-gray-600">
                     Automated code &amp; container scans mapping all hardcoded cryptographic primitives with CNSA 2.0 countdown timers.
                   </p>
                 </div>
 
-                <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
+                <div className="p-4 bg-[#F6F8F0] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <Cpu className="w-3.5 h-3.5 text-[#C04A2B]" /> Microsecond Rust &amp; WASM Engine
+                    <Cpu className="w-3.5 h-3.5 text-[#4E6300]" /> Microsecond Rust &amp; WASM Engine
                   </h4>
                   <p className="text-xs text-gray-600">
                     Zero C-FFI runtime benchmarking at 132 µs encrypt / 152 µs decrypt with strictly zeroized in-memory re-wrapping.
                   </p>
                 </div>
 
-                <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
+                <div className="p-4 bg-[#F6F8F0] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
-                    <ShieldCheck className="w-3.5 h-3.5 text-[#C04A2B]" /> Sigstore Rekor Verifiable Anchoring
+                    <ShieldCheck className="w-3.5 h-3.5 text-[#4E6300]" /> Sigstore Rekor Verifiable Anchoring
                   </h4>
                   <p className="text-xs text-gray-600">
                     Every key rotation and re-encryption step is anchored to an immutable transparency ledger for mathematical audit proof.
@@ -147,7 +147,7 @@ export default function ServicesPage() {
             <div className="pt-6 border-t border-[#E5E0D4] flex flex-col sm:flex-row items-center gap-4">
               <Link
                 href="/services/pqc-migration"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#D9F94C] text-[#0D0F0C] font-medium font-mono text-xs uppercase tracking-widest hover:bg-[#0D0F0C] transition-colors"
               >
                 <span>Full PQC Migration Details</span>
                 <ArrowRight className="w-4 h-4" />
@@ -165,12 +165,12 @@ export default function ServicesPage() {
           </div>
 
           {/* SERVICE 2: QUANTUM SECURITY DEVELOPER PROGRAM */}
-          <div id="developer-program" className="bg-white border border-[#141413] p-8 md:p-12 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all scroll-mt-28">
-            <div className="absolute top-0 right-0 w-2 h-full bg-[#141413]"></div>
+          <div id="developer-program" className="bg-white border border-[#0D0F0C] p-8 md:p-12 shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-all scroll-mt-28">
+            <div className="absolute top-0 right-0 w-2 h-full bg-[#0D0F0C]"></div>
 
             <div>
               <div className="flex items-center justify-between mb-6">
-                <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 bg-[#FAF9F5] border border-[#E5E0D4] text-black font-semibold">
+                <span className="text-[10px] font-mono uppercase tracking-widest px-2.5 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-black font-semibold">
                   Service 02 &bull; Free Developer Training
                 </span>
                 <span className="text-xs font-mono text-[#55534d]">quantalabs.cc</span>
@@ -185,7 +185,7 @@ export default function ServicesPage() {
               </p>
 
               <div className="space-y-3.5 mb-8">
-                <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
+                <div className="p-4 bg-[#F6F8F0] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
                     <Search className="w-3.5 h-3.5 text-black" /> PQC &amp; CBOM Engineering
                   </h4>
@@ -194,7 +194,7 @@ export default function ServicesPage() {
                   </p>
                 </div>
 
-                <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
+                <div className="p-4 bg-[#F6F8F0] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
                     <Lock className="w-3.5 h-3.5 text-black" /> QuantaCipher or Custom Tooling
                   </h4>
@@ -203,7 +203,7 @@ export default function ServicesPage() {
                   </p>
                 </div>
 
-                <div className="p-4 bg-[#FAF9F5] border border-[#E5E0D4]">
+                <div className="p-4 bg-[#F6F8F0] border border-[#E5E0D4]">
                   <h4 className="text-xs font-mono uppercase text-black font-semibold mb-1 flex items-center gap-2">
                     <Terminal className="w-3.5 h-3.5 text-black" /> Open to Orgs &amp; Individuals
                   </h4>
@@ -217,7 +217,7 @@ export default function ServicesPage() {
             <div className="pt-6 border-t border-[#E5E0D4] flex flex-col sm:flex-row items-center gap-4">
               <Link
                 href="/developer-program"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-black text-white font-mono text-xs uppercase tracking-widest hover:bg-[#C04A2B] transition-colors"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-black text-white font-mono text-xs uppercase tracking-widest hover:bg-[#4E6300] transition-colors"
               >
                 <span>Join Developer Program</span>
                 <ArrowRight className="w-4 h-4" />
@@ -238,12 +238,12 @@ export default function ServicesPage() {
         <div className="bg-white border border-[#E5E0D4] p-8 md:p-12 shadow-sm relative overflow-hidden">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#FAF9F5] border border-[#E5E0D4] rounded-full mb-3 shadow-xs">
-                <Radio className="w-3.5 h-3.5 text-[#C04A2B]" />
+              <div className="inline-flex items-center gap-2 px-3 py-1 bg-[#F6F8F0] border border-[#E5E0D4] rounded-full mb-3 shadow-xs">
+                <Radio className="w-3.5 h-3.5 text-[#4E6300]" />
                 <span className="text-[10px] font-mono uppercase tracking-widest text-gray-600">
                   Specialized Telecom Infrastructure
                 </span>
-                <span className="text-[10px] font-mono text-[#C04A2B] font-semibold border-l border-[#E5E0D4] pl-2">
+                <span className="text-[10px] font-mono text-[#4E6300] font-semibold border-l border-[#E5E0D4] pl-2">
                   3GPP Rel 18/19 &bull; TEC 910028
                 </span>
               </div>
@@ -255,7 +255,7 @@ export default function ServicesPage() {
               href="https://quantacipher.com/products/5g"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#C04A2B] hover:text-black font-semibold transition-colors shrink-0"
+              className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#4E6300] hover:text-black font-semibold transition-colors shrink-0"
             >
               <span>Explore 5G Suite on QuantaCipher</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -263,70 +263,70 @@ export default function ServicesPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-[#FAF9F5] border border-[#E5E0D4] p-6 flex flex-col justify-between">
+            <div className="bg-[#F6F8F0] border border-[#E5E0D4] p-6 flex flex-col justify-between">
               <div>
                 <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 bg-white border border-[#E5E0D4] text-gray-700 rounded-full inline-block mb-3">
                   Product 1 &bull; 3GPP Annex C
                 </span>
                 <div className="text-[10px] font-mono text-gray-400 mb-1">TEC 910028 &sect;6.4</div>
                 <h4 className="text-base font-display font-medium text-black mb-1">QC-PQ-SUCI</h4>
-                <div className="text-xs font-mono text-[#C04A2B] font-semibold mb-3">Identity Concealment</div>
+                <div className="text-xs font-mono text-[#4E6300] font-semibold mb-3">Identity Concealment</div>
                 <p className="text-xs text-gray-600 leading-relaxed font-normal mb-4">
                   Over-the-air subscriber IMSI/SUPI privacy using Profile C (ML-KEM-768) and Profile D (Hybrid ML-KEM-768 + X25519) to prevent stingray intercept.
                 </p>
               </div>
-              <div className="bg-[#141413] p-2.5 rounded font-mono text-[9px] text-amber-400 break-all">
+              <div className="bg-[#0D0F0C] p-2.5 rounded font-mono text-[9px] text-amber-400 break-all">
                 suci-0-404-45-0000-4-1-[EncOutput]
               </div>
             </div>
 
-            <div className="bg-[#FAF9F5] border border-[#E5E0D4] p-6 flex flex-col justify-between">
+            <div className="bg-[#F6F8F0] border border-[#E5E0D4] p-6 flex flex-col justify-between">
               <div>
                 <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 bg-white border border-[#E5E0D4] text-gray-700 rounded-full inline-block mb-3">
                   Product 2 &bull; SBA Gateway
                 </span>
                 <div className="text-[10px] font-mono text-gray-400 mb-1">3GPP TS 33.501 &sect;6.3.1</div>
                 <h4 className="text-base font-display font-medium text-black mb-1">QC-PQ-SBA</h4>
-                <div className="text-xs font-mono text-[#C04A2B] font-semibold mb-3">OAuth2 Token Gateway</div>
+                <div className="text-xs font-mono text-[#4E6300] font-semibold mb-3">OAuth2 Token Gateway</div>
                 <p className="text-xs text-gray-600 leading-relaxed font-normal mb-4">
                   Inter-NF service authorization (AMF, UDM, AUSF, SMF) via Post-Quantum JSON Web Tokens (PQ-JWT) signed with FIPS 204 ML-DSA-65.
                 </p>
               </div>
-              <div className="bg-[#141413] p-2.5 rounded font-mono text-[9px] text-cyan-400 break-all">
+              <div className="bg-[#0D0F0C] p-2.5 rounded font-mono text-[9px] text-cyan-400 break-all">
                 RFC 7515 Compact PQ-JWT (~4.4 KB)
               </div>
             </div>
 
-            <div className="bg-[#FAF9F5] border border-[#E5E0D4] p-6 flex flex-col justify-between">
+            <div className="bg-[#F6F8F0] border border-[#E5E0D4] p-6 flex flex-col justify-between">
               <div>
                 <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 bg-white border border-[#E5E0D4] text-gray-700 rounded-full inline-block mb-3">
                   Product 3 &bull; SEPP Roaming
                 </span>
                 <div className="text-[10px] font-mono text-gray-400 mb-1">3GPP TS 33.501 &sect;5.9.3</div>
                 <h4 className="text-base font-display font-medium text-black mb-1">QC-PQ-SEPP</h4>
-                <div className="text-xs font-mono text-[#C04A2B] font-semibold mb-3">N32 PRINS Roaming</div>
+                <div className="text-xs font-mono text-[#4E6300] font-semibold mb-3">N32 PRINS Roaming</div>
                 <p className="text-xs text-gray-600 leading-relaxed font-normal mb-4">
                   Bilateral quantum-safe design securing inter-carrier N32-f roaming interconnects across intermediate IPX hubs using Hybrid X-Wing and AES-256-GCM.
                 </p>
               </div>
-              <div className="bg-[#141413] p-2.5 rounded font-mono text-[9px] text-pink-400 break-all">
+              <div className="bg-[#0D0F0C] p-2.5 rounded font-mono text-[9px] text-pink-400 break-all">
                 RFC 7516 Post-Quantum JWE
               </div>
             </div>
 
-            <div className="bg-[#FAF9F5] border border-[#E5E0D4] p-6 flex flex-col justify-between">
+            <div className="bg-[#F6F8F0] border border-[#E5E0D4] p-6 flex flex-col justify-between">
               <div>
                 <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 bg-white border border-[#E5E0D4] text-gray-700 rounded-full inline-block mb-3">
                   Product 4 &bull; Telecom-CBOM
                 </span>
                 <div className="text-[10px] font-mono text-gray-400 mb-1">TEC 910018:2025 &sect;&sect;2.6 &amp; 4.1.2</div>
                 <h4 className="text-base font-display font-medium text-black mb-1">QC-PQ-CBOM</h4>
-                <div className="text-xs font-mono text-[#C04A2B] font-semibold mb-3">Readiness Analyzer</div>
+                <div className="text-xs font-mono text-[#4E6300] font-semibold mb-3">Readiness Analyzer</div>
                 <p className="text-xs text-gray-600 leading-relaxed font-normal mb-4">
                   Automated Cryptographic Bill of Materials (CBOM) per CycloneDX 1.6 and quantum readiness assessments against TEC and GSMA FS.37 baselines.
                 </p>
               </div>
-              <div className="bg-[#141413] p-2.5 rounded font-mono text-[9px] text-emerald-400 break-all">
+              <div className="bg-[#0D0F0C] p-2.5 rounded font-mono text-[9px] text-emerald-400 break-all">
                 urn:uuid:6b7a5e31-8f4d-4b82...
               </div>
             </div>
@@ -348,9 +348,9 @@ export default function ServicesPage() {
         <div className="overflow-x-auto">
           <table className="w-full border-collapse border border-[#E5E0D4] bg-white text-left font-sans text-xs">
             <thead>
-              <tr className="bg-[#FAF9F5] border-b border-[#E5E0D4]">
+              <tr className="bg-[#F6F8F0] border-b border-[#E5E0D4]">
                 <th className="p-4 font-mono uppercase text-gray-500 tracking-wider">Dimension</th>
-                <th className="p-4 font-mono uppercase text-[#C04A2B] tracking-wider">PQC Migration (QuantaCipher)</th>
+                <th className="p-4 font-mono uppercase text-[#4E6300] tracking-wider">PQC Migration (QuantaCipher)</th>
                 <th className="p-4 font-mono uppercase text-black tracking-wider">Developer Program (Free Training)</th>
               </tr>
             </thead>
@@ -378,7 +378,7 @@ export default function ServicesPage() {
               <tr>
                 <td className="p-4 font-semibold text-black">Access</td>
                 <td className="p-4">
-                  <a href="https://quantacipher.com" target="_blank" rel="noopener noreferrer" className="text-[#C04A2B] hover:underline font-mono">
+                  <a href="https://quantacipher.com" target="_blank" rel="noopener noreferrer" className="text-[#4E6300] hover:underline font-mono">
                     quantacipher.com &nearr;
                   </a>
                 </td>
@@ -440,8 +440,8 @@ export default function ServicesPage() {
 
       {/* ── FINAL GLOBAL CTA ────────────────────────────────────── */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
-        <div className="bg-white border border-[#C04A2B] p-12 md:p-20 text-center relative overflow-hidden shadow-sm">
-          <div className="absolute top-0 right-0 w-2 h-full bg-[#C04A2B]"></div>
+        <div className="bg-white border border-[#4E6300] p-12 md:p-20 text-center relative overflow-hidden shadow-sm">
+          <div className="absolute top-0 right-0 w-2 h-full bg-[#4E6300]"></div>
           <span className="text-[10px] font-mono text-gray-500 uppercase tracking-widest block mb-4">
             Institutional Cryptographic Engineering
           </span>
@@ -454,7 +454,7 @@ export default function ServicesPage() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href="/contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#C04A2B] text-white font-mono uppercase tracking-widest text-xs hover:bg-[#141413] transition-all shadow-sm"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#D9F94C] text-[#0D0F0C] font-medium font-mono uppercase tracking-widest text-xs hover:bg-[#0D0F0C] transition-all shadow-sm"
             >
               <span>Schedule Scoping Call</span>
               <ArrowUpRight className="w-4 h-4" />

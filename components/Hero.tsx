@@ -4,6 +4,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { motion } from "framer-motion";
 
 const staticAsciiArt = (() => {
   const rows = 28;
@@ -82,7 +83,7 @@ function AsciiWaveArt() {
   }, []);
 
   return (
-    <pre className="font-mono text-[9px] leading-[9px] sm:text-[10px] sm:leading-[10px] md:text-[11px] md:leading-[11px] lg:text-[12px] lg:leading-[12.5px] text-[#C04A2B] font-bold tracking-widest whitespace-pre opacity-90 select-none">
+    <pre className="font-mono text-[9px] leading-[9px] sm:text-[10px] sm:leading-[10px] md:text-[11px] md:leading-[11px] lg:text-[12px] lg:leading-[12.5px] text-[#4E6300] font-medium tracking-widest whitespace-pre opacity-85 select-none">
       {art}
     </pre>
   );
@@ -90,58 +91,64 @@ function AsciiWaveArt() {
 
 export default function Hero() {
   return (
-    <section className="relative bg-transparent text-[#141413] pt-32 sm:pt-36 lg:pt-36 pb-12 sm:pb-16 overflow-hidden font-sans">
-      {/* Structural Grid Background - Deep Tech Light Mode */}
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#0000000a_1px,transparent_1px),linear-gradient(to_bottom,#0000000a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none"></div>
+    <section className="relative bg-transparent text-[#0D0F0C] pt-28 sm:pt-32 lg:pt-36 pb-14 sm:pb-20 font-sans">
+      {/* Soft radial lemon glow positioned away from top edge */}
+      <div className="absolute top-12 right-6 w-[600px] h-[380px] bg-[#D9F94C]/18 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
 
           {/* Left: Headline & Copy */}
-          <div className="w-full lg:w-[58%] text-center lg:text-left flex flex-col items-center lg:items-start">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="w-full lg:w-[56%] text-center lg:text-left flex flex-col items-center lg:items-start"
+          >
             <div className="max-w-3xl">
-              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-[0.2em] block mb-4 font-semibold">
-                Quantum &amp; AI Lab
-              </span>
-              <h1 className="text-4xl sm:text-6xl lg:text-[4.5rem] font-display font-medium tracking-[-0.025em] text-[#141413] mb-6 leading-[1.04]">
-                Quantum Computing <span className="text-[#C04A2B]">&amp;</span>
-                <br />
-                <span className="text-[#C04A2B]">Post-Quantum Security.</span>
+              <h1 className="text-4xl sm:text-6xl lg:text-[4.5rem] font-display font-light tracking-[-0.03em] text-[#0D0F0C] mb-6 leading-[1.06]">
+                Quantum Computing{" "}
+                <span className="text-[#4E6300]">&amp;</span>{" "}
+                Security.
               </h1>
             </div>
 
-            <p className="text-lg sm:text-xl text-[#4a4843] leading-relaxed font-normal max-w-2xl mb-9">
+            <p className="text-lg sm:text-xl text-[#4B5248] leading-relaxed font-normal max-w-2xl mb-9">
               We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
               <Link
                 href="/quantum"
-                className="group flex items-center justify-center gap-2 px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-all shadow-md"
+                className="group flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#D9F94C] text-[#0D0F0C] font-mono text-xs sm:text-[13px] font-medium uppercase tracking-widest hover:bg-[#0D0F0C] hover:text-[#D9F94C] transition-all shadow-xs"
               >
                 <span>Explore Quantum</span>
               </Link>
               <Link
                 href="/pqc"
-                className="group flex items-center justify-center gap-2 px-8 py-4 bg-transparent text-[#141413] border border-[#141413] font-mono text-xs uppercase tracking-widest hover:bg-[#141413] hover:text-white transition-all shadow-sm"
+                className="group flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white text-[#0D0F0C] border border-[#D6DCC8] font-mono text-xs sm:text-[13px] font-medium uppercase tracking-widest hover:border-[#0D0F0C] hover:bg-[#F6F8F0] transition-all shadow-xs"
               >
                 <span>Explore PQC</span>
                 <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
             </div>
-          </div>
+          </motion.div>
 
-          {/* Right: ASCII Art Container */}
-          <div className="w-full lg:w-[42%] flex justify-center lg:justify-end">
-            <div className="w-full max-w-lg aspect-[4/3] bg-[#141413] border border-[#C04A2B] shadow-md p-5 sm:p-6 relative overflow-hidden group transition-colors flex items-center justify-center">
-              <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
-              <div className="absolute top-0 right-0 w-1.5 h-full bg-[#C04A2B]"></div>
+          {/* Right: Rich White / Soft Lemon ASCII Art Container */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96, y: 16 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.65, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
+            className="w-full lg:w-[44%] flex justify-center lg:justify-end"
+          >
+            <div className="w-full max-w-lg aspect-[4/3] rounded-3xl bg-[#F6F8F0] border border-[#E4E8DA] shadow-sm p-6 sm:p-8 relative overflow-hidden group flex items-center justify-center">
+              <div className="absolute -bottom-12 -right-12 w-56 h-56 rounded-full bg-[#D9F94C]/35 blur-2xl pointer-events-none"></div>
 
               <div className="relative z-10 overflow-hidden w-full h-full flex items-center justify-center bg-transparent">
                 <AsciiWaveArt />
               </div>
             </div>
-          </div>
+          </motion.div>
 
         </div>
       </div>

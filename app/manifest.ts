@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
       'QuantaLabs Private Limited is a Quantum & AI Lab building QuantaCipher for AI-assisted post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.',
     start_url: '/',
     display: 'standalone',
-    background_color: '#FAF9F5',
-    theme_color: '#141413',
+    background_color: '#FFFFFF',
+    theme_color: '#D9F94C',
     icons: [
       {
         src: '/icon.svg',

@@ -82,20 +82,20 @@ const OPEN_POSITIONS: JobPosting[] = [
 
 export default function CareersPage() {
   return (
-    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
+    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#0D0F0C] font-sans selection:bg-[#4E6300] selection:text-[#0D0F0C]">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Page Header */}
         <div className="mb-14 pb-10 border-b border-gray-200">
           <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-gray-200 mb-6 shadow-sm">
-            <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
+            <span className="w-1.5 h-1.5 bg-[#4E6300]" />
             <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">
               Careers
             </span>
           </div>
-          <h1 className="text-5xl md:text-6xl font-display font-medium tracking-tight text-[#141413] leading-[1.08]">
+          <h1 className="text-5xl md:text-6xl font-display font-medium tracking-tight text-[#0D0F0C] leading-[1.08]">
             Work on post-quantum <br />
-            <span className="text-[#C04A2B]">security.</span>
+            <span className="text-[#4E6300]">security.</span>
           </h1>
           <p className="mt-6 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
             Open opportunities at QuantaLabs across post-quantum training, strategic advisory, and contractual migration engineering.
@@ -109,11 +109,11 @@ export default function CareersPage() {
             { step: "02", title: "Technical / Founder Chat", desc: "Direct conversation focused on your engineering or domain background." },
             { step: "03", title: "Onboarding", desc: "Start your internship cohort, advisory cadence, or contractor bench onboarding." },
           ].map((item) => (
-            <div key={item.step} className="bg-white border border-[#e8e6dc] p-5 shadow-sm">
-              <span className="font-mono text-[10px] text-[#C04A2B] uppercase tracking-widest">
+            <div key={item.step} className="bg-white border border-[#E4E8DA] p-5 shadow-sm">
+              <span className="font-mono text-[10px] text-[#4E6300] uppercase tracking-widest">
                 Step {item.step}
               </span>
-              <h2 className="text-base font-display font-medium text-[#141413] mt-1">
+              <h2 className="text-base font-display font-medium text-[#0D0F0C] mt-1">
                 {item.title}
               </h2>
               <p className="text-xs text-gray-600 mt-1.5 leading-relaxed">
@@ -127,9 +127,9 @@ export default function CareersPage() {
         <CareersBoard positions={OPEN_POSITIONS} />
 
         {/* Direct Email Footer */}
-        <div className="mt-12 bg-white border border-[#e8e6dc] p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-sm">
+        <div className="mt-12 bg-white border border-[#E4E8DA] p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-sm">
           <div>
-            <p className="text-sm font-medium text-[#141413]">
+            <p className="text-sm font-medium text-[#0D0F0C]">
               Prefer to apply directly by email?
             </p>
             <p className="text-xs text-gray-500 mt-1">
@@ -138,7 +138,7 @@ export default function CareersPage() {
           </div>
           <a
             href="mailto:hr@quantalabs.cc"
-            className="inline-flex items-center gap-2 px-5 py-2.5 border border-[#141413] hover:bg-[#141413] hover:text-white text-[#141413] font-mono text-[11px] uppercase tracking-wider transition-colors shrink-0"
+            className="inline-flex items-center gap-2 px-5 py-2.5 border border-[#0D0F0C] hover:bg-[#0D0F0C] hover:text-white text-[#0D0F0C] font-mono text-[11px] uppercase tracking-wider transition-colors shrink-0"
           >
             hr@quantalabs.cc <ArrowUpRight className="w-3.5 h-3.5" />
           </a>

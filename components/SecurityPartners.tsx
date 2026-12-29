@@ -22,7 +22,7 @@ export default function SecurityPartners() {
                 className="h-8 md:h-10 w-auto object-contain"
               />
             </div>
-            <span className="text-[10px] font-mono font-medium tracking-widest uppercase text-gray-500 group-hover:text-[#141413] transition-colors duration-300">
+            <span className="text-[10px] font-mono font-medium tracking-widest uppercase text-gray-500 group-hover:text-[#0D0F0C] transition-colors duration-300">
               QuantaCipher Audit Partner
             </span>
           </Link>

@@ -23,40 +23,40 @@ const PILLARS = [
 
 export default function WhyLayerWiseCBOM() {
   return (
-    <section className="py-16 sm:py-24 bg-transparent border-t border-[#e8e6dc]">
+    <section className="py-16 sm:py-24 bg-[#F6F8F0] border-y border-[#E4E8DA]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div className="lg:col-span-5">
-            <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-widest block mb-3 font-semibold">
+            <span className="inline-flex items-center gap-2 text-[11px] font-mono text-[#4E6300] bg-[#F4FAD2] border border-[#D9F94C] rounded-full px-3.5 py-1 uppercase tracking-widest mb-4 font-medium">
               How the Lab Works
             </span>
-            <h2 className="text-3xl sm:text-4xl font-display font-medium tracking-tight text-[#141413] leading-[1.12] mb-4">
+            <h2 className="text-3xl sm:text-4xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.12] mb-4">
               Verified software across quantum and cryptography.
             </h2>
-            <p className="text-sm sm:text-base text-[#4a4843] leading-relaxed">
+            <p className="text-sm sm:text-base text-[#4B5248] leading-relaxed font-light">
               Every tool we ship is backed by reproducible benchmarks, explicit limits, and standard test vectors.
             </p>
           </div>
 
-          <div className="lg:col-span-7 border-t border-[#e8e6dc]">
+          <div className="lg:col-span-7 space-y-4">
             {PILLARS.map((item) => {
               const Icon = item.icon;
               return (
                 <div
                   key={item.step}
-                  className="py-7 border-b border-[#e8e6dc] flex items-start gap-5 group"
+                  className="bg-white border border-[#E4E8DA] rounded-2xl p-6 sm:p-7 flex items-start gap-5 group hover:border-[#0D0F0C]/30 transition-colors"
                 >
-                  <div className="flex items-center gap-2.5 shrink-0 pt-1">
-                    <span className="text-xs font-mono text-[#C04A2B] font-semibold">
-                      {item.step}
-                    </span>
-                    <Icon className="w-4 h-4 text-[#141413]/60 group-hover:text-[#C04A2B] transition-colors" />
+                  <div className="w-10 h-10 rounded-full bg-[#F4FAD2] border border-[#D9F94C] flex items-center justify-center shrink-0">
+                    <Icon className="w-4 h-4 text-[#4E6300]" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-display font-medium text-[#141413] mb-2">
+                    <div className="text-[11px] font-mono text-[#4E6300] font-semibold mb-1">
+                      {item.step}
+                    </div>
+                    <h3 className="text-xl font-display font-normal text-[#0D0F0C] mb-1.5">
                       {item.title}
                     </h3>
-                    <p className="text-sm text-[#4a4843] leading-relaxed">{item.body}</p>
+                    <p className="text-sm text-[#4B5248] leading-relaxed font-light">{item.body}</p>
                   </div>
                 </div>
               );

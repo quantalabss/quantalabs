@@ -31,19 +31,19 @@ const CURRICULUM = [
 
 export default function DeveloperProgramPage() {
   return (
-    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
+    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#0D0F0C] font-sans selection:bg-[#4E6300] selection:text-[#0D0F0C]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="mb-14 pb-10 border-b border-[#e8e6dc] max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#e8e6dc] mb-5 shadow-xs">
-            <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
+        <div className="mb-14 pb-10 border-b border-[#E4E8DA] max-w-3xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#E4E8DA] mb-5 shadow-xs">
+            <span className="w-1.5 h-1.5 bg-[#4E6300]" />
             <span className="text-[11px] tracking-[0.2em] text-[#55534d] uppercase font-mono font-medium">
               Free PQC Developer Training Program
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#141413] leading-[1.1] mb-4">
-            Train your developers for <span className="text-[#C04A2B]">post-quantum migration.</span>
+          <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#0D0F0C] leading-[1.1] mb-4">
+            Train your developers for <span className="text-[#4E6300]">post-quantum migration.</span>
           </h1>
 
           <p className="text-lg text-[#4a4843] leading-relaxed">
@@ -54,16 +54,16 @@ export default function DeveloperProgramPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left: Curriculum & Terms Link */}
           <div className="lg:col-span-5 space-y-8">
-            <div className="bg-white border border-[#e8e6dc] p-8 shadow-sm">
-              <h2 className="text-xl font-display font-medium text-[#141413] mb-6">
+            <div className="bg-white border border-[#E4E8DA] p-8 shadow-sm">
+              <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-6">
                 What Your Team Learns
               </h2>
               <ul className="space-y-5">
                 {CURRICULUM.map((item) => (
                   <li key={item.title} className="flex items-start gap-3">
-                    <Check className="w-4 h-4 text-[#C04A2B] shrink-0 mt-1" />
+                    <Check className="w-4 h-4 text-[#4E6300] shrink-0 mt-1" />
                     <div>
-                      <div className="text-sm font-semibold text-[#141413] mb-0.5">
+                      <div className="text-sm font-semibold text-[#0D0F0C] mb-0.5">
                         {item.title}
                       </div>
                       <p className="text-sm text-[#4a4843] leading-relaxed">
@@ -75,9 +75,9 @@ export default function DeveloperProgramPage() {
               </ul>
             </div>
 
-            <div className="bg-[#141413] text-white border border-[#C04A2B] p-7 relative overflow-hidden">
-              <div className="absolute top-0 right-0 w-1.5 h-full bg-[#C04A2B]" />
-              <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] mb-2 font-semibold">
+            <div className="bg-[#0D0F0C] text-white border border-[#4E6300] p-7 relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-1.5 h-full bg-[#4E6300]" />
+              <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#4E6300] mb-2 font-semibold">
                 <ShieldCheck className="w-4 h-4" />
                 <span>Clear Terms &amp; Boundaries</span>
               </div>
@@ -86,7 +86,7 @@ export default function DeveloperProgramPage() {
               </p>
               <Link
                 href="/developer-program/terms"
-                className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-white hover:text-[#C04A2B] transition-colors font-semibold"
+                className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-white hover:text-[#4E6300] transition-colors font-semibold"
               >
                 <span>Read Terms &amp; Conditions</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -95,8 +95,8 @@ export default function DeveloperProgramPage() {
           </div>
 
           {/* Right: Registration Form */}
-          <div className="lg:col-span-7 bg-white border border-[#e8e6dc] border-t-2 border-t-[#C04A2B] p-8 sm:p-10 shadow-sm">
-            <h2 className="text-2xl font-display font-medium text-[#141413] mb-2">
+          <div className="lg:col-span-7 bg-white border border-[#E4E8DA] border-t-2 border-t-[#4E6300] p-8 sm:p-10 shadow-sm">
+            <h2 className="text-2xl font-display font-medium text-[#0D0F0C] mb-2">
               Enroll Yourself or Your Team
             </h2>
             <p className="text-sm text-[#4a4843] mb-8">
@@ -107,22 +107,22 @@ export default function DeveloperProgramPage() {
         </div>
 
         {/* 3-Module Training Syllabus */}
-        <div className="mt-16 pt-12 border-t border-[#e8e6dc]">
+        <div className="mt-16 pt-12 border-t border-[#E4E8DA]">
           <div className="mb-8">
-            <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-2">
+            <span className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold block mb-2">
               Program Curriculum
             </span>
-            <h2 className="text-2xl sm:text-3xl font-display font-medium text-[#141413]">
+            <h2 className="text-2xl sm:text-3xl font-display font-medium text-[#0D0F0C]">
               3-Module PQC Migration Syllabus
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white border border-[#e8e6dc] p-7 shadow-sm">
-              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-widest font-semibold block mb-2">
+            <div className="bg-white border border-[#E4E8DA] p-7 shadow-sm">
+              <span className="text-[11px] font-mono text-[#4E6300] uppercase tracking-widest font-semibold block mb-2">
                 Module 01
               </span>
-              <h3 className="text-lg font-display font-medium text-[#141413] mb-2">
+              <h3 className="text-lg font-display font-medium text-[#0D0F0C] mb-2">
                 CBOM Discovery &amp; Auditing
               </h3>
               <p className="text-sm text-[#4a4843] leading-relaxed">
@@ -130,11 +130,11 @@ export default function DeveloperProgramPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-[#e8e6dc] p-7 shadow-sm">
-              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-widest font-semibold block mb-2">
+            <div className="bg-white border border-[#E4E8DA] p-7 shadow-sm">
+              <span className="text-[11px] font-mono text-[#4E6300] uppercase tracking-widest font-semibold block mb-2">
                 Module 02
               </span>
-              <h3 className="text-lg font-display font-medium text-[#141413] mb-2">
+              <h3 className="text-lg font-display font-medium text-[#0D0F0C] mb-2">
                 NIST FIPS 203/204 &amp; Hybrid TLS
               </h3>
               <p className="text-sm text-[#4a4843] leading-relaxed">
@@ -142,11 +142,11 @@ export default function DeveloperProgramPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-[#e8e6dc] p-7 shadow-sm">
-              <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-widest font-semibold block mb-2">
+            <div className="bg-white border border-[#E4E8DA] p-7 shadow-sm">
+              <span className="text-[11px] font-mono text-[#4E6300] uppercase tracking-widest font-semibold block mb-2">
                 Module 03
               </span>
-              <h3 className="text-lg font-display font-medium text-[#141413] mb-2">
+              <h3 className="text-lg font-display font-medium text-[#0D0F0C] mb-2">
                 Zero-Downtime Rollout &amp; Tooling
               </h3>
               <p className="text-sm text-[#4a4843] leading-relaxed">

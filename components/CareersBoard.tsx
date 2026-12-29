@@ -80,13 +80,13 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
           return (
             <div
               key={job.id}
-              className="bg-white border border-[#e8e6dc] hover:border-[#C04A2B]/60 transition-colors shadow-sm"
+              className="bg-white border border-[#E4E8DA] hover:border-[#4E6300]/60 transition-colors shadow-sm"
             >
               {/* Role Header Row */}
               <div className="p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-4">
                 <div className="space-y-2">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="font-mono text-[10px] text-white bg-[#C04A2B] px-2 py-0.5 uppercase tracking-widest">
+                    <span className="font-mono text-[10px] text-white bg-[#4E6300] px-2 py-0.5 uppercase tracking-widest">
                       {job.type}
                     </span>
                     <span className="font-mono text-[10px] text-gray-500 uppercase tracking-widest border border-gray-200 px-2 py-0.5">
@@ -96,7 +96,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                       {job.location}
                     </span>
                   </div>
-                  <h2 className="text-2xl font-display font-medium text-[#141413]">
+                  <h2 className="text-2xl font-display font-medium text-[#0D0F0C]">
                     {job.role}
                   </h2>
                   <p className="text-sm text-gray-600 max-w-2xl leading-relaxed">
@@ -108,7 +108,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                   <button
                     type="button"
                     onClick={() => openApply(job)}
-                    className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#141413] hover:bg-[#C04A2B] text-white text-xs font-mono uppercase tracking-wider transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 bg-[#0D0F0C] hover:bg-[#D9F94C] text-[#0D0F0C] font-medium text-xs font-mono uppercase tracking-wider transition-colors cursor-pointer"
                   >
                     Apply <ArrowUpRight className="w-3.5 h-3.5" />
                   </button>
@@ -161,15 +161,15 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
               type="button"
               onClick={() => setApplyRole(null)}
               aria-label="Close application form"
-              className="absolute top-5 right-5 text-gray-400 hover:text-[#141413]"
+              className="absolute top-5 right-5 text-gray-400 hover:text-[#0D0F0C]"
             >
               <X className="w-5 h-5" />
             </button>
 
-            <span className="font-mono text-[10px] uppercase tracking-widest text-[#C04A2B]">
+            <span className="font-mono text-[10px] uppercase tracking-widest text-[#4E6300]">
               Application · {applyRole.type}
             </span>
-            <h3 className="text-2xl font-display font-medium text-[#141413] mt-1 mb-4">
+            <h3 className="text-2xl font-display font-medium text-[#0D0F0C] mt-1 mb-4">
               {applyRole.role}
             </h3>
 
@@ -185,7 +185,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                 <button
                   type="button"
                   onClick={() => setApplyRole(null)}
-                  className="mt-2 px-5 py-2.5 bg-[#141413] text-white text-xs font-mono uppercase tracking-wider"
+                  className="mt-2 px-5 py-2.5 bg-[#0D0F0C] text-white text-xs font-mono uppercase tracking-wider"
                 >
                   Close
                 </button>
@@ -207,7 +207,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your name"
-                    className="w-full h-10 px-3 border border-gray-200 text-sm focus:outline-none focus:border-[#141413]"
+                    className="w-full h-10 px-3 border border-gray-200 text-sm focus:outline-none focus:border-[#0D0F0C]"
                   />
                 </div>
                 <div>
@@ -220,7 +220,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="you@example.com"
-                    className="w-full h-10 px-3 border border-gray-200 text-sm focus:outline-none focus:border-[#141413]"
+                    className="w-full h-10 px-3 border border-gray-200 text-sm focus:outline-none focus:border-[#0D0F0C]"
                   />
                 </div>
                 <div>
@@ -232,7 +232,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                     value={profileUrl}
                     onChange={(e) => setProfileUrl(e.target.value)}
                     placeholder="https://github.com/... or https://linkedin.com/in/..."
-                    className="w-full h-10 px-3 border border-gray-200 text-sm focus:outline-none focus:border-[#141413]"
+                    className="w-full h-10 px-3 border border-gray-200 text-sm focus:outline-none focus:border-[#0D0F0C]"
                   />
                 </div>
                 <div>
@@ -245,7 +245,7 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                     value={note}
                     onChange={(e) => setNote(e.target.value)}
                     placeholder="Briefly describe your background, PQC or engineering experience, and availability."
-                    className="w-full p-3 border border-gray-200 text-sm focus:outline-none focus:border-[#141413]"
+                    className="w-full p-3 border border-gray-200 text-sm focus:outline-none focus:border-[#0D0F0C]"
                   />
                 </div>
                 <TurnstileWidget
@@ -256,14 +256,14 @@ export function CareersBoard({ positions }: { positions: JobPosting[] }) {
                 <div className="flex items-center justify-between gap-4 pt-2">
                   <span className="text-[11px] text-gray-500">
                     Or email{" "}
-                    <a href="mailto:hr@quantalabs.cc" className="text-[#C04A2B] underline">
+                    <a href="mailto:hr@quantalabs.cc" className="text-[#4E6300] underline">
                       hr@quantalabs.cc
                     </a>
                   </span>
                   <button
                     type="submit"
                     disabled={submitting || !turnstileToken}
-                    className="px-6 py-2.5 bg-[#141413] hover:bg-[#C04A2B] text-white text-xs font-mono uppercase tracking-wider inline-flex items-center gap-2 transition-colors disabled:opacity-50"
+                    className="px-6 py-2.5 bg-[#0D0F0C] hover:bg-[#D9F94C] text-[#0D0F0C] font-medium text-xs font-mono uppercase tracking-wider inline-flex items-center gap-2 transition-colors disabled:opacity-50"
                   >
                     {submitting ? <Loader2 className="w-4 h-4 animate-spin" /> : "Submit Application"}
                   </button>

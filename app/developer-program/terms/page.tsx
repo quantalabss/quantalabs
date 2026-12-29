@@ -11,21 +11,21 @@ export const metadata: Metadata = {
 
 export default function DeveloperProgramTermsPage() {
   return (
-    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
+    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#0D0F0C] font-sans selection:bg-[#4E6300] selection:text-[#0D0F0C]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link
           href="/developer-program"
-          className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-gray-500 hover:text-[#C04A2B] transition-colors mb-8"
+          className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-gray-500 hover:text-[#4E6300] transition-colors mb-8"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
           <span>Back to Developer Program</span>
         </Link>
 
-        <div className="mb-12 pb-8 border-b border-[#e8e6dc]">
-          <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-3">
+        <div className="mb-12 pb-8 border-b border-[#E4E8DA]">
+          <span className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold block mb-3">
             Legal &bull; Program Governance
           </span>
-          <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#141413] mb-4">
+          <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#0D0F0C] mb-4">
             Developer Program Terms &amp; Conditions
           </h1>
           <p className="text-sm font-mono text-gray-500">
@@ -33,9 +33,9 @@ export default function DeveloperProgramTermsPage() {
           </p>
         </div>
 
-        <div className="bg-white border border-[#e8e6dc] p-8 sm:p-12 space-y-8 text-sm sm:text-base text-gray-700 leading-relaxed shadow-sm">
+        <div className="bg-white border border-[#E4E8DA] p-8 sm:p-12 space-y-8 text-sm sm:text-base text-gray-700 leading-relaxed shadow-sm">
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               1. Scope &amp; Voluntary Participation
             </h2>
             <p>
@@ -44,7 +44,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               2. No-Cost Perks &amp; Acceptance
             </h2>
             <p>
@@ -53,7 +53,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               3. &ldquo;As-Is&rdquo; Software, No Warranty &amp; No SLA
             </h2>
             <p>
@@ -65,7 +65,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               4. Intellectual Property Rights
             </h2>
             <p>
@@ -77,7 +77,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               5. Confidentiality &amp; Security Hygiene
             </h2>
             <p>
@@ -86,7 +86,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               6. Publicity &amp; Case Studies
             </h2>
             <p>
@@ -95,7 +95,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               7. Limitation of Liability
             </h2>
             <p>
@@ -104,11 +104,11 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#141413] mb-2">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
               8. Termination &amp; Governing Law
             </h2>
             <p>
-              Either party may end participation in the Program at any time upon written notice (email to <a href="mailto:kishore@quantalabs.cc" className="underline hover:text-[#C04A2B]">kishore@quantalabs.cc</a>). Sections 3, 4, 5, 6, 7, and 8 survive termination. These Terms are governed by the laws of India, with exclusive jurisdiction in the courts of Coimbatore, Tamil Nadu, India.
+              Either party may end participation in the Program at any time upon written notice (email to <a href="mailto:kishore@quantalabs.cc" className="underline hover:text-[#4E6300]">kishore@quantalabs.cc</a>). Sections 3, 4, 5, 6, 7, and 8 survive termination. These Terms are governed by the laws of India, with exclusive jurisdiction in the courts of Coimbatore, Tamil Nadu, India.
             </p>
           </section>
         </div>

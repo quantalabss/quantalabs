@@ -89,11 +89,11 @@ export default function ContactPageForm() {
 
   if (status === "success") {
     return (
-      <div className="py-10 bg-[#FAF9F5] border border-[#C04A2B]/40 p-8 shadow-xs">
-        <div className="w-12 h-12 bg-white border border-[#e8e6dc] flex items-center justify-center mb-6">
-          <CheckCircle2 className="w-6 h-6 text-[#C04A2B]" />
+      <div className="py-10 bg-[#F6F8F0] border border-[#4E6300]/40 p-8 shadow-xs">
+        <div className="w-12 h-12 bg-white border border-[#E4E8DA] flex items-center justify-center mb-6">
+          <CheckCircle2 className="w-6 h-6 text-[#4E6300]" />
         </div>
-        <h3 className="text-2xl font-display font-medium text-[#141413] mb-3">
+        <h3 className="text-2xl font-display font-medium text-[#0D0F0C] mb-3">
           Inquiry Received
         </h3>
         <p className="text-[#4a4843] font-normal leading-relaxed max-w-md mb-8">
@@ -102,7 +102,7 @@ export default function ContactPageForm() {
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className="text-xs font-mono uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] transition-colors border-b border-[#141413] hover:border-[#C04A2B] pb-1 cursor-pointer"
+          className="text-xs font-mono uppercase tracking-widest text-[#0D0F0C] hover:text-[#4E6300] transition-colors border-b border-[#0D0F0C] hover:border-[#4E6300] pb-1 cursor-pointer"
         >
           Send another message
         </button>
@@ -124,7 +124,7 @@ export default function ContactPageForm() {
             value={formData.name}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
             placeholder="Jane Doe"
           />
         </div>
@@ -139,7 +139,7 @@ export default function ContactPageForm() {
             value={formData.email}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
+            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
             placeholder="jane@company.com"
           />
         </div>
@@ -155,7 +155,7 @@ export default function ContactPageForm() {
           value={formData.company}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
+          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
           placeholder="Acme Systems"
         />
       </div>
@@ -185,7 +185,7 @@ export default function ContactPageForm() {
           value={formData.message}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#FAF9F5] border border-[#e8e6dc] px-4 py-3 text-[#141413] focus:bg-white focus:outline-none focus:border-[#C04A2B] transition-colors font-normal placeholder-gray-400 resize-none disabled:opacity-50"
+          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 resize-none disabled:opacity-50"
           placeholder="Briefly describe your codebase, cryptographic stack, cloud setup, or migration timeline..."
         />
       </div>
@@ -206,7 +206,7 @@ export default function ContactPageForm() {
         <button
           type="submit"
           disabled={status === "loading" || !turnstileToken}
-          className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-colors shadow-sm disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
+          className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#D9F94C] text-[#0D0F0C] font-medium font-mono text-xs uppercase tracking-widest hover:bg-[#0D0F0C] transition-colors shadow-sm disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
         >
           {status === "loading" ? "Sending..." : "Send Inquiry"}
         </button>

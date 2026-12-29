@@ -1,20 +1,29 @@
 import type { Metadata } from "next";
-import { Inter, Lora } from "next/font/google";
+import { Space_Grotesk, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CookieBanner from "@/components/CookieBanner";
 import Analytics from "@/components/Analytics";
 import "./globals.css";
 
-const inter = Inter({
-  variable: "--font-inter",
+const spaceGrotesk = Space_Grotesk({
+  variable: "--font-space",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
   display: "swap",
 });
 
-const lora = Lora({
-  variable: "--font-lora",
+const plusJakarta = Plus_Jakarta_Sans({
+  variable: "--font-jakarta",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains",
+  subsets: ["latin"],
+  weight: ["400", "500"],
   display: "swap",
 });
 
@@ -91,8 +100,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${lora.variable} h-full scroll-smooth`}>
-      <body className="min-h-full flex flex-col bg-[#FAF9F5] text-[#141413] font-sans antialiased selection:bg-[#C04A2B] selection:text-[#FAF9F5]">
+    <html lang="en" className={`${spaceGrotesk.variable} ${plusJakarta.variable} ${jetbrainsMono.variable} h-full scroll-smooth`}>
+      <body className="min-h-full flex flex-col bg-white text-[#0D0F0C] font-sans antialiased overflow-x-clip selection:bg-[#D9F94C] selection:text-[#0D0F0C]">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

@@ -87,67 +87,58 @@ const PAPERS = [
 
 export default function ResearchPage() {
   return (
-    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
+    <div className="bg-transparent min-h-screen pt-32 pb-24 text-[#0D0F0C] font-sans">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Page Header */}
-        <div className="mb-20 pb-12 border-b border-gray-200">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-gray-200 mb-8 shadow-sm">
-            <span className="w-1.5 h-1.5 bg-[#C04A2B]"></span>
-            <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">Applied Research</span>
-          </div>
-          <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#141413] leading-[1.05]">
-            Theory into <br /><span className="text-[#C04A2B]">production.</span>
+        <div className="mb-16 pb-10 border-b border-[#E4E8DA]">
+          <h1 className="text-5xl md:text-7xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.05]">
+            Theory into <span className="text-[#4E6300]">production.</span>
           </h1>
-          <p className="mt-8 text-lg text-gray-600 max-w-2xl font-normal leading-relaxed">
+          <p className="mt-6 text-lg text-[#4A4F44] max-w-2xl font-normal leading-relaxed">
             Our protocol engineering team regularly publishes findings on lattice-based cryptography, ZKPs, and secure migration strategies for the quantum era.
           </p>
         </div>
 
         {/* Papers List */}
-        <div className="flex flex-col gap-12">
+        <div className="flex flex-col gap-8">
           {PAPERS.map((paper) => (
-            <div key={paper.id} className="group relative bg-white border border-[#C04A2B] p-8 transition-colors shadow-sm overflow-hidden">
-              <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
-              <div className="absolute top-0 right-0 w-1 h-full bg-[#C04A2B] opacity-0 group-hover:opacity-100 transition-opacity"></div>
-              <div className="relative z-10">
+            <div key={paper.id} className="group relative bg-white border border-[#E4E8DA] rounded-3xl p-8 transition-colors hover:border-[#0D0F0C]/25 shadow-sm">
+              <div className="flex flex-wrap gap-2.5 mb-5">
+                <span className="font-mono text-xs font-medium text-[#0D0F0C] bg-[#D9F94C] px-3 py-1 rounded-full uppercase tracking-wider">
+                  {paper.id}
+                </span>
+                <span className="font-mono text-xs font-medium text-[#4A4F44] bg-[#F6F8F0] border border-[#E4E8DA] px-3 py-1 rounded-full uppercase tracking-wider">
+                  {paper.date}
+                </span>
+                <span className="font-mono text-xs font-medium text-[#4A4F44] bg-[#F6F8F0] border border-[#E4E8DA] px-3 py-1 rounded-full uppercase tracking-wider">
+                  {paper.type}
+                </span>
+              </div>
 
-                <div className="flex flex-wrap gap-3 mb-6 relative z-10">
-                  <span className="font-mono text-[10px] font-medium text-white bg-[#C04A2B] px-2 py-1 uppercase tracking-widest">
-                    {paper.id}
-                  </span>
-                  <span className="font-mono text-[10px] font-medium text-gray-500 bg-white border border-gray-200 px-2 py-1 uppercase tracking-widest">
-                    {paper.date}
-                  </span>
-                  <span className="font-mono text-[10px] font-medium text-gray-500 bg-white border border-gray-200 px-2 py-1 uppercase tracking-widest">
-                    {paper.type}
-                  </span>
-                </div>
+              <h2 className="text-2xl font-display font-light text-[#0D0F0C] mb-2 tracking-tight">
+                {paper.title}
+              </h2>
+              <div className="font-mono text-xs text-[#5E6457] uppercase tracking-widest mb-5">
+                Authors: {paper.authors}
+              </div>
 
-                <h2 className="text-2xl font-display font-medium text-[#141413] mb-2 tracking-tight relative z-10">
-                  {paper.title}
-                </h2>
-                <div className="font-mono text-xs text-gray-500 uppercase tracking-widest mb-6 relative z-10">
-                  Authors: {paper.authors}
-                </div>
+              <p className="text-base text-[#4A4F44] font-normal leading-relaxed max-w-3xl mb-7">
+                {paper.abstract}
+              </p>
 
-                <p className="text-sm text-gray-600 font-normal leading-relaxed max-w-3xl mb-8 relative z-10">
-                  {paper.abstract}
-                </p>
-
-                <div className="flex items-center gap-4 border-t border-gray-200 pt-6 relative z-10">
-                  <a
-                    href={paper.zenodoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-6 py-3 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-all shadow-sm"
-                  >
-                    View Preprint on Zenodo <ArrowUpRight className="w-4 h-4" />
-                  </a>
-                  <span className="font-mono text-[10px] text-gray-400 relative z-10">
-                    DOI: {paper.doi}
-                  </span>
-                </div>
+              <div className="flex flex-wrap items-center gap-4 border-t border-[#E4E8DA] pt-5">
+                <a
+                  href={paper.zenodoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#D9F94C] text-[#0D0F0C] font-mono text-xs font-medium uppercase tracking-widest hover:bg-[#0D0F0C] hover:text-[#D9F94C] transition-all shadow-xs"
+                >
+                  View Preprint on Zenodo <ArrowUpRight className="w-4 h-4" />
+                </a>
+                <span className="font-mono text-xs text-[#5E6457]">
+                  DOI: {paper.doi}
+                </span>
               </div>
             </div>
           ))}

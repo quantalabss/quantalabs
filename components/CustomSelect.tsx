@@ -64,24 +64,24 @@ export default function CustomSelect({
         aria-expanded={open}
         className={`w-full flex items-center justify-between px-4 py-3 text-left transition-colors border cursor-pointer disabled:opacity-50 ${
           open
-            ? "bg-white border-[#C04A2B]"
+            ? "bg-white border-[#4E6300]"
             : error
-              ? "bg-[#FAF9F5] border-red-500"
-              : "bg-[#FAF9F5] border-[#e8e6dc] hover:border-[#C04A2B]/60"
+              ? "bg-[#F6F8F0] border-red-500"
+              : "bg-[#F6F8F0] border-[#E4E8DA] hover:border-[#4E6300]/60"
         }`}
       >
-        <span className={selectedOption ? "text-[#141413] truncate pr-2" : "text-gray-400 truncate pr-2"}>
+        <span className={selectedOption ? "text-[#0D0F0C] truncate pr-2" : "text-gray-400 truncate pr-2"}>
           {selectedOption ? selectedOption.label : placeholder}
         </span>
         <ChevronDown
-          className={`w-4 h-4 text-[#C04A2B] shrink-0 transition-transform duration-200 ${
+          className={`w-4 h-4 text-[#4E6300] shrink-0 transition-transform duration-200 ${
             open ? "rotate-180" : ""
           }`}
         />
       </button>
 
       {open && (
-        <div className="absolute z-30 left-0 right-0 mt-1 bg-white border border-[#C04A2B] shadow-xl max-h-72 overflow-y-auto">
+        <div className="absolute z-30 left-0 right-0 mt-1 bg-white border border-[#4E6300] shadow-xl max-h-72 overflow-y-auto">
           {options.map((option) => {
             const selected = value === option.value;
             return (
@@ -92,14 +92,14 @@ export default function CustomSelect({
                   onChange(option.value);
                   setOpen(false);
                 }}
-                className={`w-full text-left px-4 py-3 border-b border-[#e8e6dc] last:border-b-0 flex items-start justify-between gap-3 transition-colors cursor-pointer ${
+                className={`w-full text-left px-4 py-3 border-b border-[#E4E8DA] last:border-b-0 flex items-start justify-between gap-3 transition-colors cursor-pointer ${
                   selected
-                    ? "bg-[#FAF9F5] border-l-2 border-l-[#C04A2B]"
-                    : "hover:bg-[#FAF9F5]"
+                    ? "bg-[#F6F8F0] border-l-2 border-l-[#4E6300]"
+                    : "hover:bg-[#F6F8F0]"
                 }`}
               >
                 <div>
-                  <div className={`text-sm font-medium ${selected ? "text-[#C04A2B]" : "text-[#141413]"}`}>
+                  <div className={`text-sm font-medium ${selected ? "text-[#4E6300]" : "text-[#0D0F0C]"}`}>
                     {option.label}
                   </div>
                   {option.desc && (
@@ -108,7 +108,7 @@ export default function CustomSelect({
                     </div>
                   )}
                 </div>
-                {selected && <Check className="w-4 h-4 text-[#C04A2B] shrink-0 mt-0.5" />}
+                {selected && <Check className="w-4 h-4 text-[#4E6300] shrink-0 mt-0.5" />}
               </button>
             );
           })}

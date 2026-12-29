@@ -31,15 +31,15 @@ export default function CookieBanner() {
 
   return (
     <div className="fixed bottom-6 left-6 right-6 md:left-auto md:right-6 md:max-w-md z-50 animate-fade-in">
-      <div className="bg-white border border-gray-200 shadow-xl flex flex-col text-[#141413] p-6 relative overflow-hidden">
+      <div className="bg-white border border-gray-200 shadow-xl flex flex-col text-[#0D0F0C] p-6 relative overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
-        <div className="absolute top-0 left-0 w-full h-1 bg-[#C04A2B]"></div>
+        <div className="absolute top-0 left-0 w-full h-1 bg-[#4E6300]"></div>
         <div className="relative z-10">
           <div className="flex items-center gap-3 mb-2">
-            <span className="font-mono text-xl text-[#141413] leading-none inline-block">
+            <span className="font-mono text-xl text-[#0D0F0C] leading-none inline-block">
               [ ]
             </span>
-            <h3 className="font-bold text-xs uppercase tracking-widest font-mono text-[#141413]">
+            <h3 className="font-bold text-xs uppercase tracking-widest font-mono text-[#0D0F0C]">
               System.Cookies
             </h3>
           </div>
@@ -51,13 +51,13 @@ export default function CookieBanner() {
         <div className="flex gap-3 relative z-10">
           <button
             onClick={acceptCookies}
-            className="flex-1 px-4 py-2.5 bg-[#C04A2B] border border-[#C04A2B] text-white font-mono uppercase tracking-widest text-xs hover:bg-[#141413] hover:border-[#141413] transition-colors text-center"
+            className="flex-1 px-4 py-2.5 bg-[#4E6300] border border-[#4E6300] text-white font-mono uppercase tracking-widest text-xs hover:bg-[#0D0F0C] hover:border-[#0D0F0C] transition-colors text-center"
           >
             Accept
           </button>
           <button
             onClick={declineCookies}
-            className="flex-1 px-4 py-2.5 bg-white border border-gray-200 text-[#141413] font-mono uppercase tracking-widest text-xs hover:bg-gray-50 transition-colors text-center"
+            className="flex-1 px-4 py-2.5 bg-white border border-gray-200 text-[#0D0F0C] font-mono uppercase tracking-widest text-xs hover:bg-gray-50 transition-colors text-center"
           >
             Decline
           </button>

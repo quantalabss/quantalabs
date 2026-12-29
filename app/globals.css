@@ -2,21 +2,22 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
-  --color-background: #FAF9F5;
-  --color-foreground: #141413;
-  --color-primary: #C04A2B;
-  --color-primary-foreground: #FAF9F5;
-  --color-secondary: #e8e6dc;
-  --color-muted: #b0aea5;
-  --color-border: #e8e6dc;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-lora), ui-serif, Georgia, serif;
+  --color-background: #FFFFFF;
+  --color-foreground: #0D0F0C;
+  --color-primary: #D9F94C;
+  --color-primary-foreground: #0D0F0C;
+  --color-secondary: #F6F8F0;
+  --color-muted: #5A6156;
+  --color-border: #E4E8DA;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
 :root {
-  --background: #FAF9F5;
-  --foreground: #141413;
-  --primary: #C04A2B;
+  --background: #FFFFFF;
+  --foreground: #0D0F0C;
+  --primary: #D9F94C;
 }
 
 html {

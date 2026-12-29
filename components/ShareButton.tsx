@@ -41,7 +41,7 @@ export default function ShareButton({ title }: { title: string }) {
         className={`w-10 h-10 rounded-full bg-white border flex items-center justify-center transition-all ${
           copied 
             ? "border-green-500 text-green-500" 
-            : "border-[#e8e6dc] text-gray-500 hover:text-[#C04A2B] hover:border-[#C04A2B]"
+            : "border-[#E4E8DA] text-gray-500 hover:text-[#4E6300] hover:border-[#4E6300]"
         }`}
         title="Share this article"
       >

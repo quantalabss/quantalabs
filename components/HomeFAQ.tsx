@@ -26,21 +26,15 @@ export default function HomeFAQ() {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   return (
-    <section className="py-20 sm:py-24 bg-transparent text-[#141413] font-sans">
+    <section className="py-20 sm:py-24 bg-transparent text-[#0D0F0C] font-sans">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
           {/* Left Column Header */}
           <div className="w-full lg:w-5/12">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#e8e6dc] mb-4 shadow-xs">
-              <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
-              <span className="text-[11px] tracking-[0.2em] text-[#55534d] uppercase font-mono font-medium">
-                How We Work
-              </span>
-            </div>
-            <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight text-[#141413] leading-[1.12] mb-4">
+            <h2 className="text-3xl sm:text-5xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.12] mb-4">
               Frequently asked questions.
             </h2>
-            <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-normal">
+            <p className="text-sm sm:text-base text-[#4A4F44] leading-relaxed font-normal">
               Quick answers on QuantaCipher, our PQC migration workflow, offline execution, and free developer training.
             </p>
           </div>
@@ -52,8 +46,8 @@ export default function HomeFAQ() {
               return (
                 <div
                   key={idx}
-                  className={`bg-white border transition-colors shadow-xs ${
-                    isOpen ? "border-[#C04A2B]" : "border-[#e8e6dc] hover:border-[#C04A2B]/60"
+                  className={`bg-white rounded-2xl border transition-colors ${
+                    isOpen ? "border-[#0D0F0C] bg-[#F6F8F0]/40" : "border-[#E4E8DA] hover:border-[#0D0F0C]/30"
                   }`}
                 >
                   <button
@@ -63,21 +57,25 @@ export default function HomeFAQ() {
                     className="w-full flex items-center justify-between gap-4 p-6 text-left cursor-pointer"
                   >
                     <div className="flex items-baseline gap-3">
-                      <span className="text-[11px] font-mono text-[#C04A2B] font-semibold shrink-0">
+                      <span className="text-[11px] font-mono text-[#4E6300] font-semibold shrink-0">
                         0{idx + 1}
                       </span>
-                      <span className="text-base sm:text-lg font-display font-medium text-[#141413]">
+                      <span className="text-base sm:text-lg font-display font-normal text-[#0D0F0C]">
                         {item.q}
                       </span>
                     </div>
-                    {isOpen ? (
-                      <Minus className="w-4 h-4 shrink-0 text-[#C04A2B]" />
-                    ) : (
-                      <Plus className="w-4 h-4 shrink-0 text-gray-400" />
-                    )}
+                    <span className={`w-7 h-7 rounded-full flex items-center justify-center shrink-0 transition-colors ${
+                      isOpen ? "bg-[#D9F94C] text-[#0D0F0C]" : "bg-[#F6F8F0] text-[#5E6457]"
+                    }`}>
+                      {isOpen ? (
+                        <Minus className="w-3.5 h-3.5" />
+                      ) : (
+                        <Plus className="w-3.5 h-3.5" />
+                      )}
+                    </span>
                   </button>
                   {isOpen && (
-                    <div className="px-6 pb-6 pl-12 text-sm text-gray-600 leading-relaxed font-normal">
+                    <div className="px-6 pb-6 pl-12 text-sm text-[#4A4F44] leading-relaxed font-normal">
                       {item.a}
                     </div>
                   )}

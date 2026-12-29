@@ -21,26 +21,23 @@ export default function BlogIndex() {
   const regularPosts = posts.filter(p => p.slug !== featuredPost.slug);
 
   return (
-    <div className="min-h-screen bg-transparent text-[#141413] font-sans pb-32">
-      {/* Light Theme Hero Section */}
-      <div className="relative pt-32 pb-16 md:pt-40 md:pb-24 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-transparent text-[#0D0F0C] font-sans pb-32">
+      {/* Hero Section */}
+      <div className="relative pt-32 pb-12 md:pt-40 md:pb-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto relative z-10">
-          <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 border-b border-gray-200 pb-12">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 border-b border-[#E4E8DA] pb-10">
             <div className="max-w-3xl">
-              <span className="text-[#55534d] font-mono tracking-widest uppercase text-[10px] mb-6 block">
-                Research & Updates
-              </span>
-              <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight mb-6 leading-[1.05] text-[#141413]">
-                The <span className="text-[#C04A2B]">QuantaLabs</span> Blog.
+              <h1 className="text-5xl md:text-7xl font-display font-light tracking-tight mb-6 leading-[1.05] text-[#0D0F0C]">
+                The <span className="text-[#4E6300]">QuantaLabs</span> Blog.
               </h1>
-              <p className="text-lg md:text-xl text-[#4a4843] font-normal leading-relaxed">
-                Technical guides, research, and deep-dives into post-quantum cryptography, CBOM tooling, and QuantaCipher architecture.
+              <p className="text-lg md:text-xl text-[#4A4F44] font-normal leading-relaxed">
+                Technical guides, research, and deep-dives into quantum computing tooling, post-quantum cryptography, and CBOM architecture.
               </p>
             </div>
             <div className="hidden md:block mb-2">
-              <div className="text-[10px] font-mono uppercase tracking-widest text-[#6b6961] text-right">
+              <div className="text-xs font-mono uppercase tracking-widest text-[#5E6457] text-right">
                 Total Articles <br />
-                <span className="text-[#141413] text-lg">{posts.length}</span>
+                <span className="text-[#0D0F0C] text-xl font-medium">{posts.length}</span>
               </div>
             </div>
           </div>
@@ -49,46 +46,42 @@ export default function BlogIndex() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
         {/* Featured Post */}
-        <Link href={`/blog/${featuredPost.slug}`} className="group block mb-16 md:mb-24">
-          <article className="bg-white shadow-sm border border-[#e8e6dc] transition-all duration-500 hover:shadow-xl hover:-translate-y-1 hover:border-[#C04A2B] overflow-hidden flex flex-col lg:flex-row">
+        <Link href={`/blog/${featuredPost.slug}`} className="group block mb-16 md:mb-20">
+          <article className="bg-white rounded-3xl shadow-sm border border-[#E4E8DA] transition-all duration-300 hover:shadow-md hover:border-[#0D0F0C]/30 overflow-hidden flex flex-col lg:flex-row">
 
-            <div className="w-full lg:w-1/2 relative min-h-[300px] lg:min-h-[450px] overflow-hidden bg-gray-100">
+            <div className="w-full lg:w-1/2 relative min-h-[300px] lg:min-h-[420px] overflow-hidden bg-[#F6F8F0]">
               <img
                 src={featuredPost.image || "/images/blog/hybrid-hero.jpg"}
                 alt={featuredPost.title}
-                className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                className="absolute inset-0 w-full h-full object-cover hue-rotate-[72deg] saturate-90 group-hover:scale-105 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-black/10"></div>
 
-              <div className="absolute top-4 right-4 md:top-8 md:right-8 z-20">
-                <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/90 backdrop-blur-md border border-white flex items-center justify-center transform group-hover:scale-110 group-hover:bg-[#C04A2B] group-hover:border-[#C04A2B] transition-all duration-300 shadow-sm">
-                  <ArrowUpRight className="w-4 h-4 md:w-5 md:h-5 text-[#141413] group-hover:text-white transition-colors" />
+              <div className="absolute top-4 right-4 md:top-6 md:right-6 z-20">
+                <div className="w-10 h-10 md:w-11 md:h-11 rounded-full bg-white/95 backdrop-blur-md flex items-center justify-center group-hover:bg-[#D9F94C] transition-all duration-300 shadow-xs">
+                  <ArrowUpRight className="w-4 h-4 md:w-5 md:h-5 text-[#0D0F0C]" />
                 </div>
               </div>
-              <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-20">
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#C04A2B] text-white text-[10px] font-mono uppercase tracking-widest shadow-sm">
+              <div className="absolute bottom-4 left-4 md:bottom-6 md:left-6 z-20">
+                <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#D9F94C] text-[#0D0F0C] text-xs font-mono font-medium uppercase tracking-widest shadow-xs">
                   Featured Article
                 </span>
               </div>
             </div>
 
-            <div className="w-full lg:w-1/2 p-8 md:p-14 flex flex-col justify-center bg-white relative">
-              <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
-              <div className="relative z-10">
-                <div className="flex items-center gap-4 text-[10px] md:text-[11px] font-mono uppercase tracking-widest text-[#6b6961] mb-4 md:mb-6">
-                  <span className="text-[#C04A2B] font-semibold">{featuredPost.date}</span>
-                  <span className="w-1 h-1 rounded-full bg-[#d4d1c7]"></span>
-                  <span>{featuredPost.author}</span>
-                </div>
-                <h2 className="text-2xl md:text-4xl font-display font-medium text-[#141413] mb-4 md:mb-6 leading-tight md:leading-[1.1] group-hover:text-[#C04A2B] transition-colors duration-300">
-                  {featuredPost.title}
-                </h2>
-                <p className="text-sm md:text-base text-[#4a4843] leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 md:mb-8">
-                  {featuredPost.excerpt}
-                </p>
-                <div className="flex items-center text-[10px] md:text-[11px] font-mono uppercase tracking-widest text-[#141413] group-hover:text-[#C04A2B] font-semibold transition-colors">
-                  Read Full Post <ChevronRight className="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" />
-                </div>
+            <div className="w-full lg:w-1/2 p-8 md:p-14 flex flex-col justify-center bg-white">
+              <div className="flex items-center gap-4 text-xs font-mono uppercase tracking-widest text-[#5E6457] mb-4 md:mb-5">
+                <span className="text-[#4E6300] font-semibold">{featuredPost.date}</span>
+                <span className="w-1 h-1 rounded-full bg-[#E4E8DA]"></span>
+                <span>{featuredPost.author}</span>
+              </div>
+              <h2 className="text-2xl md:text-4xl font-display font-light text-[#0D0F0C] mb-4 md:mb-5 leading-tight md:leading-[1.12] group-hover:text-[#4E6300] transition-colors duration-300">
+                {featuredPost.title}
+              </h2>
+              <p className="text-base text-[#4A4F44] leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 md:mb-8">
+                {featuredPost.excerpt}
+              </p>
+              <div className="flex items-center text-xs font-mono uppercase tracking-widest text-[#0D0F0C] group-hover:text-[#4E6300] font-semibold transition-colors">
+                Read Full Post <ChevronRight className="w-4 h-4 ml-1 transform group-hover:translate-x-1 transition-transform" />
               </div>
             </div>
 
@@ -96,31 +89,31 @@ export default function BlogIndex() {
         </Link>
 
         {/* Regular Posts Grid */}
-        <div className="flex items-center justify-between border-b border-[#e8e6dc] pb-4 mb-8 md:mb-10">
-          <h3 className="text-xl md:text-2xl font-display font-medium text-[#141413]">Recent Publications</h3>
+        <div className="flex items-center justify-between border-b border-[#E4E8DA] pb-4 mb-8 md:mb-10">
+          <h3 className="text-xl md:text-2xl font-display font-light text-[#0D0F0C]">Recent Publications</h3>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {regularPosts.map((post) => (
             <Link key={post.slug} href={`/blog/${post.slug}`} className="group flex h-full">
-              <article className="flex flex-col h-full w-full bg-white border border-[#e8e6dc] overflow-hidden hover:border-[#C04A2B] hover:shadow-lg transition-all duration-500 relative">
-                <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:16px_16px] pointer-events-none"></div>
-
-                <div className="p-6 md:p-8 flex flex-col flex-grow relative z-10">
-                  <div className="flex items-center justify-between mb-4 md:mb-6">
-                    <span className="text-[10px] font-mono uppercase tracking-widest text-[#6b6961]">
+              <article className="flex flex-col h-full w-full bg-white rounded-3xl border border-[#E4E8DA] overflow-hidden hover:border-[#0D0F0C]/30 hover:shadow-md transition-all duration-300">
+                <div className="p-6 md:p-8 flex flex-col flex-grow">
+                  <div className="flex items-center justify-between mb-4 md:mb-5">
+                    <span className="text-xs font-mono uppercase tracking-widest text-[#4E6300] font-semibold">
                       {post.date}
                     </span>
-                    <ArrowUpRight className="w-4 h-4 text-[#6b6961] group-hover:text-[#C04A2B] group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-all duration-300" />
+                    <span className="w-8 h-8 rounded-full bg-[#F6F8F0] group-hover:bg-[#D9F94C] flex items-center justify-center transition-colors">
+                      <ArrowUpRight className="w-4 h-4 text-[#0D0F0C]" />
+                    </span>
                   </div>
-                  <h2 className="text-lg md:text-xl font-display font-medium text-[#141413] mb-3 md:mb-4 leading-snug group-hover:text-[#C04A2B] transition-colors duration-300">
+                  <h2 className="text-lg md:text-xl font-display font-normal text-[#0D0F0C] mb-3 leading-snug group-hover:text-[#4E6300] transition-colors duration-300">
                     {post.title}
                   </h2>
-                  <p className="text-sm text-[#4a4843] leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 md:mb-8 flex-grow">
+                  <p className="text-sm text-[#4A4F44] leading-relaxed line-clamp-3 md:line-clamp-4 mb-6 flex-grow">
                     {post.excerpt}
                   </p>
-                  <div className="mt-auto pt-4 md:pt-6 border-t border-gray-100 flex items-center justify-between text-[10px] font-mono uppercase tracking-widest">
-                    <span className="text-[#6b6961]">{post.author}</span>
+                  <div className="mt-auto pt-4 border-t border-[#E4E8DA] flex items-center justify-between text-xs font-mono uppercase tracking-widest">
+                    <span className="text-[#5E6457]">{post.author}</span>
                   </div>
                 </div>
               </article>

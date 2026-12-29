@@ -57,19 +57,19 @@ const OUTCOMES = [
 
 export default function WorkshopsPage() {
   return (
-    <div className="bg-transparent min-h-screen pt-36 pb-24 text-[#141413] font-sans selection:bg-[#C04A2B] selection:text-white">
+    <div className="bg-transparent min-h-screen pt-36 pb-24 text-[#0D0F0C] font-sans selection:bg-[#4E6300] selection:text-[#0D0F0C]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Hero / Event Header */}
-        <div className="mb-12 pb-10 border-b border-[#e8e6dc]">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#e8e6dc] mb-6 shadow-xs">
-            <span className="w-1.5 h-1.5 bg-[#C04A2B]" />
+        <div className="mb-12 pb-10 border-b border-[#E4E8DA]">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#E4E8DA] mb-6 shadow-xs">
+            <span className="w-1.5 h-1.5 bg-[#4E6300]" />
             <span className="text-[11px] tracking-[0.2em] text-[#55534d] uppercase font-mono font-medium">
               Free Live Virtual Event &bull; Jan&ndash;Feb 2027 (Dates TBA)
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl font-display font-medium tracking-tight text-[#141413] leading-[1.08] mb-5 max-w-4xl">
-            Quantum Security &amp; <span className="text-[#C04A2B]">PQC Migration</span> Workshop.
+          <h1 className="text-4xl sm:text-6xl font-display font-medium tracking-tight text-[#0D0F0C] leading-[1.08] mb-5 max-w-4xl">
+            Quantum Security &amp; <span className="text-[#4E6300]">PQC Migration</span> Workshop.
           </h1>
 
           <p className="text-lg text-[#4a4843] leading-relaxed max-w-3xl mb-8">
@@ -78,36 +78,36 @@ export default function WorkshopsPage() {
 
           {/* Event Meta Strip */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-            <div className="bg-white border border-[#e8e6dc] p-4">
+            <div className="bg-white border border-[#E4E8DA] p-4">
               <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#55534d] mb-1">
-                <Calendar className="w-3.5 h-3.5 text-[#C04A2B]" />
+                <Calendar className="w-3.5 h-3.5 text-[#4E6300]" />
                 <span>Window</span>
               </div>
-              <div className="text-sm font-semibold text-[#141413]">Jan&ndash;Feb 2027 (TBA)</div>
+              <div className="text-sm font-semibold text-[#0D0F0C]">Jan&ndash;Feb 2027 (TBA)</div>
             </div>
 
-            <div className="bg-white border border-[#e8e6dc] p-4">
+            <div className="bg-white border border-[#E4E8DA] p-4">
               <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#55534d] mb-1">
-                <Clock className="w-3.5 h-3.5 text-[#C04A2B]" />
+                <Clock className="w-3.5 h-3.5 text-[#4E6300]" />
                 <span>Duration</span>
               </div>
-              <div className="text-sm font-semibold text-[#141413]">60&ndash;90 Minutes</div>
+              <div className="text-sm font-semibold text-[#0D0F0C]">60&ndash;90 Minutes</div>
             </div>
 
-            <div className="bg-white border border-[#e8e6dc] p-4">
+            <div className="bg-white border border-[#E4E8DA] p-4">
               <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#55534d] mb-1">
-                <Video className="w-3.5 h-3.5 text-[#C04A2B]" />
+                <Video className="w-3.5 h-3.5 text-[#4E6300]" />
                 <span>Format</span>
               </div>
-              <div className="text-sm font-semibold text-[#141413]">Live Virtual (Free)</div>
+              <div className="text-sm font-semibold text-[#0D0F0C]">Live Virtual (Free)</div>
             </div>
 
-            <div className="bg-white border border-[#e8e6dc] p-4">
+            <div className="bg-white border border-[#E4E8DA] p-4">
               <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#55534d] mb-1">
-                <Mic className="w-3.5 h-3.5 text-[#C04A2B]" />
+                <Mic className="w-3.5 h-3.5 text-[#4E6300]" />
                 <span>Speakers</span>
               </div>
-              <div className="text-sm font-semibold text-[#141413]">QuantaLabs + Guest</div>
+              <div className="text-sm font-semibold text-[#0D0F0C]">QuantaLabs + Guest</div>
             </div>
           </div>
         </div>
@@ -116,11 +116,11 @@ export default function WorkshopsPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-8">
             {/* Session Structure */}
-            <div className="bg-white border border-[#e8e6dc] p-8 shadow-sm">
-              <div className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold mb-2">
+            <div className="bg-white border border-[#E4E8DA] p-8 shadow-sm">
+              <div className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold mb-2">
                 Session Structure
               </div>
-              <h2 className="text-2xl font-display font-medium text-[#141413] mb-6">
+              <h2 className="text-2xl font-display font-medium text-[#0D0F0C] mb-6">
                 What We Will Cover
               </h2>
 
@@ -128,14 +128,14 @@ export default function WorkshopsPage() {
                 {AGENDA.map((item) => (
                   <div
                     key={item.step}
-                    className="pb-5 border-b border-[#e8e6dc] last:border-b-0 last:pb-0 flex items-start gap-4"
+                    className="pb-5 border-b border-[#E4E8DA] last:border-b-0 last:pb-0 flex items-start gap-4"
                   >
-                    <div className="shrink-0 w-12 text-center bg-[#FAF9F5] border border-[#e8e6dc] py-2">
-                      <div className="text-xs font-mono font-bold text-[#C04A2B]">{item.step}</div>
+                    <div className="shrink-0 w-12 text-center bg-[#F6F8F0] border border-[#E4E8DA] py-2">
+                      <div className="text-xs font-mono font-bold text-[#4E6300]">{item.step}</div>
                       <div className="text-[10px] font-mono text-[#55534d]">{item.duration}</div>
                     </div>
                     <div>
-                      <h3 className="text-base font-semibold text-[#141413] mb-1">
+                      <h3 className="text-base font-semibold text-[#0D0F0C] mb-1">
                         {item.title}
                       </h3>
                       <p className="text-sm text-[#4a4843] leading-relaxed">
@@ -148,22 +148,22 @@ export default function WorkshopsPage() {
             </div>
 
             {/* What You Gain */}
-            <div className="bg-white border border-[#e8e6dc] p-8 shadow-sm">
-              <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold mb-2">
+            <div className="bg-white border border-[#E4E8DA] p-8 shadow-sm">
+              <div className="flex items-center gap-2 text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold mb-2">
                 <Users className="w-4 h-4" />
                 <span>Why Attend</span>
               </div>
-              <h2 className="text-2xl font-display font-medium text-[#141413] mb-6">
+              <h2 className="text-2xl font-display font-medium text-[#0D0F0C] mb-6">
                 What You Will Gain
               </h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {OUTCOMES.map((item) => (
-                  <div key={item.title} className="bg-[#FAF9F5] border border-[#e8e6dc] p-5">
+                  <div key={item.title} className="bg-[#F6F8F0] border border-[#E4E8DA] p-5">
                     <div className="flex items-start gap-2.5">
-                      <Check className="w-4 h-4 text-[#C04A2B] shrink-0 mt-0.5" />
+                      <Check className="w-4 h-4 text-[#4E6300] shrink-0 mt-0.5" />
                       <div>
-                        <div className="text-sm font-semibold text-[#141413] mb-1">
+                        <div className="text-sm font-semibold text-[#0D0F0C] mb-1">
                           {item.title}
                         </div>
                         <p className="text-xs text-[#4a4843] leading-relaxed">
@@ -179,11 +179,11 @@ export default function WorkshopsPage() {
 
           {/* Right: Registration Form */}
           <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-32">
-            <div className="bg-white border border-[#e8e6dc] border-t-2 border-t-[#C04A2B] p-8 shadow-sm">
-              <span className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold block mb-2">
+            <div className="bg-white border border-[#E4E8DA] border-t-2 border-t-[#4E6300] p-8 shadow-sm">
+              <span className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold block mb-2">
                 Notify Me
               </span>
-              <h2 className="text-2xl font-display font-medium text-[#141413] mb-2">
+              <h2 className="text-2xl font-display font-medium text-[#0D0F0C] mb-2">
                 Reserve Your Spot
               </h2>
               <p className="text-sm text-[#4a4843] mb-6 leading-relaxed">
@@ -192,8 +192,8 @@ export default function WorkshopsPage() {
               <WorkshopWaitlistForm />
             </div>
 
-            <div className="bg-[#141413] text-white border border-[#C04A2B] p-6">
-              <div className="text-[11px] font-mono uppercase tracking-widest text-[#C04A2B] font-semibold mb-2">
+            <div className="bg-[#0D0F0C] text-white border border-[#4E6300] p-6">
+              <div className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold mb-2">
                 Guest Speaker Format
               </div>
               <p className="text-xs text-gray-300 leading-relaxed">

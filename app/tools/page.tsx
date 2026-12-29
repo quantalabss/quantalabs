@@ -13,34 +13,35 @@ export default function ToolsPage() {
     filter === "All" ? TOOLS : TOOLS.filter((t) => t.category === filter);
 
   return (
-    <section className="pt-32 sm:pt-36 pb-20">
+    <section className="pt-32 sm:pt-36 pb-20 bg-white text-[#0D0F0C]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
           <div className="max-w-3xl">
-            <span className="text-[11px] font-mono text-[#C04A2B] uppercase tracking-[0.2em] block mb-4 font-semibold">
-              Tools Directory
-            </span>
-            <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#141413] mb-5">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F6F8F0] border border-[#E4E8DA] mb-5">
+              <span className="w-2 h-2 rounded-full bg-[#D9F94C] ring-2 ring-[#4E6300]/20" />
+              <span className="text-[11px] font-mono text-[#4A4F44] uppercase tracking-[0.2em] font-medium">
+                Tools Directory
+              </span>
+            </div>
+            <h1 className="text-4xl sm:text-5xl font-display font-light tracking-tight text-[#0D0F0C] mb-5">
               Tools &amp; Software
             </h1>
-            <p className="text-lg text-[#4a4843] leading-relaxed">
+            <p className="text-lg text-[#4A4F44] leading-relaxed">
               Quantum computing software and post-quantum security tools built by QuantaLabs.
             </p>
           </div>
 
-          <div className="inline-flex border border-[#141413] bg-white self-start">
+          <div className="inline-flex p-1.5 rounded-full border border-[#E4E8DA] bg-[#F6F8F0] self-start">
             {(["All", "Quantum Computing", "Post-Quantum Security"] as const).map(
-              (tab, idx) => (
+              (tab) => (
                 <button
                   key={tab}
                   type="button"
                   onClick={() => setFilter(tab)}
-                  className={`px-4 py-2.5 font-mono text-xs uppercase tracking-wider transition-colors cursor-pointer ${
-                    idx > 0 ? "border-l border-[#141413]" : ""
-                  } ${
+                  className={`px-4 py-2 rounded-full font-mono text-xs uppercase tracking-wider transition-colors cursor-pointer ${
                     filter === tab
-                      ? "bg-[#141413] text-white"
-                      : "text-[#141413] hover:bg-[#FAF9F5]"
+                      ? "bg-[#D9F94C] text-[#0D0F0C] font-medium shadow-xs"
+                      : "text-[#4A4F44] hover:text-[#0D0F0C]"
                   }`}
                 >
                   {tab}
@@ -54,40 +55,40 @@ export default function ToolsPage() {
           {filtered.map((tool) => (
             <div
               key={tool.id}
-              className="bg-white border border-[#e8e6dc] border-t-2 border-t-[#C04A2B] hover:border-[#C04A2B] transition-colors p-8 flex flex-col justify-between shadow-sm"
+              className="bg-white rounded-3xl border border-[#E4E8DA] hover:border-[#0D0F0C]/30 transition-colors p-8 flex flex-col justify-between shadow-sm"
             >
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-5">
-                  <span className="text-[11px] font-mono uppercase tracking-[0.18em] text-[#C04A2B] font-semibold">
+                  <span className="text-[11px] font-mono uppercase tracking-[0.18em] text-[#4E6300] font-semibold">
                     {tool.category}
                   </span>
-                  <span className="text-[11px] font-mono uppercase tracking-wider px-2.5 py-0.5 border border-[#e8e6dc] text-[#4a4843] bg-[#FAF9F5]">
+                  <span className="text-[11px] font-mono uppercase tracking-wider px-3 py-1 rounded-full bg-[#F4FAD2] border border-[#D9F94C] text-[#0D0F0C] font-medium">
                     {tool.status}
                   </span>
                 </div>
 
-                <h2 className="text-2xl font-display font-medium text-[#141413] mb-3">
+                <h2 className="text-2xl font-display font-light text-[#0D0F0C] mb-3">
                   {tool.name}
                 </h2>
 
-                <p className="text-base text-[#4a4843] leading-relaxed mb-6">
+                <p className="text-base text-[#4A4F44] leading-relaxed mb-6">
                   {tool.description}
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-[#e8e6dc]">
+              <div className="pt-5 border-t border-[#E4E8DA]">
                 {tool.link ? (
                   <a
                     href={tool.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#141413] hover:text-[#C04A2B] transition-colors"
+                    className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#F6F8F0] font-mono text-xs uppercase tracking-widest text-[#0D0F0C] hover:bg-[#D9F94C] transition-colors"
                   >
                     <span>{tool.linkLabel ?? "Open"}</span>
                     <ArrowUpRight className="w-4 h-4" />
                   </a>
                 ) : (
-                  <span className="font-mono text-xs uppercase tracking-widest text-[#55534d]">
+                  <span className="font-mono text-xs uppercase tracking-widest text-[#5E6457]">
                     {tool.status}
                   </span>
                 )}
