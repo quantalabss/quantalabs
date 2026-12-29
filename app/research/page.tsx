@@ -92,7 +92,7 @@ export default function ResearchPage() {
 
         {/* Page Header */}
         <div className="mb-16 pb-10 border-b border-[#E4E8DA]">
-          <h1 className="text-5xl md:text-7xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.05]">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.05] break-words">
             Theory into <span className="text-[#4E6300]">production.</span>
           </h1>
           <p className="mt-6 text-lg text-[#4A4F44] max-w-2xl font-normal leading-relaxed">

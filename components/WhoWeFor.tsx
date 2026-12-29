@@ -229,7 +229,7 @@ const STANDARD_LOGOS: StandardLogo[] = [
 export default function WhoWeFor() {
   return (
     <section className="py-20 sm:py-24 bg-transparent relative">
-      <div className="absolute top-1/3 -left-24 w-[520px] h-[320px] bg-[#D9F94C]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/3 left-0 w-[min(520px,100vw)] h-[320px] bg-[#D9F94C]/10 rounded-full blur-3xl pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="mb-12 max-w-2xl">

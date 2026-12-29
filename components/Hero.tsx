@@ -83,7 +83,7 @@ function AsciiWaveArt() {
   }, []);
 
   return (
-    <pre className="font-mono text-[9px] leading-[9px] sm:text-[10px] sm:leading-[10px] md:text-[11px] md:leading-[11px] lg:text-[12px] lg:leading-[12.5px] text-[#4E6300] font-medium tracking-widest whitespace-pre opacity-85 select-none">
+    <pre className="font-mono text-[5.5px] leading-[6px] xs:text-[6.5px] xs:leading-[7px] sm:text-[10px] sm:leading-[10px] md:text-[11px] md:leading-[11px] lg:text-[12px] lg:leading-[12.5px] text-[#4E6300] font-medium tracking-normal sm:tracking-widest whitespace-pre opacity-85 select-none max-w-full overflow-hidden">
       {art}
     </pre>
   );
@@ -91,22 +91,22 @@ function AsciiWaveArt() {
 
 export default function Hero() {
   return (
-    <section className="relative bg-transparent text-[#0D0F0C] pt-28 sm:pt-32 lg:pt-36 pb-14 sm:pb-20 font-sans">
+    <section className="relative bg-transparent text-[#0D0F0C] pt-24 sm:pt-32 lg:pt-36 pb-12 sm:pb-20 font-sans">
       {/* Soft radial lemon glow positioned away from top edge */}
-      <div className="absolute top-12 right-6 w-[600px] h-[380px] bg-[#D9F94C]/18 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute top-12 right-0 w-[min(600px,100vw)] h-[340px] bg-[#D9F94C]/18 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+        <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-16">
 
           {/* Left: Headline & Copy */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="w-full lg:w-[56%] text-center lg:text-left flex flex-col items-center lg:items-start"
+            className="w-full min-w-0 lg:w-[56%] text-center lg:text-left flex flex-col items-center lg:items-start"
           >
-            <div className="max-w-3xl">
-              <h1 className="text-4xl sm:text-6xl lg:text-[4.5rem] font-display font-light tracking-[-0.03em] text-[#0D0F0C] mb-6 leading-[1.06]">
+            <div className="max-w-3xl w-full">
+              <h1 className="text-[2.25rem] sm:text-6xl lg:text-[4.5rem] font-display font-light tracking-[-0.03em] text-[#0D0F0C] mb-5 sm:mb-6 leading-[1.08] break-words">
                 Quantum Computing{" "}
                 <span className="text-[#4E6300]">&amp;</span>{" "}
                 Security.
@@ -139,9 +139,9 @@ export default function Hero() {
             initial={{ opacity: 0, scale: 0.96, y: 16 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
-            className="w-full lg:w-[44%] flex justify-center lg:justify-end"
+            className="w-full min-w-0 lg:w-[44%] flex justify-center lg:justify-end"
           >
-            <div className="w-full max-w-lg aspect-[4/3] rounded-3xl bg-[#F6F8F0] border border-[#E4E8DA] shadow-sm p-6 sm:p-8 relative overflow-hidden group flex items-center justify-center">
+            <div className="w-full max-w-lg aspect-[4/3] rounded-3xl bg-[#F6F8F0] border border-[#E4E8DA] shadow-sm p-4 sm:p-8 relative overflow-hidden group flex items-center justify-center">
               <div className="absolute -bottom-12 -right-12 w-56 h-56 rounded-full bg-[#D9F94C]/35 blur-2xl pointer-events-none"></div>
 
               <div className="relative z-10 overflow-hidden w-full h-full flex items-center justify-center bg-transparent">

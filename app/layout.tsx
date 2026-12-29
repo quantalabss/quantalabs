@@ -100,10 +100,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${plusJakarta.variable} ${jetbrainsMono.variable} h-full scroll-smooth`}>
+    <html lang="en" className={`${spaceGrotesk.variable} ${plusJakarta.variable} ${jetbrainsMono.variable} h-full scroll-smooth overflow-x-clip`}>
       <body className="min-h-full flex flex-col bg-white text-[#0D0F0C] font-sans antialiased overflow-x-clip selection:bg-[#D9F94C] selection:text-[#0D0F0C]">
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main className="flex-1 w-full overflow-x-clip">{children}</main>
         <Footer />
         <CookieBanner />
         <Analytics />

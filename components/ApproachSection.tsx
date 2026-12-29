@@ -17,7 +17,7 @@ export default function ApproachSection() {
         {/* Asymmetric Bento Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Featured Wide Card (7 Cols) */}
-          <div className="lg:col-span-7 bg-white border border-[#E4E8DA] rounded-3xl p-8 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden">
+          <div className="lg:col-span-7 min-w-0 bg-white border border-[#E4E8DA] rounded-3xl p-6 sm:p-10 shadow-sm flex flex-col justify-between relative overflow-hidden">
             <div className="absolute -bottom-16 -right-16 w-64 h-64 rounded-full bg-[#D9F94C]/20 blur-3xl pointer-events-none" />
 
             <div className="relative z-10">
@@ -50,7 +50,7 @@ export default function ApproachSection() {
           </div>
 
           {/* Right 5 Cols: Stacked Complementary Cards */}
-          <div className="lg:col-span-5 flex flex-col gap-6">
+          <div className="lg:col-span-5 min-w-0 flex flex-col gap-6">
             <div className="bg-white border border-[#E4E8DA] rounded-3xl p-7 sm:p-8 shadow-sm flex-1 flex flex-col justify-between hover:border-[#0D0F0C]/25 transition-colors">
               <div>
                 <div className="mb-3">

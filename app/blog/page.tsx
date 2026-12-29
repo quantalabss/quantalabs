@@ -27,7 +27,7 @@ export default function BlogIndex() {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 border-b border-[#E4E8DA] pb-10">
             <div className="max-w-3xl">
-              <h1 className="text-5xl md:text-7xl font-display font-light tracking-tight mb-6 leading-[1.05] text-[#0D0F0C]">
+              <h1 className="text-4xl sm:text-5xl md:text-7xl font-display font-light tracking-tight mb-6 leading-[1.05] text-[#0D0F0C] break-words">
                 The <span className="text-[#4E6300]">QuantaLabs</span> Blog.
               </h1>
               <p className="text-lg md:text-xl text-[#4A4F44] font-normal leading-relaxed">

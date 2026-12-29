@@ -155,8 +155,8 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20 gap-6">
           {/* 1. Logo */}
-          <div className="flex-shrink-0 flex items-center">
-            <Link href="/" className="flex items-center gap-2.5 group">
+          <div className="flex-shrink-0 flex items-center min-w-0">
+            <Link href="/" className="flex items-center gap-2 sm:gap-2.5 group">
               <svg
                 width="40"
                 height="40"
@@ -164,7 +164,7 @@ export default function Navbar() {
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
                 aria-hidden="true"
-                className="flex-shrink-0 transition-transform duration-300 group-hover:scale-105"
+                className="w-8 h-8 sm:w-10 sm:h-10 flex-shrink-0 transition-transform duration-300 group-hover:scale-105"
               >
                 <path
                   d="M383.351 303.907C431.361 192.364 590.333 194.748 634.978 307.681L693.104 454.72C698.647 468.74 706.468 481.749 716.251 493.22L790.372 580.129C870.165 673.688 794.838 816.711 672.55 803.839L528.079 788.631C518.553 787.628 508.947 787.628 499.421 788.631L341.991 805.203C221.482 817.888 145.708 678.634 221.809 584.336L297.536 490.501C305.358 480.809 311.821 470.094 316.745 458.654L383.351 303.907Z"
@@ -178,7 +178,7 @@ export default function Navbar() {
                   fill="#D9F94C"
                 />
               </svg>
-              <span className="text-2xl font-display font-normal tracking-tight text-[#0D0F0C]">
+              <span className="text-xl sm:text-2xl font-display font-normal tracking-tight text-[#0D0F0C]">
                 Quantalabs<span className="text-[#4E6300]">.</span>
               </span>
             </Link>

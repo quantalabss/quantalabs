@@ -81,6 +81,12 @@ body {
   animation: fadeIn 0.8s ease-out forwards;
 }
 
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 @media (max-width: 640px) {
   html { font-size: 14px; }
   * { -webkit-tap-highlight-color: transparent; }

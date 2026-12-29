@@ -15,7 +15,7 @@ export default function ProductsShowcase() {
       id="products"
       className="py-20 sm:py-24 bg-transparent text-[#0D0F0C] font-sans relative"
     >
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[680px] h-[340px] bg-[#D9F94C]/12 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(680px,100vw)] h-[340px] bg-[#D9F94C]/12 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
@@ -38,7 +38,7 @@ export default function ProductsShowcase() {
         {/* Interactive Split Stage */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* Left 4 cols: Practice Selector */}
-          <div className="lg:col-span-4 flex flex-col gap-4">
+          <div className="lg:col-span-4 min-w-0 flex flex-col gap-4">
             <button
               type="button"
               onClick={() => setActive("quantum")}
@@ -105,7 +105,7 @@ export default function ProductsShowcase() {
           </div>
 
           {/* Right 8 cols: Animated Detail Stage */}
-          <div className="lg:col-span-8 bg-white border border-[#E4E8DA] rounded-3xl p-8 sm:p-11 shadow-sm flex flex-col justify-between relative overflow-hidden">
+          <div className="lg:col-span-8 min-w-0 bg-white border border-[#E4E8DA] rounded-3xl p-6 sm:p-11 shadow-sm flex flex-col justify-between relative overflow-hidden">
             <AnimatePresence mode="wait">
               {active === "quantum" ? (
                 <motion.div

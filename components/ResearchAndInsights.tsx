@@ -58,7 +58,7 @@ export default function ResearchAndInsights() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
           {/* Left 7 Cols: QEC Research + Papers (Clean White) */}
-          <div className="lg:col-span-7 bg-white rounded-3xl border border-[#E4E8DA] shadow-sm overflow-hidden flex flex-col justify-between">
+          <div className="lg:col-span-7 min-w-0 bg-white rounded-3xl border border-[#E4E8DA] shadow-sm overflow-hidden flex flex-col justify-between">
             {/* QEC Research Row */}
             <div className="p-7 sm:p-8 border-b border-[#E4E8DA] bg-white">
               <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
@@ -114,7 +114,7 @@ export default function ResearchAndInsights() {
           {featuredPost && (
             <Link
               href={`/blog/${featuredPost.slug}`}
-              className="lg:col-span-5 group block"
+              className="lg:col-span-5 min-w-0 group block"
             >
               <article className="h-full bg-white rounded-3xl border border-[#E4E8DA] shadow-sm hover:border-[#0D0F0C]/30 hover:shadow-md transition-all overflow-hidden flex flex-col">
                 <div className="relative h-56 sm:h-64 overflow-hidden bg-[#F6F8F0]">

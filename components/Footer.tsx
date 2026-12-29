@@ -19,7 +19,7 @@ const LinkedinIcon = ({ className }: { className?: string }) => (
 export default function Footer() {
   return (
     <footer className="bg-transparent pt-20 pb-10 text-[#0D0F0C] font-sans relative">
-      <div className="absolute bottom-0 left-1/4 w-[600px] h-[260px] bg-[#D9F94C]/12 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[min(600px,100vw)] h-[260px] bg-[#D9F94C]/12 rounded-full blur-3xl pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-10 lg:gap-8 mb-16">
