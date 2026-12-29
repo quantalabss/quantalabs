@@ -67,7 +67,7 @@ export default function ProductsShowcase() {
                     active === "quantum" ? "bg-[#7FA000]" : "bg-[#D6DCC8]"
                   }`}
                 />
-                <span>QSynx: Releasing soon</span>
+                <span>QSynx: Open Source (v0.1.0)</span>
               </div>
             </button>
 
@@ -122,7 +122,7 @@ export default function ProductsShowcase() {
                         Quantum Computing Practice
                       </span>
                       <span className="text-xs font-mono px-3 py-1 rounded-full bg-[#F4FAD2] border border-[#D9F94C] text-[#4E6300] font-medium">
-                        Apache-2.0 &middot; Releasing soon
+                        Apache-2.0 &middot; v0.1.0
                       </span>
                     </div>
 

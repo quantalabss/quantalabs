@@ -29,14 +29,14 @@ export default function WorkPage() {
                 Quantum Computing
               </h2>
               <span className="text-xs font-mono uppercase px-3.5 py-1 rounded-full bg-[#D9F94C] text-[#0D0F0C] font-medium">
-                Releasing soon &middot; Research
+                Open Source &middot; Research
               </span>
             </div>
             <p className="text-base text-[#4A4F44] leading-relaxed mb-5">
               We build logical-level quantum compilation software and study fault-tolerant decoding so quantum programs can be compiled cleanly and verified reliably.
             </p>
             <ul className="space-y-2.5 text-base text-[#4A4F44] leading-relaxed mb-6">
-              <li>&bull; <strong className="text-[#0D0F0C] font-medium">QSynx:</strong> A Clifford+T circuit compiler written in Rust with OpenQASM 2.0/3.0 support, Python bindings, and built-in equivalence checks across 26 circuits (Releasing soon).</li>
+              <li>&bull; <strong className="text-[#0D0F0C] font-medium">QSynx:</strong> A Clifford+T circuit compiler written in Rust with OpenQASM 2.0/3.0 support, Python bindings, and built-in equivalence checks across 26 circuits (Apache-2.0, v0.1.0).</li>
               <li>&bull; <strong className="text-[#0D0F0C] font-medium">Quantum Error Correction (research):</strong> Decoding under noisy conditions (In research).</li>
             </ul>
             <div className="flex flex-wrap gap-4 text-xs font-mono pt-4 border-t border-[#E4E8DA]">

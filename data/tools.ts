@@ -19,8 +19,9 @@ export const TOOLS: ToolEntry[] = [
     description:
       "A Clifford+T circuit compiler written in Rust for OpenQASM 2.0/3.0 circuits, with Python bindings and built-in equivalence verification.",
     category: "Quantum Computing",
-    status: "Releasing soon",
-    link: null,
+    status: "Open Source",
+    link: "https://github.com/quantalabss/qsynx",
+    linkLabel: "GitHub",
   },
   {
     id: "qec-research",

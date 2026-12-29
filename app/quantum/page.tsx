@@ -29,7 +29,7 @@ export default function QuantumPage() {
             <div>
               <div className="flex items-center justify-between gap-3 mb-6">
                 <span className="text-xs font-mono uppercase tracking-widest px-3.5 py-1 rounded-full bg-[#D9F94C] text-[#0D0F0C] font-medium">
-                  Releasing soon
+                  Open Source
                 </span>
                 <span className="text-xs font-mono uppercase tracking-wider text-[#5E6457]">
                   Apache-2.0 &middot; Rust + Python
@@ -58,9 +58,15 @@ export default function QuantumPage() {
             </div>
 
             <div className="pt-5 border-t border-[#E4E8DA] flex flex-wrap items-center justify-between gap-4">
-              <span className="text-xs font-mono uppercase tracking-wider text-[#5E6457]">
-                v0.1.0 &middot; Releasing soon
-              </span>
+              <a
+                href="https://github.com/quantalabss/qsynx"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#D9F94C] font-mono text-xs uppercase tracking-widest text-[#0D0F0C] font-medium hover:bg-[#0D0F0C] hover:text-[#D9F94C] transition-colors"
+              >
+                <span>GitHub (v0.1.0)</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </a>
               <Link
                 href="/tools"
                 className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#F6F8F0] border border-[#E4E8DA] font-mono text-xs uppercase tracking-widest text-[#0D0F0C] hover:bg-[#D9F94C] hover:border-[#D9F94C] transition-colors"
