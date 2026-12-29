@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Contact",
   alternates: { canonical: "/contact" },
   description:
-    "Get in touch with QuantaLabs for CBOM discovery, post-quantum cryptography migration, cloud security hardening, or developer training.",
+    "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
 };
 
 export default function ContactPage() {

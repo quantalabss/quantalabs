@@ -265,6 +265,21 @@ export default function WhoWeFor() {
             </div>
           ))}
         </div>
+
+        {/* Quantum & Verification Badges */}
+        <div className="grid grid-cols-2 md:grid-cols-4 border-l border-b border-[#e8e6dc] bg-[#FAF9F5]">
+          {[
+            { label: "OpenQASM 2.0 / 3.0", sub: "Clifford+T IR & Parsing" },
+            { label: "Rust + PyO3", sub: "QSynx & QuantaCipher Core" },
+            { label: "26-Circuit Suite", sub: "Reproducible QSynx Benchmarks" },
+            { label: "220 NIST ACVP Vectors", sub: "FIPS 203 / 204 Verification" },
+          ].map((badge) => (
+            <div key={badge.label} className="p-5 border-r border-[#e8e6dc]">
+              <div className="text-xs font-mono font-semibold text-[#141413]">{badge.label}</div>
+              <div className="text-[11px] font-mono text-[#55534d] mt-1">{badge.sub}</div>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

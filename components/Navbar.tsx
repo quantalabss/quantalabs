@@ -21,8 +21,14 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   {
     name: "Products",
-    href: "https://www.quantacipher.com",
+    href: "/tools",
     dropdown: [
+      {
+        title: "Quantum Computing",
+        description: "QSynx Clifford+T compiler & QEC research",
+        href: "/quantum",
+        badge: "quantum",
+      },
       {
         title: "QuantaCipher",
         description: "CBOM discovery, PQC migration, monitoring & compliance",
@@ -35,12 +41,24 @@ const NAV_ITEMS: NavItem[] = [
         href: "https://www.quantacipher.com/products/5g",
         badge: "telecom",
       },
+      {
+        title: "Tools Directory",
+        description: "All quantum computing and PQC tools",
+        href: "/tools",
+        badge: "tools",
+      },
     ],
   },
   {
     name: "Services",
     href: "/services",
     dropdown: [
+      {
+        title: "PQC Practice",
+        description: "Layer-wise CBOM discovery, FIPS 203/204 migration & compliance",
+        href: "/pqc",
+        badge: "pqc",
+      },
       {
         title: "PQC Migration",
         description: "Turnkey FIPS 203/204 transition via QuantaCipher",

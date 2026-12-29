@@ -47,7 +47,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-xs text-[#4a4843] font-mono leading-relaxed tracking-wider uppercase max-w-sm mb-8">
-              Quantum &amp; AI Lab. Post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.
+              Quantum &amp; AI Lab. Quantum computing and post-quantum cryptography.
             </p>
 
             <div className="flex flex-col mb-8 gap-5">
@@ -96,6 +96,12 @@ export default function Footer() {
             <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Products</h4>
             <ul className="space-y-6">
               <li>
+                <Link href="/quantum" className="block group">
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Quantum Computing</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">QSynx compiler &amp; QEC research.</div>
+                </Link>
+              </li>
+              <li>
                 <a href="https://www.quantacipher.com" target="_blank" rel="noopener noreferrer" className="block group">
                   <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">QuantaCipher</div>
                   <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">CBOM discovery, PQC migration, monitoring &amp; compliance.</div>
@@ -106,6 +112,12 @@ export default function Footer() {
                   <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">5G PQC Suite</div>
                   <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">Telecom SUCI, SBA, SEPP &amp; CBOM security modules.</div>
                 </a>
+              </li>
+              <li>
+                <Link href="/tools" className="block group">
+                  <div className="text-sm text-[#141413] group-hover:text-[#C04A2B] transition-colors font-medium mb-1">Tools Directory</div>
+                  <div className="text-xs text-[#4a4843] leading-relaxed group-hover:text-[#141413] transition-colors">All quantum &amp; PQC tools.</div>
+                </Link>
               </li>
             </ul>
           </div>
@@ -140,6 +152,8 @@ export default function Footer() {
             <h4 className="text-[11px] uppercase font-mono tracking-[0.2em] text-[#55534d] mb-6 font-semibold">Company</h4>
             <ul className="space-y-4">
               <li><Link href="/company" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">About Us</Link></li>
+              <li><Link href="/pqc" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">PQC Practice</Link></li>
+              <li><Link href="/work" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Work</Link></li>
               <li><Link href="/research" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Research</Link></li>
               <li><Link href="/workshops" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Workshops</Link></li>
               <li><Link href="/blog" className="block text-sm text-[#4a4843] hover:text-[#C04A2B] transition-colors font-medium">Blog</Link></li>

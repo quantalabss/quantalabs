@@ -6,11 +6,11 @@ import { Plus, Minus } from "lucide-react";
 const homeFaqs = [
   {
     q: "What does QuantaLabs do?",
-    a: "QuantaLabs Private Limited is a Quantum & AI Lab in Coimbatore, India building QuantaCipher, an AI-assisted platform for CycloneDX 1.6 CBOM discovery, NIST FIPS 203/204 post-quantum cryptography migration, drift monitoring, and compliance, alongside cloud security engineering and open CBOM benchmarking (cbom-index).",
+    a: "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher. QuantaLabs Private Limited is a Quantum & AI Lab in Coimbatore, India building QuantaCipher, an AI-assisted platform for CycloneDX 1.6 CBOM discovery, NIST FIPS 203/204 post-quantum cryptography migration, drift monitoring, and compliance, alongside cloud security engineering and open CBOM benchmarking (cbom-index).",
   },
   {
-    q: "How does QuantaLabs' PQC migration process work?",
-    a: "We follow a 4-step workflow: first, scan dependencies, source code, configs, and keys to build a layer-wise CycloneDX 1.6 CBOM; second, rank Harvest Now, Decrypt Later risks; third, migrate priority workloads to hybrid ML-KEM and ML-DSA without downtime; and fourth, monitor cryptographic drift and export compliance evidence.",
+    q: "What is QSynx and what is your quantum error correction research?",
+    a: "QSynx is a Clifford+T circuit compiler written in Rust (releasing soon). Alongside QSynx, our Quantum Error Correction research focuses on decoding under noisy conditions.",
   },
   {
     q: "How does QuantaCipher work and can it run offline?",

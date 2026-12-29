@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Work",
   alternates: { canonical: "/work" },
   description:
-    "QuantaCipher post-quantum security platform: AI-assisted layer-wise CBOM discovery, FIPS 203/204 encryption and signing APIs, monitoring, and compliance.",
+    "QSynx Clifford+T circuit compiler, quantum error correction research, and QuantaCipher post-quantum security platform.",
 };
 
 export default function WorkPage() {
@@ -21,14 +21,27 @@ export default function WorkPage() {
             </span>
           </div>
           <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#141413] mb-4">
-            QuantaCipher &amp; PQC Engineering
+            Quantum Computing &amp; PQC Engineering
           </h1>
           <p className="text-base sm:text-lg text-gray-600 max-w-2xl leading-relaxed">
-            Verified implementation scope, NIST ACVP vector testing, and independent audit status.
+            Quantum compilation software, quantum error correction research, NIST ACVP vector testing, and independent audit status.
           </p>
         </div>
 
         <div className="space-y-8">
+          <section id="quantum-computing" className="bg-white border border-[#e8e6dc] p-8 shadow-sm scroll-mt-24">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h2 className="text-2xl font-display font-medium text-[#141413]">Quantum Computing</h2>
+              <span className="text-[10px] font-mono uppercase px-2.5 py-1 bg-[#FAF9F5] border border-[#e8e6dc] text-[#C04A2B]">
+                Releasing soon · Research
+              </span>
+            </div>
+            <ul className="space-y-2 text-sm text-gray-600 leading-relaxed">
+              <li>• QSynx: a Clifford+T circuit compiler written in Rust (Releasing soon).</li>
+              <li>• Quantum Error Correction (research): decoding under noisy conditions.</li>
+            </ul>
+          </section>
+
           <section id="quantacipher" className="bg-white border border-[#e8e6dc] p-8 shadow-sm scroll-mt-24">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
               <h2 className="text-2xl font-display font-medium text-[#141413]">QuantaCipher</h2>

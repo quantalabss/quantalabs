@@ -16,7 +16,7 @@ import {
 export const metadata: Metadata = {
   title: "Company",
   description:
-    "QuantaLabs Private Limited is a Quantum & AI Lab in Coimbatore building QuantaCipher for AI-assisted post-quantum cryptography migration, CBOM discovery, and cloud security.",
+    "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
   alternates: { canonical: "/company" },
 };
 

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Research",
   alternates: { canonical: "/research" },
   description:
-    "Applied research on lattice-based cryptography, ZKPs, and PQC migration strategies.",
+    "Applied research in quantum error correction, quantum computing software, lattice-based cryptography, and PQC migration.",
 };
 
 const PAPERS = [

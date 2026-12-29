@@ -16,31 +16,31 @@ const ogImage = "/seo/image.png";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "QuantaLabs | Quantum & AI Lab",
+    absolute: "QuantaLabs | Quantum Computing & Post-Quantum Security",
   },
   description:
-    "Post-quantum cryptography (PQC) migration, CycloneDX 1.6 CBOM discovery with QuantaCipher, cloud security hardening, and free developer PQC training.",
+    "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "QuantaLabs | Post-Quantum Cryptography & Cloud Security",
+    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "Post-quantum cryptography (PQC) migration, CycloneDX 1.6 CBOM discovery with QuantaCipher, cloud security hardening, and free developer PQC training.",
+      "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
     url: siteUrl,
     images: [
       {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: "QuantaLabs | Post-Quantum Cryptography & Cloud Security",
+        alt: "QuantaLabs | Quantum Computing & Post-Quantum Security",
       },
     ],
   },
   twitter: {
-    title: "QuantaLabs | Post-Quantum Cryptography & Cloud Security",
+    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "Post-quantum cryptography (PQC) migration, CycloneDX 1.6 CBOM discovery with QuantaCipher, cloud security hardening, and free developer PQC training.",
+      "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
     images: [ogImage],
   },
 };
@@ -58,7 +58,7 @@ const jsonLd = {
         url: "https://www.quantalabs.cc/logo.png",
       },
       description:
-        "QuantaLabs Private Limited builds QuantaCipher for CBOM discovery and post-quantum cryptography migration, alongside cloud security hardening and free PQC developer training.",
+        "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
       foundingDate: "2026-05",
       foundingLocation: {
         "@type": "Place",

@@ -23,11 +23,11 @@ const ogImage = "/seo/image.png";
 
 export const metadata: Metadata = {
   title: {
-    default: "QuantaLabs | Quantum & AI Lab",
+    default: "QuantaLabs | Quantum Computing & Post-Quantum Security",
     template: "%s | QuantaLabs",
   },
   description:
-    "QuantaLabs is a Quantum & AI Lab building QuantaCipher, an all-in-one AI-assisted platform for post-quantum cryptography migration, CBOM discovery, monitoring, and compliance.",
+    "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
   keywords: [
     "Quantum & AI Lab",
     "Post-Quantum Cryptography",
@@ -52,23 +52,23 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://www.quantalabs.cc",
     siteName: "QuantaLabs",
-    title: "QuantaLabs | Quantum & AI Lab",
+    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
+      "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
     images: [
       {
         url: "/seo/image.png",
         width: 1200,
         height: 630,
-        alt: "QuantaLabs | Quantum & AI Lab",
+        alt: "QuantaLabs | Quantum Computing & Post-Quantum Security",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "QuantaLabs | Quantum & AI Lab",
+    title: "QuantaLabs | Quantum Computing & Post-Quantum Security",
     description:
-      "We use AI to defend quantum-safe security. Discover, migrate, monitor, and stay compliant with QuantaCipher.",
+      "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
     images: ["/seo/image.png"],
     creator: "@quantalabss",
   },

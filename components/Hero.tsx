@@ -104,31 +104,29 @@ export default function Hero() {
                 Quantum &amp; AI Lab
               </span>
               <h1 className="text-4xl sm:text-6xl lg:text-[4.5rem] font-display font-medium tracking-[-0.025em] text-[#141413] mb-6 leading-[1.04]">
-                Quantum-Safe Security<span className="text-[#C04A2B]">,</span>
+                Quantum Computing <span className="text-[#C04A2B]">&amp;</span>
                 <br />
-                <span className="text-[#C04A2B]">AI-Defended.</span>
+                <span className="text-[#C04A2B]">Post-Quantum Security.</span>
               </h1>
             </div>
 
             <p className="text-lg sm:text-xl text-[#4a4843] leading-relaxed font-normal max-w-2xl mb-9">
-              AI-assisted, layer-wise Cryptographic Bill of Materials (CBOM) discovery first, then NIST PQC migration, continuous monitoring, and compliance with QuantaCipher.
+              We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-              <a
-                href="https://www.quantacipher.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center justify-center gap-2 px-8 py-4 bg-transparent text-[#141413] border border-[#141413] font-mono text-xs uppercase tracking-widest hover:bg-[#141413] hover:text-white transition-all shadow-sm"
-              >
-                <span>Explore QuantaCipher</span>
-                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
               <Link
-                href="/services/pqc-migration"
+                href="/quantum"
                 className="group flex items-center justify-center gap-2 px-8 py-4 bg-[#C04A2B] text-white font-mono text-xs uppercase tracking-widest hover:bg-[#141413] transition-all shadow-md"
               >
-                <span>PQC Migration</span>
+                <span>Explore Quantum</span>
+              </Link>
+              <Link
+                href="/pqc"
+                className="group flex items-center justify-center gap-2 px-8 py-4 bg-transparent text-[#141413] border border-[#141413] font-mono text-xs uppercase tracking-widest hover:bg-[#141413] hover:text-white transition-all shadow-sm"
+              >
+                <span>Explore PQC</span>
+                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
             </div>
           </div>
