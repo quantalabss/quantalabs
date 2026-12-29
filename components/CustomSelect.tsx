@@ -66,8 +66,8 @@ export default function CustomSelect({
           open
             ? "bg-white border-[#4E6300]"
             : error
-              ? "bg-[#F6F8F0] border-red-500"
-              : "bg-[#F6F8F0] border-[#E4E8DA] hover:border-[#4E6300]/60"
+              ? "bg-white border-red-500"
+              : "bg-white border-[#E4E8DA] hover:border-[#4E6300]/60"
         }`}
       >
         <span className={selectedOption ? "text-[#0D0F0C] truncate pr-2" : "text-gray-400 truncate pr-2"}>
@@ -94,8 +94,8 @@ export default function CustomSelect({
                 }}
                 className={`w-full text-left px-4 py-3 border-b border-[#E4E8DA] last:border-b-0 flex items-start justify-between gap-3 transition-colors cursor-pointer ${
                   selected
-                    ? "bg-[#F6F8F0] border-l-2 border-l-[#4E6300]"
-                    : "hover:bg-[#F6F8F0]"
+                    ? "bg-white border-l-2 border-l-[#4E6300]"
+                    : "hover:bg-white"
                 }`}
               >
                 <div>

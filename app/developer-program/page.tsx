@@ -42,7 +42,7 @@ export default function DeveloperProgramPage() {
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#0D0F0C] leading-[1.1] mb-4">
+          <h1 className="text-4xl sm:text-5xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.1] mb-4">
             Train your developers for <span className="text-[#4E6300]">post-quantum migration.</span>
           </h1>
 
@@ -54,8 +54,8 @@ export default function DeveloperProgramPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left: Curriculum & Terms Link */}
           <div className="lg:col-span-5 space-y-8">
-            <div className="bg-white border border-[#E4E8DA] p-8 shadow-sm">
-              <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-6">
+            <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-sm">
+              <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-6">
                 What Your Team Learns
               </h2>
               <ul className="space-y-5">
@@ -96,7 +96,7 @@ export default function DeveloperProgramPage() {
 
           {/* Right: Registration Form */}
           <div className="lg:col-span-7 bg-white border border-[#E4E8DA] border-t-2 border-t-[#4E6300] p-8 sm:p-10 shadow-sm">
-            <h2 className="text-2xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-2xl font-display font-light text-[#0D0F0C] mb-2">
               Enroll Yourself or Your Team
             </h2>
             <p className="text-sm text-[#4a4843] mb-8">
@@ -112,7 +112,7 @@ export default function DeveloperProgramPage() {
             <span className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold block mb-2">
               Program Curriculum
             </span>
-            <h2 className="text-2xl sm:text-3xl font-display font-medium text-[#0D0F0C]">
+            <h2 className="text-2xl sm:text-3xl font-display font-light text-[#0D0F0C]">
               3-Module PQC Migration Syllabus
             </h2>
           </div>
@@ -122,7 +122,7 @@ export default function DeveloperProgramPage() {
               <span className="text-[11px] font-mono text-[#4E6300] uppercase tracking-widest font-semibold block mb-2">
                 Module 01
               </span>
-              <h3 className="text-lg font-display font-medium text-[#0D0F0C] mb-2">
+              <h3 className="text-lg font-display font-light text-[#0D0F0C] mb-2">
                 CBOM Discovery &amp; Auditing
               </h3>
               <p className="text-sm text-[#4a4843] leading-relaxed">
@@ -134,7 +134,7 @@ export default function DeveloperProgramPage() {
               <span className="text-[11px] font-mono text-[#4E6300] uppercase tracking-widest font-semibold block mb-2">
                 Module 02
               </span>
-              <h3 className="text-lg font-display font-medium text-[#0D0F0C] mb-2">
+              <h3 className="text-lg font-display font-light text-[#0D0F0C] mb-2">
                 NIST FIPS 203/204 &amp; Hybrid TLS
               </h3>
               <p className="text-sm text-[#4a4843] leading-relaxed">
@@ -146,7 +146,7 @@ export default function DeveloperProgramPage() {
               <span className="text-[11px] font-mono text-[#4E6300] uppercase tracking-widest font-semibold block mb-2">
                 Module 03
               </span>
-              <h3 className="text-lg font-display font-medium text-[#0D0F0C] mb-2">
+              <h3 className="text-lg font-display font-light text-[#0D0F0C] mb-2">
                 Zero-Downtime Rollout &amp; Tooling
               </h3>
               <p className="text-sm text-[#4a4843] leading-relaxed">

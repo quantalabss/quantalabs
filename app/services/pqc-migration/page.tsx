@@ -197,23 +197,23 @@ export default function PQCMigrationPage() {
   ];
 
   return (
-    <div className="pt-24 min-h-screen pb-32 bg-[#F6F8F0] text-[#0D0F0C] font-sans selection:bg-[#4E6300] selection:text-[#0D0F0C]">
+    <div className="pt-24 min-h-screen pb-32 bg-white text-[#0D0F0C] font-sans selection:bg-[#4E6300] selection:text-[#0D0F0C]">
       {/* ── HERO SECTION ─────────────────────────────────────────── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 md:pt-20 pb-20 relative border-b border-[#E5E0D4]">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 md:pt-20 pb-20 relative border-b border-[#E4E8DA]">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#0000000a_1px,transparent_1px),linear-gradient(to_bottom,#0000000a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] pointer-events-none"></div>
 
         <div className="relative z-10 max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-[#E5E0D4] rounded-full mb-6 shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-[#E4E8DA] rounded-full mb-6 shadow-xs">
             <span className="w-2 h-2 rounded-full bg-[#4E6300] animate-pulse"></span>
             <span className="text-[10px] font-mono uppercase tracking-widest text-gray-600">
               QuantaLabs &times; QuantaCipher Platform
             </span>
-            <span className="text-[10px] font-mono text-[#4E6300] font-semibold border-l border-[#E5E0D4] pl-2">
+            <span className="text-[10px] font-mono text-[#4E6300] font-semibold border-l border-[#E4E8DA] pl-2">
               FIPS 203 &bull; FIPS 204 Ready
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl md:text-7xl font-display font-medium tracking-tight text-[#0D0F0C] mb-8 leading-[1.06]">
+          <h1 className="text-4xl sm:text-6xl md:text-7xl font-display font-light tracking-tight text-[#0D0F0C] mb-8 leading-[1.06]">
             Enterprise Post-Quantum <br />
             <span className="text-[#4E6300]">Cryptography Migration.</span>
           </h1>
@@ -244,34 +244,34 @@ export default function PQCMigrationPage() {
         </div>
 
         {/* Technical Key Badges */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-10 border-t border-[#E5E0D4] max-w-5xl mx-auto">
-          <div className="bg-white/80 border border-[#E5E0D4] p-4 text-center">
-            <div className="text-2xl font-display font-medium text-black">132 µs</div>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-10 border-t border-[#E4E8DA] max-w-5xl mx-auto">
+          <div className="bg-white/80 border border-[#E4E8DA] p-4 text-center">
+            <div className="text-2xl font-display font-light text-black">132 µs</div>
             <div className="text-[10px] font-mono text-gray-500 uppercase tracking-wider mt-1">Microsecond Encrypt Latency</div>
           </div>
-          <div className="bg-white/80 border border-[#E5E0D4] p-4 text-center">
-            <div className="text-2xl font-display font-medium text-black">274 MB/s</div>
+          <div className="bg-white/80 border border-[#E4E8DA] p-4 text-center">
+            <div className="text-2xl font-display font-light text-black">274 MB/s</div>
             <div className="text-[10px] font-mono text-gray-500 uppercase tracking-wider mt-1">Bulk Stream Throughput</div>
           </div>
-          <div className="bg-white/80 border border-[#E5E0D4] p-4 text-center">
-            <div className="text-2xl font-display font-medium text-black">220+ Vectors</div>
+          <div className="bg-white/80 border border-[#E4E8DA] p-4 text-center">
+            <div className="text-2xl font-display font-light text-black">220+ Vectors</div>
             <div className="text-[10px] font-mono text-gray-500 uppercase tracking-wider mt-1">NIST ACVP Verified</div>
           </div>
-          <div className="bg-white/80 border border-[#E5E0D4] p-4 text-center">
-            <div className="text-2xl font-display font-medium text-black">0 Plaintext</div>
+          <div className="bg-white/80 border border-[#E4E8DA] p-4 text-center">
+            <div className="text-2xl font-display font-light text-black">0 Plaintext</div>
             <div className="text-[10px] font-mono text-gray-500 uppercase tracking-wider mt-1">Zeroized Memory Re-Wrap</div>
           </div>
         </div>
       </section>
 
       {/* ── THE THREAT REALITY ─────────────────────────────────────── */}
-      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E5E0D4]">
+      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E4E8DA]">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-5">
             <span className="text-[10px] font-mono text-[#4E6300] uppercase tracking-widest block mb-3 font-semibold">
               The Cryptanalytic Threat
             </span>
-            <h2 className="text-3xl sm:text-4xl font-display font-medium tracking-tight text-black mb-6 leading-tight">
+            <h2 className="text-3xl sm:text-4xl font-display font-light tracking-tight text-black mb-6 leading-tight">
               Why PQC migration cannot be postponed.
             </h2>
             <p className="text-gray-600 text-sm leading-relaxed mb-6 font-normal">
@@ -283,37 +283,37 @@ export default function PQCMigrationPage() {
           </div>
 
           <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
-            <div className="bg-white border border-[#E5E0D4] p-8 shadow-xs relative overflow-hidden group">
+            <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-xs relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-1 h-full bg-[#4E6300]"></div>
               <Clock className="w-6 h-6 text-[#4E6300] mb-4" />
-              <h3 className="text-lg font-display font-medium text-black mb-2">CNSA 2.0 Compliance Clocks</h3>
+              <h3 className="text-lg font-display font-light text-black mb-2">CNSA 2.0 Compliance Clocks</h3>
               <p className="text-xs text-gray-600 leading-relaxed">
                 The US National Security Agency and European regulatory frameworks mandate quantum-resistant algorithms for software and firmware by 2025–2030. Unprepared systems will face immediate compliance disqualification.
               </p>
             </div>
 
-            <div className="bg-white border border-[#E5E0D4] p-8 shadow-xs relative overflow-hidden group">
+            <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-xs relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-1 h-full bg-[#0D0F0C]"></div>
               <Layers className="w-6 h-6 text-black mb-4" />
-              <h3 className="text-lg font-display font-medium text-black mb-2">Protocol Shaking Overhead</h3>
+              <h3 className="text-lg font-display font-light text-black mb-2">Protocol Shaking Overhead</h3>
               <p className="text-xs text-gray-600 leading-relaxed">
                 ML-KEM-768 ciphertexts require 1,088 bytes (versus 32 bytes for ECC). We architect packet fragmentation and streaming buffers so your distributed systems handle lattice payload expansion with zero throughput collapse.
               </p>
             </div>
 
-            <div className="bg-white border border-[#E5E0D4] p-8 shadow-xs relative overflow-hidden group">
+            <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-xs relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-1 h-full bg-[#0D0F0C]"></div>
               <Lock className="w-6 h-6 text-black mb-4" />
-              <h3 className="text-lg font-display font-medium text-black mb-2">Downgrade Prevention</h3>
+              <h3 className="text-lg font-display font-light text-black mb-2">Downgrade Prevention</h3>
               <p className="text-xs text-gray-600 leading-relaxed">
                 Vulnerable systems risk cipher substitution exploits. We enforce strict policy gating with algorithm identifiers cryptographically bound in authenticated AES-256-GCM headers (AAD).
               </p>
             </div>
 
-            <div className="bg-white border border-[#E5E0D4] p-8 shadow-xs relative overflow-hidden group">
+            <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-xs relative overflow-hidden group">
               <div className="absolute top-0 right-0 w-1 h-full bg-[#4E6300]"></div>
               <Receipt className="w-6 h-6 text-[#4E6300] mb-4" />
-              <h3 className="text-lg font-display font-medium text-black mb-2">Immutable Verifiable Proofs</h3>
+              <h3 className="text-lg font-display font-light text-black mb-2">Immutable Verifiable Proofs</h3>
               <p className="text-xs text-gray-600 leading-relaxed">
                 Every transition event is anchored to Sigstore Rekor transparency ledgers, providing mathematically verifiable receipts for enterprise audits and risk committees.
               </p>
@@ -323,12 +323,12 @@ export default function PQCMigrationPage() {
       </section>
 
       {/* ── THE 4-PHASE MIGRATION METHODOLOGY ────────────────────── */}
-      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E5E0D4]">
+      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E4E8DA]">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-[10px] font-mono text-[#4E6300] uppercase tracking-widest block mb-3 font-semibold">
             Execution Framework
           </span>
-          <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight text-black mb-6">
+          <h2 className="text-3xl sm:text-5xl font-display font-light tracking-tight text-black mb-6">
             The QuantaCipher 4-Phase Migration Lifecycle
           </h2>
           <p className="text-gray-600 text-base leading-relaxed">
@@ -348,7 +348,7 @@ export default function PQCMigrationPage() {
                 className={`p-6 text-left border transition-all relative overflow-hidden flex flex-col justify-between ${
                   isSelected
                     ? "bg-white border-[#4E6300] shadow-md -translate-y-1"
-                    : "bg-white/60 border-[#E5E0D4] hover:bg-white hover:border-gray-400"
+                    : "bg-white/60 border-[#E4E8DA] hover:bg-white hover:border-gray-400"
                 }`}
               >
                 {isSelected && <div className="absolute top-0 left-0 right-0 h-1 bg-[#4E6300]"></div>}
@@ -359,7 +359,7 @@ export default function PQCMigrationPage() {
                     </span>
                     <Icon className={`w-5 h-5 ${isSelected ? "text-[#4E6300]" : "text-gray-400"}`} />
                   </div>
-                  <h3 className="text-base font-display font-medium text-black mb-1">{phase.name}</h3>
+                  <h3 className="text-base font-display font-light text-black mb-1">{phase.name}</h3>
                   <div className="text-[10px] font-mono text-gray-500 uppercase">{phase.tool}</div>
                 </div>
               </button>
@@ -368,20 +368,20 @@ export default function PQCMigrationPage() {
         </div>
 
         {/* Active Phase Deep Dive & Live CLI Simulation */}
-        <div className="bg-white border border-[#E5E0D4] p-8 lg:p-12 shadow-sm">
+        <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 lg:p-12 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             {/* Left: Phase Explanatory Details */}
             <div className="lg:col-span-6">
-              <div className="inline-block px-2.5 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-[10px] font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-4">
+              <div className="inline-block px-2.5 py-1 bg-white border border-[#E4E8DA] text-[10px] font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-4">
                 Phase {lifecyclePhases[activeTab].phase} In-Depth
               </div>
-              <h3 className="text-2xl sm:text-3xl font-display font-medium text-black mb-4">
+              <h3 className="text-2xl sm:text-3xl font-display font-light text-black mb-4">
                 {lifecyclePhases[activeTab].name} &ndash; {lifecyclePhases[activeTab].tool}
               </h3>
               <p className="text-base text-gray-700 font-normal leading-relaxed mb-6">
                 {lifecyclePhases[activeTab].desc}
               </p>
-              <div className="p-5 bg-[#F6F8F0] border border-[#E5E0D4] text-xs text-gray-600 leading-relaxed mb-6">
+              <div className="p-5 bg-white border border-[#E4E8DA] text-xs text-gray-600 leading-relaxed mb-6">
                 {lifecyclePhases[activeTab].detail}
               </div>
               <div className="flex items-center gap-3">
@@ -452,12 +452,12 @@ export default function PQCMigrationPage() {
       </section>
 
       {/* ── SELECTABLE SECURITY PROFILES ───────────────────────────── */}
-      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E5E0D4]">
+      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E4E8DA]">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-[10px] font-mono text-[#4E6300] uppercase tracking-widest block mb-3 font-semibold">
             Algorithm Profiles
           </span>
-          <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight text-black mb-6">
+          <h2 className="text-3xl sm:text-5xl font-display font-light tracking-tight text-black mb-6">
             Configurable Cryptographic Agility
           </h2>
           <p className="text-gray-600 text-base leading-relaxed">
@@ -469,14 +469,14 @@ export default function PQCMigrationPage() {
           {profiles.map((prof, idx) => (
             <div
               key={idx}
-              className="bg-white border border-[#E5E0D4] p-8 flex flex-col justify-between hover:border-[#4E6300] transition-all shadow-xs group"
+              className="bg-white rounded-3xl border border-[#E4E8DA] p-8 flex flex-col justify-between hover:border-[#4E6300] transition-all shadow-xs group"
             >
               <div>
                 <div className="text-[10px] font-mono uppercase tracking-widest text-gray-400 mb-2">
                   {prof.standard}
                 </div>
-                <h3 className="text-xl font-display font-medium text-black mb-3">{prof.title}</h3>
-                <div className="inline-block px-2.5 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-[#4E6300] font-mono text-[11px] font-semibold mb-4">
+                <h3 className="text-xl font-display font-light text-black mb-3">{prof.title}</h3>
+                <div className="inline-block px-2.5 py-1 bg-white border border-[#E4E8DA] text-[#4E6300] font-mono text-[11px] font-semibold mb-4">
                   {prof.algorithm}
                 </div>
                 <p className="text-xs text-gray-600 leading-relaxed mb-6 font-normal">
@@ -484,7 +484,7 @@ export default function PQCMigrationPage() {
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-[#E5E0D4] space-y-2 text-[10px] font-mono text-gray-500">
+              <div className="pt-4 border-t border-[#E4E8DA] space-y-2 text-[10px] font-mono text-gray-500">
                 <div>
                   <span className="text-black font-semibold block">Footprint:</span>
                   {prof.keySize}
@@ -500,30 +500,30 @@ export default function PQCMigrationPage() {
       </section>
 
       {/* ── ASSURANCE DOSSIER & PATENTS ────────────────────────────── */}
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E5E0D4]">
+      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E4E8DA]">
         <div className="bg-white border border-[#4E6300] p-8 md:p-12 shadow-sm relative overflow-hidden">
           <div className="absolute top-0 right-0 w-2 h-full bg-[#4E6300]"></div>
           <div className="max-w-3xl">
             <span className="text-[10px] font-mono text-[#4E6300] uppercase tracking-widest block mb-2 font-semibold">
               Patent &amp; Formal Verification
             </span>
-            <h3 className="text-2xl sm:text-3xl font-display font-medium text-black mb-4">
+            <h3 className="text-2xl sm:text-3xl font-display font-light text-black mb-4">
               Patent App No. 202641110463 &amp; Tested vs NIST ACVP Vectors
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed mb-6 font-normal">
               Our PQC migration engine is not a wrapper over unvetted foreign dependencies. It is built in 100% pure Rust and WebAssembly, tested against over 220 official NIST ACVP validation vectors, and certified by independent cryptographic security audits.
             </p>
             <div className="flex flex-wrap gap-3">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-[10px] font-mono text-black">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-[#E4E8DA] text-[10px] font-mono text-black">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#4E6300]" /> NIST FIPS 203 (ML-KEM)
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-[10px] font-mono text-black">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-[#E4E8DA] text-[10px] font-mono text-black">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#4E6300]" /> NIST FIPS 204 (ML-DSA)
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-[10px] font-mono text-black">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-[#E4E8DA] text-[10px] font-mono text-black">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#4E6300]" /> Falcon-512 Lattice Primitives
               </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-[#F6F8F0] border border-[#E5E0D4] text-[10px] font-mono text-black">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-[#E4E8DA] text-[10px] font-mono text-black">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#4E6300]" /> Zero C-FFI / Zero OpenSSL
               </span>
             </div>
@@ -532,18 +532,18 @@ export default function PQCMigrationPage() {
       </section>
 
       {/* ── SPECIALIZED PRACTICE: 5G TELECOM POST-QUANTUM SUITE ── */}
-      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E5E0D4]">
+      <section className="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-b border-[#E4E8DA]">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-[#E5E0D4] rounded-full mb-4 shadow-xs">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-[#E4E8DA] rounded-full mb-4 shadow-xs">
             <Radio className="w-3.5 h-3.5 text-[#4E6300]" />
             <span className="text-[10px] font-mono uppercase tracking-widest text-gray-600">
               Specialized Infrastructure Sector
             </span>
-            <span className="text-[10px] font-mono text-[#4E6300] font-semibold border-l border-[#E5E0D4] pl-2">
+            <span className="text-[10px] font-mono text-[#4E6300] font-semibold border-l border-[#E4E8DA] pl-2">
               3GPP Release 18/19 &bull; TEC 910028
             </span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight text-black mb-6">
+          <h2 className="text-3xl sm:text-5xl font-display font-light tracking-tight text-black mb-6">
             5G Telecom Carrier Post-Quantum Suite
           </h2>
           <p className="text-gray-600 text-base leading-relaxed">
@@ -557,14 +557,14 @@ export default function PQCMigrationPage() {
             return (
               <div
                 key={idx}
-                className="bg-white border border-[#E5E0D4] rounded-xl p-6 flex flex-col justify-between hover:border-[#4E6300] transition-all shadow-xs group"
+                className="bg-white border border-[#E4E8DA] rounded-xl p-6 flex flex-col justify-between hover:border-[#4E6300] transition-all shadow-xs group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className="w-10 h-10 rounded-full bg-[#F6F8F0] border border-[#E5E0D4] flex items-center justify-center group-hover:border-[#4E6300] transition-colors">
+                    <div className="w-10 h-10 rounded-full bg-white border border-[#E4E8DA] flex items-center justify-center group-hover:border-[#4E6300] transition-colors">
                       <Icon className="w-5 h-5 text-[#4E6300]" />
                     </div>
-                    <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 bg-[#F6F8F0] border border-[#E5E0D4] text-gray-700 rounded-full">
+                    <span className="text-[9px] font-mono uppercase tracking-wider px-2 py-0.5 bg-white border border-[#E4E8DA] text-gray-700 rounded-full">
                       {mod.tag}
                     </span>
                   </div>
@@ -572,7 +572,7 @@ export default function PQCMigrationPage() {
                   <div className="text-[10px] font-mono uppercase tracking-wider text-gray-400 mb-1">
                     {mod.standard}
                   </div>
-                  <h3 className="text-lg font-display font-medium text-black mb-1">{mod.code}</h3>
+                  <h3 className="text-lg font-display font-light text-black mb-1">{mod.code}</h3>
                   <div className="text-xs font-mono text-[#4E6300] font-semibold mb-3">{mod.title}</div>
                   <p className="text-xs text-gray-600 leading-relaxed font-normal mb-5">
                     {mod.desc}
@@ -584,7 +584,7 @@ export default function PQCMigrationPage() {
                     <span className="text-gray-500 block mb-0.5">// Wire Protocol Format:</span>
                     <span className="text-amber-400">{mod.wire}</span>
                   </div>
-                  <div className="pt-3 border-t border-[#E5E0D4] flex items-center justify-between">
+                  <div className="pt-3 border-t border-[#E4E8DA] flex items-center justify-between">
                     <a
                       href={`https://quantacipher.com/products/5g`}
                       target="_blank"
@@ -612,7 +612,7 @@ export default function PQCMigrationPage() {
                 PQC &amp; Compliance FAQ
               </span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-display font-medium tracking-tight text-[#0D0F0C] leading-[1.12] mb-4">
+            <h2 className="text-3xl sm:text-4xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.12] mb-4">
               Frequently asked questions.
             </h2>
             <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-normal">
@@ -640,7 +640,7 @@ export default function PQCMigrationPage() {
                       <span className="text-[11px] font-mono text-[#4E6300] font-semibold shrink-0">
                         0{idx + 1}
                       </span>
-                      <span className="text-base sm:text-lg font-display font-medium text-[#0D0F0C]">
+                      <span className="text-base sm:text-lg font-display font-light text-[#0D0F0C]">
                         {item.q}
                       </span>
                     </div>
@@ -686,7 +686,7 @@ export default function PQCMigrationPage() {
           <span className="text-[10px] font-mono text-gray-500 tracking-widest uppercase block mb-4">
             Next Generation Cryptography
           </span>
-          <h2 className="text-3xl sm:text-5xl font-display font-medium tracking-tight text-black mb-6">
+          <h2 className="text-3xl sm:text-5xl font-display font-light tracking-tight text-black mb-6">
             Secure your enterprise against the quantum horizon.
           </h2>
           <p className="text-gray-600 text-base leading-relaxed mb-10">

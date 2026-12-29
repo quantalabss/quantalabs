@@ -63,7 +63,6 @@ const NAV_ITEMS: NavItem[] = [
         title: "PQC Migration",
         description: "Turnkey FIPS 203/204 transition via QuantaCipher",
         href: "/services/pqc-migration",
-        badge: "quantacipher.com",
       },
       {
         title: "Cloud & Security",

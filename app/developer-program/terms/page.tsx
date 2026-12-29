@@ -25,7 +25,7 @@ export default function DeveloperProgramTermsPage() {
           <span className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold block mb-3">
             Legal &bull; Program Governance
           </span>
-          <h1 className="text-4xl sm:text-5xl font-display font-medium tracking-tight text-[#0D0F0C] mb-4">
+          <h1 className="text-4xl sm:text-5xl font-display font-light tracking-tight text-[#0D0F0C] mb-4">
             Developer Program Terms &amp; Conditions
           </h1>
           <p className="text-sm font-mono text-gray-500">
@@ -33,9 +33,9 @@ export default function DeveloperProgramTermsPage() {
           </p>
         </div>
 
-        <div className="bg-white border border-[#E4E8DA] p-8 sm:p-12 space-y-8 text-sm sm:text-base text-gray-700 leading-relaxed shadow-sm">
+        <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 sm:p-12 space-y-8 text-sm sm:text-base text-gray-700 leading-relaxed shadow-sm">
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               1. Scope &amp; Voluntary Participation
             </h2>
             <p>
@@ -44,7 +44,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               2. No-Cost Perks &amp; Acceptance
             </h2>
             <p>
@@ -53,7 +53,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               3. &ldquo;As-Is&rdquo; Software, No Warranty &amp; No SLA
             </h2>
             <p>
@@ -65,7 +65,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               4. Intellectual Property Rights
             </h2>
             <p>
@@ -77,7 +77,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               5. Confidentiality &amp; Security Hygiene
             </h2>
             <p>
@@ -86,7 +86,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               6. Publicity &amp; Case Studies
             </h2>
             <p>
@@ -95,7 +95,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               7. Limitation of Liability
             </h2>
             <p>
@@ -104,7 +104,7 @@ export default function DeveloperProgramTermsPage() {
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-2">
+            <h2 className="text-xl font-display font-light text-[#0D0F0C] mb-2">
               8. Termination &amp; Governing Law
             </h2>
             <p>

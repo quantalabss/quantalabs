@@ -56,11 +56,11 @@ export default function WorkshopWaitlistForm() {
 
   if (status === "success") {
     return (
-      <div className="py-10 bg-[#F6F8F0] border border-[#4E6300]/40 p-8 shadow-xs">
+      <div className="py-10 bg-white border border-[#4E6300]/40 p-8 shadow-xs">
         <div className="w-12 h-12 bg-white border border-[#E4E8DA] flex items-center justify-center mb-5">
           <CheckCircle2 className="w-6 h-6 text-[#4E6300]" />
         </div>
-        <h3 className="text-2xl font-display font-medium text-[#0D0F0C] mb-2">
+        <h3 className="text-2xl font-display font-light text-[#0D0F0C] mb-2">
           You&apos;re on the List
         </h3>
         <p className="text-sm sm:text-base text-[#4a4843] leading-relaxed mb-6">
@@ -90,7 +90,7 @@ export default function WorkshopWaitlistForm() {
           value={formData.name}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
+          className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
           placeholder="Jane Doe"
         />
       </div>
@@ -106,7 +106,7 @@ export default function WorkshopWaitlistForm() {
           value={formData.email}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
+          className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
           placeholder="you@university.edu or you@company.com"
         />
       </div>
@@ -121,7 +121,7 @@ export default function WorkshopWaitlistForm() {
           value={formData.affiliation}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
+          className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
           placeholder="e.g. B.Tech CSE Student / Security Engineer"
         />
       </div>

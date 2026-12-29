@@ -137,11 +137,11 @@ export default function DeveloperProgramForm() {
 
   if (status === "success") {
     return (
-      <div className="py-12 bg-[#F6F8F0] border border-[#4E6300]/40 p-8 shadow-xs">
+      <div className="py-12 bg-white border border-[#4E6300]/40 p-8 shadow-xs">
         <div className="w-12 h-12 bg-white border border-[#E4E8DA] flex items-center justify-center mb-6">
           <CheckCircle2 className="w-6 h-6 text-[#4E6300]" />
         </div>
-        <h3 className="text-2xl font-display font-medium text-[#0D0F0C] mb-3">
+        <h3 className="text-2xl font-display font-light text-[#0D0F0C] mb-3">
           Training Registration Received
         </h3>
         <p className="text-base text-[#4a4843] leading-relaxed max-w-md mb-6">
@@ -191,7 +191,7 @@ export default function DeveloperProgramForm() {
             value={formData.name}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="Jane Doe"
           />
         </div>
@@ -207,7 +207,7 @@ export default function DeveloperProgramForm() {
             value={formData.email}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="jane@company.com"
           />
         </div>
@@ -224,7 +224,7 @@ export default function DeveloperProgramForm() {
             value={formData.company}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
+            className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
             placeholder="Acme Systems / Independent"
           />
         </div>
@@ -254,7 +254,7 @@ export default function DeveloperProgramForm() {
           value={formData.stack}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
+          className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 disabled:opacity-50"
           placeholder="e.g. Java / Python / Go / Rust / TypeScript / TLS"
         />
       </div>
@@ -270,7 +270,7 @@ export default function DeveloperProgramForm() {
           value={formData.goals}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 resize-none disabled:opacity-50"
+          className="rounded-2xl w-full bg-white border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors placeholder-gray-400 resize-none disabled:opacity-50"
           placeholder="Tell us whether your team wants to use QuantaCipher tools, build custom PQC implementations, or learn end-to-end migration..."
         />
       </div>
@@ -283,7 +283,7 @@ export default function DeveloperProgramForm() {
           checked={formData.acceptedTerms}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="mt-1 h-4 w-4 accent-[#4E6300] cursor-pointer"
+          className="rounded-2xl mt-1 h-4 w-4 accent-[#4E6300] cursor-pointer"
         />
         <label htmlFor="acceptedTerms" className="text-xs sm:text-sm text-[#4a4843] leading-relaxed cursor-pointer">
           I agree to the{" "}

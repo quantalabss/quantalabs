@@ -89,20 +89,20 @@ export default function ContactPageForm() {
 
   if (status === "success") {
     return (
-      <div className="py-10 bg-[#F6F8F0] border border-[#4E6300]/40 p-8 shadow-xs">
-        <div className="w-12 h-12 bg-white border border-[#E4E8DA] flex items-center justify-center mb-6">
-          <CheckCircle2 className="w-6 h-6 text-[#4E6300]" />
+      <div className="py-10 bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-xs">
+        <div className="w-12 h-12 rounded-full bg-[#D9F94C] flex items-center justify-center mb-6">
+          <CheckCircle2 className="w-6 h-6 text-[#0D0F0C]" />
         </div>
-        <h3 className="text-2xl font-display font-medium text-[#0D0F0C] mb-3">
+        <h3 className="text-2xl font-display font-light text-[#0D0F0C] mb-3">
           Inquiry Received
         </h3>
-        <p className="text-[#4a4843] font-normal leading-relaxed max-w-md mb-8">
+        <p className="text-base text-[#4A4F44] font-normal leading-relaxed max-w-md mb-8">
           Thank you for reaching out. Our engineering team will review your inquiry and respond directly by email.
         </p>
         <button
           type="button"
           onClick={() => setStatus("idle")}
-          className="text-xs font-mono uppercase tracking-widest text-[#0D0F0C] hover:text-[#4E6300] transition-colors border-b border-[#0D0F0C] hover:border-[#4E6300] pb-1 cursor-pointer"
+          className="px-5 py-2.5 rounded-full bg-[#F6F8F0] border border-[#E4E8DA] text-xs font-mono uppercase tracking-widest text-[#0D0F0C] hover:bg-[#D9F94C] hover:border-[#D9F94C] transition-colors cursor-pointer"
         >
           Send another message
         </button>
@@ -114,7 +114,7 @@ export default function ContactPageForm() {
     <form className="space-y-6" onSubmit={handleSubmit}>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div className="space-y-2">
-          <label htmlFor="name" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
+          <label htmlFor="name" className="font-mono text-xs text-[#5E6457] uppercase tracking-widest block font-medium">
             Full Name *
           </label>
           <input
@@ -124,12 +124,12 @@ export default function ContactPageForm() {
             value={formData.name}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
+            className="w-full rounded-2xl bg-white border border-[#E4E8DA] px-4 py-3.5 text-base text-[#0D0F0C] focus:outline-none focus:border-[#0D0F0C] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
             placeholder="Jane Doe"
           />
         </div>
         <div className="space-y-2">
-          <label htmlFor="email" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
+          <label htmlFor="email" className="font-mono text-xs text-[#5E6457] uppercase tracking-widest block font-medium">
             Work Email *
           </label>
           <input
@@ -139,14 +139,14 @@ export default function ContactPageForm() {
             value={formData.email}
             onChange={handleChange}
             disabled={status === "loading"}
-            className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
+            className="w-full rounded-2xl bg-white border border-[#E4E8DA] px-4 py-3.5 text-base text-[#0D0F0C] focus:outline-none focus:border-[#0D0F0C] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
             placeholder="jane@company.com"
           />
         </div>
       </div>
 
       <div className="space-y-2">
-        <label htmlFor="company" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
+        <label htmlFor="company" className="font-mono text-xs text-[#5E6457] uppercase tracking-widest block font-medium">
           Company / Organization
         </label>
         <input
@@ -155,7 +155,7 @@ export default function ContactPageForm() {
           value={formData.company}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
+          className="w-full rounded-2xl bg-white border border-[#E4E8DA] px-4 py-3.5 text-base text-[#0D0F0C] focus:outline-none focus:border-[#0D0F0C] transition-colors font-normal placeholder-gray-400 disabled:opacity-50"
           placeholder="Acme Systems"
         />
       </div>
@@ -175,7 +175,7 @@ export default function ContactPageForm() {
       />
 
       <div className="space-y-2">
-        <label htmlFor="message" className="font-mono text-[11px] text-[#55534d] uppercase tracking-widest block font-medium">
+        <label htmlFor="message" className="font-mono text-xs text-[#5E6457] uppercase tracking-widest block font-medium">
           Project Details *
         </label>
         <textarea
@@ -185,7 +185,7 @@ export default function ContactPageForm() {
           value={formData.message}
           onChange={handleChange}
           disabled={status === "loading"}
-          className="w-full bg-[#F6F8F0] border border-[#E4E8DA] px-4 py-3 text-[#0D0F0C] focus:bg-white focus:outline-none focus:border-[#4E6300] transition-colors font-normal placeholder-gray-400 resize-none disabled:opacity-50"
+          className="w-full rounded-2xl bg-white border border-[#E4E8DA] px-4 py-3.5 text-base text-[#0D0F0C] focus:outline-none focus:border-[#0D0F0C] transition-colors font-normal placeholder-gray-400 resize-none disabled:opacity-50"
           placeholder="Briefly describe your codebase, cryptographic stack, cloud setup, or migration timeline..."
         />
       </div>
@@ -206,7 +206,7 @@ export default function ContactPageForm() {
         <button
           type="submit"
           disabled={status === "loading" || !turnstileToken}
-          className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#D9F94C] text-[#0D0F0C] font-medium font-mono text-xs uppercase tracking-widest hover:bg-[#0D0F0C] transition-colors shadow-sm disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
+          className="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 rounded-full bg-[#D9F94C] text-[#0D0F0C] font-medium font-mono text-xs uppercase tracking-widest hover:bg-[#0D0F0C] hover:text-[#D9F94C] transition-colors shadow-xs disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
         >
           {status === "loading" ? "Sending..." : "Send Inquiry"}
         </button>
