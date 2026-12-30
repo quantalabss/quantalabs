@@ -7,6 +7,12 @@ export const metadata: Metadata = {
   description:
     "Cryptographic discovery, local NIST FIPS 203/204 migration, continuous CI/CD monitoring, and 5G telecom readiness with QuantaCipher.",
   alternates: { canonical: "/pqc" },
+  openGraph: {
+    title: "Post-Quantum Security (PQC) | QuantaLabs",
+    description:
+      "8-layer CBOM discovery, pure-Rust NIST FIPS 203/204 migration SDKs, CI/CD monitoring, and 5G telecom security with QuantaCipher.",
+    url: "/pqc",
+  },
 };
 
 const inlineLinkClass =

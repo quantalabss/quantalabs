@@ -6,7 +6,14 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Blog',
   alternates: { canonical: '/blog' },
-  description: 'Engineering notes on quantum computing tooling and post-quantum cryptography.',
+  description:
+    'Visual guides and engineering deep-dives on quantum computing, logical vs. physical qubits, Shor’s algorithm, Harvest Now Decrypt Later, and post-quantum cryptography migration.',
+  openGraph: {
+    title: 'Blog | QuantaLabs',
+    description:
+      'Visual guides and engineering deep-dives on quantum computing, error correction, Shor’s algorithm, and post-quantum cryptography migration.',
+    url: '/blog',
+  },
 };
 
 export default function BlogIndex() {

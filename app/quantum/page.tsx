@@ -5,8 +5,14 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Quantum Computing",
   description:
-    "Fault-tolerant quantum circuit compilation with QSynx and active research in quantum error correction under noisy conditions.",
+    "Fault-tolerant quantum circuit compilation with QSynx (Rust + Python, Apache-2.0) and active research in quantum error correction under noisy conditions.",
   alternates: { canonical: "/quantum" },
+  openGraph: {
+    title: "Quantum Computing | QuantaLabs",
+    description:
+      "Fault-tolerant quantum circuit compilation with QSynx and active research in quantum error correction under noisy conditions.",
+    url: "/quantum",
+  },
 };
 
 export default function QuantumPage() {

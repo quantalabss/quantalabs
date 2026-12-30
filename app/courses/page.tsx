@@ -3,10 +3,16 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, Cpu, Layers, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Courses | Quantum Computing, Shor's Math & PQC Engineering",
+  title: "Courses: Quantum Computing, Shor's Math & PQC Engineering",
   alternates: { canonical: "/courses" },
   description:
     "Upcoming interactive courses from QuantaLabs: how quantum computers work (qubits, interference, and Shor's algorithm), applied post-quantum cryptography (FIPS 203/204/205), and fault-tolerant quantum computing foundations.",
+  openGraph: {
+    title: "Courses: Quantum Computing, Shor's Math & PQC Engineering | QuantaLabs",
+    description:
+      "Upcoming interactive courses on how quantum computers work, applied NIST FIPS 203/204/205 cryptography, and fault-tolerant quantum computing foundations.",
+    url: "/courses",
+  },
 };
 
 const UPCOMING_COURSES = [

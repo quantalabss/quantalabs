@@ -6,7 +6,13 @@ export const metadata: Metadata = {
   title: "Contact",
   alternates: { canonical: "/contact" },
   description:
-    "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
+    "Contact QuantaLabs for post-quantum cryptography migration (QuantaCipher), quantum computing and QSynx research collaborations, campus hackathon co-hosting, or press inquiries.",
+  openGraph: {
+    title: "Contact | QuantaLabs",
+    description:
+      "Reach QuantaLabs for PQC migration, quantum computing collaboration, campus hackathon partnerships, or press inquiries.",
+    url: "/contact",
+  },
 };
 
 export default function ContactPage() {

@@ -12,10 +12,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "QuantaLabs Quantum Hackathon | Upcoming Quantum Computing Challenge",
+  title: "Quantum Hackathon: Creative & Applied Quantum Computing Challenge",
   alternates: { canonical: "/hackathons" },
   description:
     "Upcoming QuantaLabs Quantum Hackathon (dates and prize pool TBA). Build creative and high-impact quantum computing applications across drug discovery, materials science, generative quantum art, and open-source quantum tooling.",
+  openGraph: {
+    title: "QuantaLabs Quantum Hackathon | QuantaLabs",
+    description:
+      "Upcoming QuantaLabs Quantum Hackathon (TBA). Build across drug discovery, materials science, generative quantum art, and open-source quantum tooling.",
+    url: "/hackathons",
+  },
 };
 
 const DOMAINS = [
