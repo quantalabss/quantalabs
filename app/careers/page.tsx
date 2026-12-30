@@ -6,10 +6,34 @@ export const metadata: Metadata = {
   title: "Careers",
   alternates: { canonical: "/careers" },
   description:
-    "Post-quantum cryptography internships, strategic advisory, and contractual migration engineering opportunities at QuantaLabs.",
+    "Quantum computing and post-quantum cryptography internships, strategic advisory, and contractual migration engineering opportunities at QuantaLabs.",
 };
 
 const OPEN_POSITIONS: JobPosting[] = [
+  {
+    id: "QC-INTERN",
+    role: "Quantum Computing Intern",
+    type: "1 - 3 MONTHS · UNPAID",
+    location: "COIMBATORE / REMOTE",
+    department: "TRAINING & RESEARCH",
+    about:
+      "For college students and recent graduates interested in quantum computing software and fault-tolerant systems, with a core focus on quantum error correction (QEC) under noisy conditions.",
+    responsibilities: [
+      "Research quantum error correction codes, syndrome extraction, and decoding strategies under realistic noise models.",
+      "Build and benchmark simulation experiments in Python or Rust for noisy QEC decoding workflows.",
+      "Support OpenQASM circuit testing, fault-tolerant compilation checks, and technical research notes.",
+    ],
+    requirements: [
+      "Currently enrolled in or recently graduated from CS, Physics, Mathematics, ECE, EEE, or a related technical degree.",
+      "Solid programming fundamentals in Python or Rust, plus comfort with linear algebra.",
+      "Strong curiosity for quantum error correction, quantum circuits, or fault-tolerant computing.",
+    ],
+    terms: [
+      "Duration: 1 to 3 months (unpaid training internship).",
+      "Structured quantum computing and QEC foundational guidance.",
+      "Internship Completion Certificate and course completion credentials upon completion.",
+    ],
+  },
   {
     id: "PQC-INTERN",
     role: "Quantum Security Intern",
@@ -88,10 +112,10 @@ export default function CareersPage() {
         {/* Page Header */}
         <div className="mb-14 pb-10 border-b border-[#E4E8DA]">
           <h1 className="text-4xl sm:text-6xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.06]">
-            Work on post-quantum <span className="text-[#4E6300]">security.</span>
+            Work on quantum <span className="text-[#4E6300]">computing &amp; security.</span>
           </h1>
           <p className="mt-6 text-lg text-[#4A4F44] max-w-2xl font-normal leading-relaxed">
-            Open opportunities at QuantaLabs across post-quantum training, strategic advisory, and contractual migration engineering.
+            Open opportunities at QuantaLabs across quantum error correction research, post-quantum training, strategic advisory, and contractual migration engineering.
           </p>
         </div>
 

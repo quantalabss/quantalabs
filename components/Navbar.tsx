@@ -129,10 +129,19 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = mobileMenuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileMenuOpen]);
+
   return (
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 font-sans ${
-        isScrolled
+        mobileMenuOpen
+          ? "bg-white border-b border-[#E4E8DA]"
+          : isScrolled
           ? "bg-white/92 backdrop-blur-md shadow-[0_4px_24px_rgba(13,15,12,0.04)]"
           : "bg-transparent"
       }`}
@@ -277,60 +286,58 @@ export default function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Navigation Menu */}
+      {/* Mobile Navigation Menu (single clean scrollable list) */}
       {mobileMenuOpen && (
-        <div className="md:hidden fixed inset-x-0 top-20 bottom-0 z-50 bg-white flex flex-col border-t border-[#E4E8DA]">
-          <div className="flex-1 overflow-y-auto overscroll-contain px-4 pt-3 pb-6 space-y-1">
-            {NAV_ITEMS.map((item) => (
-              <div key={item.name} className="py-2">
-                <div className="px-3 py-2 text-xs font-mono uppercase tracking-widest text-[#5E6457] border-b border-[#E4E8DA]/60">
-                  {item.name}
-                </div>
-                <div className="mt-2 space-y-1 pl-3">
-                  {item.dropdown.map((dropdownItem) => {
-                    const external = dropdownItem.href.startsWith("http");
-                    return (
-                      <Link
-                        key={dropdownItem.title}
-                        href={dropdownItem.href}
-                        target={external ? "_blank" : undefined}
-                        rel={external ? "noopener noreferrer" : undefined}
-                        onClick={() => setMobileMenuOpen(false)}
-                        className="flex items-center justify-between px-3 py-2.5 text-sm font-medium text-[#4A4F44] hover:text-[#0D0F0C]"
-                      >
-                        <span className="flex items-center gap-2">
-                          <span>{dropdownItem.title}</span>
-                          {dropdownItem.badge && (
-                            <span className="text-[10px] font-mono tracking-wider px-2 py-0.5 bg-[#F4FAD2] text-[#4E6300] border border-[#D9F94C] rounded-full lowercase">
-                              {dropdownItem.badge}
-                            </span>
-                          )}
-                        </span>
-                        {external ? (
-                          <ArrowUpRight className="w-3.5 h-3.5 text-[#5E6457]" />
-                        ) : (
-                          <ArrowRight className="w-3.5 h-3.5 text-[#5E6457]" />
-                        )}
-                      </Link>
-                    );
-                  })}
-                </div>
+        <div className="md:hidden fixed inset-x-0 top-20 bottom-0 z-50 bg-white overflow-y-auto overscroll-contain px-4 pt-4 pb-10 space-y-2">
+          {NAV_ITEMS.map((item) => (
+            <div key={item.name} className="py-2">
+              <div className="px-3 py-2 text-xs font-mono uppercase tracking-widest text-[#5E6457] border-b border-[#E4E8DA]/60">
+                {item.name}
               </div>
-            ))}
-          </div>
+              <div className="mt-2 space-y-1 pl-3">
+                {item.dropdown.map((dropdownItem) => {
+                  const external = dropdownItem.href.startsWith("http");
+                  return (
+                    <Link
+                      key={dropdownItem.title}
+                      href={dropdownItem.href}
+                      target={external ? "_blank" : undefined}
+                      rel={external ? "noopener noreferrer" : undefined}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className="flex items-center justify-between px-3 py-2.5 text-sm font-medium text-[#4A4F44] hover:text-[#0D0F0C]"
+                    >
+                      <span className="flex items-center gap-2">
+                        <span>{dropdownItem.title}</span>
+                        {dropdownItem.badge && (
+                          <span className="text-[10px] font-mono tracking-wider px-2 py-0.5 bg-[#F4FAD2] text-[#4E6300] border border-[#D9F94C] rounded-full lowercase">
+                            {dropdownItem.badge}
+                          </span>
+                        )}
+                      </span>
+                      {external ? (
+                        <ArrowUpRight className="w-3.5 h-3.5 text-[#5E6457]" />
+                      ) : (
+                        <ArrowRight className="w-3.5 h-3.5 text-[#5E6457]" />
+                      )}
+                    </Link>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
 
-          <div className="shrink-0 px-4 py-4 border-t border-[#E4E8DA] bg-white flex flex-col gap-2.5 pb-[max(1rem,env(safe-area-inset-bottom))]">
+          <div className="pt-6 pb-[max(1rem,env(safe-area-inset-bottom))] flex flex-col gap-3 border-t border-[#E4E8DA]">
             <Link
               href="/developer-program"
               onClick={() => setMobileMenuOpen(false)}
-              className="block w-full text-center px-5 py-3 rounded-full bg-[#D9F94C] border border-[#C6E836] text-[#0D0F0C] text-xs font-mono uppercase tracking-wider font-semibold hover:bg-[#CBEB3B] transition-colors"
+              className="block w-full text-center px-5 py-3.5 rounded-full bg-[#D9F94C] border border-[#C6E836] text-[#0D0F0C] text-xs font-mono uppercase tracking-wider font-semibold hover:bg-[#CBEB3B] transition-colors"
             >
               Developer Program
             </Link>
             <Link
               href="/contact"
               onClick={() => setMobileMenuOpen(false)}
-              className="block w-full text-center px-5 py-3 rounded-full bg-[#0D0F0C] text-white text-xs font-mono uppercase tracking-wider font-medium hover:bg-[#4E6300] transition-colors"
+              className="block w-full text-center px-5 py-3.5 rounded-full bg-[#0D0F0C] text-white text-xs font-mono uppercase tracking-wider font-medium hover:bg-[#4E6300] transition-colors"
             >
               Contact Us
             </Link>
