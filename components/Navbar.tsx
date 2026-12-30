@@ -100,6 +100,7 @@ const NAV_ITEMS: NavItem[] = [
         title: "Research",
         description: "Applied cryptography preprints and technical notes",
         href: "/research",
+        badge: "active",
       },
       {
         title: "Blog",

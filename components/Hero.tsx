@@ -3,7 +3,7 @@
 // DATE: 2026-08-07 | VERSION: 4.4
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 
 const staticAsciiArt = (() => {
@@ -113,23 +113,24 @@ export default function Hero() {
               </h1>
             </div>
 
-            <p className="text-lg sm:text-xl text-[#4B5248] leading-relaxed font-normal max-w-2xl mb-9">
-              We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.
+            <p className="text-lg sm:text-xl text-[#4A4F44] leading-relaxed font-normal max-w-2xl mb-9">
+              We build open-source quantum compiler software, research quantum error correction under noisy conditions, and help organizations migrate safely to post-quantum security.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
               <Link
-                href="/quantum"
-                className="group flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#D9F94C] text-[#0D0F0C] font-mono text-xs sm:text-[13px] font-medium uppercase tracking-widest hover:bg-[#0D0F0C] hover:text-[#D9F94C] transition-all shadow-xs"
+                href="/contact"
+                className="group flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#D9F94C] border border-[#C6E836] text-[#0D0F0C] font-mono text-xs sm:text-[13px] font-semibold uppercase tracking-widest hover:bg-[#0D0F0C] hover:border-[#0D0F0C] hover:text-[#D9F94C] transition-all shadow-xs"
               >
-                <span>Explore Quantum</span>
+                <span>Start PQC Migration</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <Link
-                href="/pqc"
+                href="/developer-program"
                 className="group flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white text-[#0D0F0C] border border-[#D6DCC8] font-mono text-xs sm:text-[13px] font-medium uppercase tracking-widest hover:border-[#0D0F0C] hover:bg-[#F6F8F0] transition-all shadow-xs"
               >
-                <span>Explore PQC</span>
-                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <span>Join Free Training</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
             </div>
           </motion.div>

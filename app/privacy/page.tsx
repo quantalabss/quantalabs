@@ -1,121 +1,133 @@
-// CHANGED: Redesigned for Deep Tech Light Mode aesthetic.
-// DATE: 2026-08-07 | VERSION: 4.0
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy",
+  title: "Privacy Policy",
   alternates: { canonical: "/privacy" },
-  description: "Privacy policy for QuantaLabs Private Limited.",
+  description:
+    "Privacy Policy for QuantaLabs Private Limited covering website inquiries, developer training, workshops, hackathons, and careers.",
 };
 
 export default function PrivacyPolicy() {
   return (
-    <div className="bg-white min-h-screen pt-32 pb-24 text-[#111111] font-sans selection:bg-[#C4ED5F] selection:text-black">
+    <div className="bg-transparent min-h-screen pt-36 pb-24 text-[#0D0F0C] font-sans selection:bg-[#4E6300] selection:text-[#0D0F0C]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="mb-16 pb-12 border-b border-gray-200">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-gray-200 mb-8 shadow-sm">
-            <span className="w-1.5 h-1.5 bg-[#C4ED5F]"></span>
-            <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">Legal</span>
+        <div className="mb-14 pb-10 border-b border-[#E4E8DA]">
+          <div className="text-[11px] tracking-[0.2em] text-[#4E6300] uppercase font-mono font-semibold mb-4">
+            Legal
           </div>
-          <h1 className="text-4xl sm:text-5xl md:text-7xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.05] break-words">
+          <h1 className="text-4xl sm:text-6xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.06] break-words">
             Privacy Policy.
           </h1>
-          <p className="mt-8 text-sm text-gray-500 font-mono uppercase tracking-widest font-medium">
-            Last Updated: June 2026
+          <p className="mt-6 text-xs text-[#5E6457] font-mono uppercase tracking-widest font-medium">
+            Last Updated: December 2026
           </p>
         </div>
 
-        <div className="space-y-12 text-gray-600 font-normal leading-relaxed text-sm md:text-base">
+        <div className="space-y-10 text-[#4A4F44] font-normal leading-relaxed text-sm md:text-base">
           <section>
-            <h2 className="text-xl font-display font-medium text-[#111111] mb-4">
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-3">
               1. Introduction
             </h2>
-            <p className="mb-4">
+            <p className="mb-3">
               QuantaLabs Private Limited (&quot;QuantaLabs&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;)
-              respects your privacy and is committed to protecting your personal
-              data. This Privacy Policy explains how we collect, use, disclose,
-              and safeguard your information when you visit our website
-              (quantalabs.cc), use our post-quantum cryptography APIs, or engage
-              with our enterprise services.
+              respects your privacy and is committed to protecting personal data
+              collected through <strong>quantalabs.cc</strong> and our associated
+              programs, APIs, and services.
             </p>
             <p>
-              As a cryptography engineering company, we believe in data
-              minimization. We only collect the data necessary to provide our
-              services and secure our infrastructure.
+              We follow strict data minimization: we collect only the details
+              you voluntarily submit or that are technically required to keep our
+              site secure. We never sell or rent your personal data to third
+              parties.
             </p>
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#111111] mb-4">
-              2. Data We Collect
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-3">
+              2. Information We Collect Across Our Forms &amp; Programs
             </h2>
-            <p className="mb-4">
-              We may collect, use, store, and transfer different kinds of data
-              about you, including:
-            </p>
-            <ul className="list-disc pl-6 space-y-2 text-gray-600">
+            <ul className="list-disc pl-6 space-y-2.5">
               <li>
-                <strong className="text-gray-800 font-medium">Identity and Contact Data:</strong> Name, email address,
-                company name, and job title when you book a consultation or
-                contact us.
+                <strong className="text-[#0D0F0C] font-medium">Contact &amp; Partnership Inquiries (`/contact`):</strong>{" "}
+                Name, email address, organization/company name, inquiry topic
+                (such as PQC migration, quantum computing collaboration, campus
+                event hosting, or press), and your message.
               </li>
               <li>
-                <strong className="text-gray-800 font-medium">Technical Data:</strong> IP addresses, browser type,
-                time zone setting, and operating system when you interact with
-                our website.
+                <strong className="text-[#0D0F0C] font-medium">Developer Program &amp; Certification (`/developer-program`):</strong>{" "}
+                Registration type (organization or individual), name, email,
+                company or affiliation, team size, training focus, technology
+                stack, goals, and completion status for issuing QuantaLabs
+                completion certificates.
               </li>
               <li>
-                <strong className="text-gray-800 font-medium">Usage Data:</strong> Information about how you use our
-                APIs, website, and services. We do not inspect the contents of
-                encrypted payloads passing through our infrastructure.
+                <strong className="text-[#0D0F0C] font-medium">Workshops, Courses &amp; Hackathons (`/workshops`, `/courses`, `/hackathons`):</strong>{" "}
+                Name, email address, and college/organization affiliation when
+                you join an event waitlist or register interest.
+              </li>
+              <li>
+                <strong className="text-[#0D0F0C] font-medium">Careers &amp; Internship Applications (`/careers`):</strong>{" "}
+                Name, email, role applied for, portfolio/GitHub/LinkedIn/resume
+                links, and application notes you provide.
+              </li>
+              <li>
+                <strong className="text-[#0D0F0C] font-medium">Bot &amp; Abuse Protection (Cloudflare Turnstile):</strong>{" "}
+                Public forms use Cloudflare Turnstile to prevent automated spam.
+                Cloudflare processes transient verification signals solely to
+                validate human submissions.
+              </li>
+              <li>
+                <strong className="text-[#0D0F0C] font-medium">Technical &amp; Usage Telemetry:</strong>{" "}
+                Standard server logs (IP address, user agent, request path) used
+                strictly for reliability, security, and abuse prevention.
               </li>
             </ul>
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#111111] mb-4">
-              3. How We Use Your Data
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-3">
+              3. How We Use &amp; Retain Your Data
             </h2>
-            <p className="mb-4">
-              We will only use your personal data when the law allows us to.
-              Most commonly, we will use your personal data in the following
-              circumstances:
-            </p>
-            <ul className="list-disc pl-6 space-y-2 text-gray-600">
-              <li>To provide and manage your access to our services and APIs.</li>
-              <li>To manage our relationship with you, including notifying you about changes to our terms or privacy policy.</li>
-              <li>To administer and protect our business and website (including troubleshooting, data analysis, testing, system maintenance, support, reporting, and hosting of data).</li>
-              <li>To deliver relevant website content to you.</li>
+            <ul className="list-disc pl-6 space-y-2.5">
+              <li>To respond to technical, commercial, partnership, or campus event inquiries.</li>
+              <li>To onboard teams or individuals to the Developer Program and issue verifiable completion certificates.</li>
+              <li>To send event dates, session links, and updates you explicitly opted into for Workshops, Courses, or Hackathons.</li>
+              <li>To evaluate engineering, research, and internship applications.</li>
+              <li>To maintain security, prevent spam, and comply with applicable Indian law, including the Digital Personal Data Protection (DPDP) Act, 2023.</li>
             </ul>
           </section>
 
           <section>
-            <h2 className="text-xl font-display font-medium text-[#111111] mb-4">
-              4. Cryptographic Security
+            <h2 className="text-xl font-display font-medium text-[#0D0F0C] mb-3">
+              4. Your Rights &amp; Data Deletion
             </h2>
-            <p className="mb-4">
-              While we engineer solutions designed to protect data against
-              Cryptographically Relevant Quantum Computers (CRQCs), please note
-              that standard website communications may utilize classical
-              cryptography (such as TLS 1.3) unless otherwise specified. For
-              secure transmission of vulnerability reports, please utilize our
-              provided PGP key on the Contact page.
+            <p className="mb-3">
+              You may request access to, correction of, or deletion of any
+              personal information you have submitted through our forms at any
+              time by emailing{" "}
+              <a
+                href="mailto:contact@quantalabs.cc"
+                className="text-[#0D0F0C] font-medium underline decoration-[#D9F94C] decoration-2 underline-offset-4 hover:text-[#4E6300]"
+              >
+                contact@quantalabs.cc
+              </a>
+              .
+            </p>
+            <p>
+              For confidential vulnerability disclosures or sensitive diagrams,
+              you may encrypt your message using our PGP public key available on
+              the Contact page.
             </p>
           </section>
 
-          <section>
-            <h2 className="text-xl font-display font-medium text-[#111111] mb-4">
-              5. Contact Us
+          <section className="rounded-3xl bg-[#F6F8F0] border border-[#E4E8DA] p-7">
+            <h2 className="text-lg font-display font-medium text-[#0D0F0C] mb-2">
+              5. Data Protection Contact
             </h2>
-            <p>
-              If you have any questions about this Privacy Policy or our privacy
-              practices, please contact our Data Protection Officer at:
+            <p className="text-sm leading-relaxed">
+              <strong className="text-[#0D0F0C]">Email:</strong> contact@quantalabs.cc (or privacy@quantalabs.cc)
               <br />
-              <br />
-              <strong className="text-gray-800 font-medium">Email:</strong> privacy@quantalabs.cc
-              <br />
-              <strong className="text-gray-800 font-medium">Address:</strong> QuantaLabs Private Limited, Coimbatore,
-              Tamil Nadu, India
+              <strong className="text-[#0D0F0C]">Entity:</strong> QuantaLabs Private Limited, 1st Floor, Smartspaces, 57-A, KS Ramasamy St, Coimbatore &ndash; 641038, Tamil Nadu, India
             </p>
           </section>
         </div>

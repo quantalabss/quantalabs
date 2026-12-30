@@ -2,7 +2,7 @@ import { getPostBySlug, getAllPosts } from '@/lib/mdx';
 import { MDXRemote } from 'next-mdx-remote/rsc';
 import rehypePrettyCode from 'rehype-pretty-code';
 import Link from 'next/link';
-import { ArrowLeft, Calendar, User } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, User } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import ShareButton from '@/components/ShareButton';
 
@@ -91,23 +91,24 @@ export default async function BlogPost(props: { params: Promise<{ slug: string }
           </div>
 
           {/* Inline Developer Training CTA */}
-          <div className="mt-12 bg-white border border-[#E4E8DA] border-t-2 border-t-[#4E6300] p-8 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div className="mt-12 rounded-3xl bg-[#F6F8F0] border border-[#E4E8DA] p-8 sm:p-10 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-6">
             <div>
               <span className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold block mb-2">
                 Free PQC Developer Training
               </span>
-              <h3 className="text-xl sm:text-2xl font-display font-medium text-[#0D0F0C] mb-1.5">
+              <h3 className="text-xl sm:text-2xl font-display font-light text-[#0D0F0C] mb-1.5">
                 Train your team for post-quantum migration.
               </h3>
-              <p className="text-sm text-[#4a4843] leading-relaxed max-w-xl">
+              <p className="text-sm text-[#4A4F44] leading-relaxed max-w-xl">
                 Learn CBOM auditing, NIST FIPS 203/204 integration, and zero-downtime rollout, using QuantaCipher or your own implementations.
               </p>
             </div>
             <Link
               href="/developer-program"
-              className="shrink-0 inline-flex items-center justify-center px-6 py-3.5 bg-[#D9F94C] text-[#0D0F0C] font-medium font-mono text-xs uppercase tracking-widest hover:bg-[#0D0F0C] transition-colors"
+              className="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#D9F94C] border border-[#C6E836] text-[#0D0F0C] font-semibold font-mono text-xs uppercase tracking-widest hover:bg-[#0D0F0C] hover:border-[#0D0F0C] hover:text-white transition-colors"
             >
-              Enroll Free &rarr;
+              <span>Enroll Free</span>
+              <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
         </div>

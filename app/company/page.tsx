@@ -171,6 +171,152 @@ export default function CompanyPage() {
                 , teams can learn hands-on with zero vendor lock-in.
               </p>
             </section>
+
+            {/* Founders */}
+            <section className="space-y-6 pt-8 border-t border-[#E4E8DA]">
+              <div className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold">
+                Leadership
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-display font-light text-[#0D0F0C]">
+                Founders
+              </h2>
+
+              <div className="grid grid-cols-1 gap-6">
+                <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-sm">
+                  <div className="flex flex-wrap items-start justify-between gap-4 mb-4">
+                    <div>
+                      <div className="text-xs font-mono uppercase tracking-widest text-[#4E6300] font-semibold mb-1">
+                        Founder &amp; Director
+                      </div>
+                      <h3 className="text-2xl font-display font-light text-[#0D0F0C]">
+                        Kishore K
+                      </h3>
+                    </div>
+                    <a
+                      href="https://www.linkedin.com/in/kishore-k-100819212/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#F6F8F0] border border-[#E4E8DA] text-xs font-mono uppercase tracking-wider text-[#0D0F0C] hover:bg-[#D9F94C] hover:border-[#D9F94C] transition-colors font-medium"
+                    >
+                      <span>LinkedIn</span>
+                      <ArrowUpRight className="w-3.5 h-3.5" />
+                    </a>
+                  </div>
+
+                  <p className="text-sm sm:text-base text-[#4A4F44] leading-relaxed mb-4">
+                    Kishore is a hands-on systems and cryptography engineer who moved from production blockchain protocols and distributed infrastructure into post-quantum security and quantum software engineering. At QuantaLabs, he sets product architecture, writes core Rust and WebAssembly implementations for QuantaCipher and QSynx, and oversees independent security audits, patent filings, and applied research preprints.
+                  </p>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-[#E4E8DA] text-xs">
+                    <div className="rounded-2xl bg-[#F6F8F0] px-4 py-3">
+                      <div className="font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-0.5">Engineering</div>
+                      <div className="text-[#4A4F44]">Rust, WASM, QSynx &amp; SDK architecture</div>
+                    </div>
+                    <div className="rounded-2xl bg-[#F6F8F0] px-4 py-3">
+                      <div className="font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-0.5">Assurance &amp; IP</div>
+                      <div className="text-[#4A4F44]">Security audits, ACVP vectors &amp; patents</div>
+                    </div>
+                    <div className="rounded-2xl bg-[#F6F8F0] px-4 py-3">
+                      <div className="font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-0.5">Partnerships</div>
+                      <div className="text-[#4A4F44]">Startup programs, grants &amp; enterprise pilots</div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-sm">
+                  <div className="mb-4">
+                    <div className="text-xs font-mono uppercase tracking-widest text-[#4E6300] font-semibold mb-1">
+                      Co-Founder &amp; Director
+                    </div>
+                    <h3 className="text-2xl font-display font-light text-[#0D0F0C]">
+                      Arthi K
+                    </h3>
+                  </div>
+
+                  <p className="text-sm sm:text-base text-[#4A4F44] leading-relaxed mb-4">
+                    Arthi brings over five years of experience across web research, structured data management, enterprise sales, and lead generation, including leading a five-person research team. At QuantaLabs, she leads commercial outreach, marketing strategy, BFSI and enterprise prospecting, and client relationship operations.
+                  </p>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-[#E4E8DA] text-xs">
+                    <div className="rounded-2xl bg-[#F6F8F0] px-4 py-3">
+                      <div className="font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-0.5">Pipeline</div>
+                      <div className="text-[#4A4F44]">Enterprise &amp; BFSI prospect research</div>
+                    </div>
+                    <div className="rounded-2xl bg-[#F6F8F0] px-4 py-3">
+                      <div className="font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-0.5">Marketing</div>
+                      <div className="text-[#4A4F44]">Campaigns, positioning &amp; brand growth</div>
+                    </div>
+                    <div className="rounded-2xl bg-[#F6F8F0] px-4 py-3">
+                      <div className="font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-0.5">Operations</div>
+                      <div className="text-[#4A4F44]">Client onboarding &amp; partner coordination</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* Team & Advisory */}
+            <section className="space-y-6 pt-8 border-t border-[#E4E8DA]">
+              <div className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold">
+                How We Work
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-display font-light text-[#0D0F0C]">
+                Team, Collaborators &amp; Advisors
+              </h2>
+              <p className="text-base sm:text-lg">
+                QuantaLabs intentionally operates as a compact, agile core rather than a bloated hierarchy. Instead of a static headcount, we collaborate across a dynamic network of contract specialists, researchers, interns, and partner organizations tailored to each technical milestone.
+              </p>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="bg-white rounded-2xl border border-[#E4E8DA] p-5">
+                  <div className="text-xs font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-1.5">
+                    Contract Researchers
+                  </div>
+                  <p className="text-sm text-[#4A4F44] leading-relaxed">
+                    Domain specialists contributing to quantum error-correction decoding, applied cryptography preprints, and formal verification.
+                  </p>
+                </div>
+
+                <div className="bg-white rounded-2xl border border-[#E4E8DA] p-5">
+                  <div className="text-xs font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-1.5">
+                    PQC Migration Engineers
+                  </div>
+                  <p className="text-sm text-[#4A4F44] leading-relaxed">
+                    Contract engineers supporting CBOM discovery, hybrid TLS rollouts, 5G telecom integrations, and independent security reviews.
+                  </p>
+                </div>
+
+                <div className="bg-white rounded-2xl border border-[#E4E8DA] p-5">
+                  <div className="text-xs font-mono uppercase tracking-wider text-[#4E6300] font-semibold mb-1.5">
+                    Interns &amp; Partners
+                  </div>
+                  <p className="text-sm text-[#4A4F44] leading-relaxed">
+                    Student interns, guest workshop practitioners, and partner organizations collaborating on tooling, benchmarks, and pilots.
+                  </p>
+                </div>
+              </div>
+
+              <div className="rounded-3xl bg-[#F6F8F0] border border-[#E4E8DA] p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+                <div>
+                  <div className="text-xs font-mono uppercase tracking-widest text-[#4E6300] font-semibold mb-1.5">
+                    Advisory Board &middot; Open
+                  </div>
+                  <h3 className="text-lg font-display font-light text-[#0D0F0C] mb-1">
+                    Seeking Senior Advisors (10+ Years Experience)
+                  </h3>
+                  <p className="text-sm text-[#4A4F44] leading-relaxed">
+                    If you bring a decade or more of experience in quantum computing, applied cryptography, telecom security, or enterprise infrastructure, we would love to hear from you.
+                  </p>
+                </div>
+                <Link
+                  href="/careers"
+                  className="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#0D0F0C] text-white text-xs font-mono uppercase tracking-wider font-medium hover:bg-[#4E6300] transition-colors self-start sm:self-center"
+                >
+                  <span>View Careers &amp; Advisory</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </section>
           </article>
 
           {/* Sticky Company Facts Sidebar */}
