@@ -62,15 +62,15 @@ export default function CustomSelect({
         disabled={disabled}
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
-        className={`w-full flex items-center justify-between px-4 py-3 text-left transition-colors border cursor-pointer disabled:opacity-50 ${
+        className={`w-full rounded-2xl flex items-center justify-between px-4 py-3.5 text-left transition-colors border cursor-pointer disabled:opacity-50 ${
           open
-            ? "bg-white border-[#4E6300]"
+            ? "bg-white border-[#4E6300] ring-2 ring-[#D9F94C]/60"
             : error
               ? "bg-white border-red-500"
-              : "bg-white border-[#E4E8DA] hover:border-[#4E6300]/60"
+              : "bg-white border-[#E4E8DA] hover:border-[#0D0F0C]/30"
         }`}
       >
-        <span className={selectedOption ? "text-[#0D0F0C] truncate pr-2" : "text-gray-400 truncate pr-2"}>
+        <span className={selectedOption ? "text-sm text-[#0D0F0C] truncate pr-2" : "text-sm text-gray-400 truncate pr-2"}>
           {selectedOption ? selectedOption.label : placeholder}
         </span>
         <ChevronDown
@@ -81,7 +81,7 @@ export default function CustomSelect({
       </button>
 
       {open && (
-        <div className="absolute z-30 left-0 right-0 mt-1 bg-white border border-[#4E6300] shadow-xl max-h-72 overflow-y-auto">
+        <div className="absolute z-30 left-0 right-0 mt-2 bg-white rounded-2xl border border-[#E4E8DA] shadow-xl p-1.5 max-h-72 overflow-y-auto">
           {options.map((option) => {
             const selected = value === option.value;
             return (
@@ -92,10 +92,10 @@ export default function CustomSelect({
                   onChange(option.value);
                   setOpen(false);
                 }}
-                className={`w-full text-left px-4 py-3 border-b border-[#E4E8DA] last:border-b-0 flex items-start justify-between gap-3 transition-colors cursor-pointer ${
+                className={`w-full text-left px-3.5 py-3 rounded-xl flex items-start justify-between gap-3 transition-colors cursor-pointer ${
                   selected
-                    ? "bg-white border-l-2 border-l-[#4E6300]"
-                    : "hover:bg-white"
+                    ? "bg-[#F4FAD2]"
+                    : "hover:bg-[#F6F8F0]"
                 }`}
               >
                 <div>
@@ -103,7 +103,7 @@ export default function CustomSelect({
                     {option.label}
                   </div>
                   {option.desc && (
-                    <div className="text-xs text-[#4a4843] mt-0.5">
+                    <div className="text-xs text-[#4A4F44] mt-0.5">
                       {option.desc}
                     </div>
                   )}

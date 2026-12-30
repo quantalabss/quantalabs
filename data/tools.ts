@@ -17,7 +17,7 @@ export const TOOLS: ToolEntry[] = [
     id: "qsynx",
     name: "QSynx",
     description:
-      "A Clifford+T circuit compiler written in Rust for OpenQASM 2.0/3.0 circuits, with Python bindings and built-in equivalence verification.",
+      "A fault-tolerant quantum compiler written in Rust for OpenQASM 2.0/3.0 circuits, with Python bindings and built-in equivalence verification.",
     category: "Quantum Computing",
     status: "Open Source",
     link: "https://github.com/quantalabss/qsynx",

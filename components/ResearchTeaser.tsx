@@ -133,7 +133,7 @@ export default function ResearchTeaser() {
               cbom-index
             </h3>
             <p className="text-sm text-[#4A4F44] leading-relaxed">
-              Our open, reproducible benchmark for CBOM cryptographic discovery tools—testing precision, recall, and determinism across Python, Java, JS/TS, Go, C, and Rust on public and blind suites, alongside real-world Nginx, Keycloak, and Open5GS scans.
+              Our open, reproducible benchmark for CBOM cryptographic discovery tools, testing precision, recall, and determinism across Python, Java, JS/TS, Go, C, and Rust on public and blind suites, alongside real-world Nginx, Keycloak, and Open5GS scans.
             </p>
           </div>
           <div className="flex flex-wrap gap-3 shrink-0">

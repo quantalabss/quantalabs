@@ -166,7 +166,7 @@ export default function QSynxPlayground() {
             Try QSynx: Circuit Compilation Preview
           </h2>
           <p className="text-base text-[#4A4F44] leading-relaxed">
-            Inspect verified <code className="font-mono text-xs text-[#0D0F0C]">qsynx compile</code> &amp; <code className="font-mono text-xs text-[#0D0F0C]">qsynx verify</code> outputs at <code className="font-mono text-xs text-[#0D0F0C]">eps = 1e-3</code>—no sign-in required.
+            Inspect verified <code className="font-mono text-xs text-[#0D0F0C]">qsynx compile</code> &amp; <code className="font-mono text-xs text-[#0D0F0C]">qsynx verify</code> outputs at <code className="font-mono text-xs text-[#0D0F0C]">eps = 1e-3</code>, no sign-in required.
           </p>
         </div>
 

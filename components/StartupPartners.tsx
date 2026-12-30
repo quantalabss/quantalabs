@@ -45,9 +45,9 @@ export default function StartupPartners() {
   const track = [...partners, ...partners];
 
   return (
-    <section className="pt-4 pb-12 sm:pt-6 sm:pb-16 bg-transparent">
+    <section className="pt-2 pb-8 sm:pb-10 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <p className="text-center text-xs font-mono tracking-[0.2em] text-[#5E6457] uppercase mb-8">
+        <p className="text-center text-xs font-mono tracking-[0.2em] text-[#5E6457] uppercase mb-5">
           Supported by startup programs
         </p>
 

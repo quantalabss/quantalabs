@@ -52,7 +52,7 @@ export default function ContactPage() {
                 contact@quantalabs.cc
               </a>
               <p className="text-sm text-[#4A4F44] mt-3 leading-relaxed">
-                Direct engineering response—no sales queues.
+                Direct engineering response, no sales queues.
               </p>
             </div>
 

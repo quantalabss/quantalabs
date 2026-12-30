@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowLeftRight, ArrowUpRight } from "lucide-react";
 
 export default function ApproachSection() {
   return (
@@ -35,7 +35,7 @@ export default function ApproachSection() {
                 <span className="px-3 py-1.5 rounded-full bg-white border border-[#E4E8DA] font-medium">
                   Quantum Compilers
                 </span>
-                <span className="text-[#4E6300]">&harr;</span>
+                <ArrowLeftRight className="w-3.5 h-3.5 text-[#4E6300] shrink-0" />
                 <span className="px-3 py-1.5 rounded-full bg-[#D9F94C] font-semibold">
                   PQC Infrastructure
                 </span>

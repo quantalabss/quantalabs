@@ -2,13 +2,13 @@
 title: "Inside a CycloneDX CBOM: How to Read Cryptographic Dependencies, Blast Radius, and Real Evidence"
 date: "2026-12-25"
 author: "QuantaLabs Engineering"
-excerpt: "How CycloneDX Cryptographic Bill of Materials (CBOM) models algorithms, certificates, keys, and cascading dependency blast radius — and how to tell real findings apart from scanner noise."
-image: "/images/blog/hybrid-hero.jpg"
+excerpt: "How CycloneDX Cryptographic Bill of Materials (CBOM) models algorithms, certificates, keys, and cascading dependency blast radius, and how to tell real findings apart from scanner noise."
+image: "/images/blog/cbom-supply-chain.jpg"
 ---
 
-Most security teams already know how to read a Software Bill of Materials (SBOM): it lists packages, versions, and known CVEs. A **Cryptographic Bill of Materials (CBOM)** extends that exact same supply-chain model to **cryptography** — documenting every algorithm, key length, certificate, protocol, and cryptographic library inside an application.
+Most security teams already know how to read a Software Bill of Materials (SBOM): it lists packages, versions, and known CVEs. A **Cryptographic Bill of Materials (CBOM)** extends that exact same supply-chain model to **cryptography**, documenting every algorithm, key length, certificate, protocol, and cryptographic library inside an application.
 
-Yet when engineers open their first CBOM JSON file, it often feels overwhelming. A single microservice scan can contain hundreds of components. Knowing how to read the structure — and how to spot unreliable scanner output — turns raw JSON into a clear migration roadmap.
+Yet when engineers open their first CBOM JSON file, it often feels overwhelming. A single microservice scan can contain hundreds of components. Knowing how to read the structure, and how to spot unreliable scanner output, turns raw JSON into a clear migration roadmap.
 
 ---
 
@@ -16,7 +16,7 @@ Yet when engineers open their first CBOM JSON file, it often feels overwhelming.
 
 In a standard CycloneDX CBOM, cryptographic entries live inside `components` with `cryptoProperties.assetType` telling you what kind of asset you are looking at:
 
-* **`algorithm`:** Primitives actually invoked or configured — symmetric ciphers (`AES-256-GCM`, `ChaCha20-Poly1305`), hashes (`SHA-256`, `MD5`), asymmetric schemes (`RSA`, `ECDSA`, `ECDH`, `Ed25519`), key derivation functions (`PBKDF2`, `Argon2`), and post-quantum primitives (`ML-KEM`, `ML-DSA`).
+* **`algorithm`:** Primitives actually invoked or configured, symmetric ciphers (`AES-256-GCM`, `ChaCha20-Poly1305`), hashes (`SHA-256`, `MD5`), asymmetric schemes (`RSA`, `ECDSA`, `ECDH`, `Ed25519`), key derivation functions (`PBKDF2`, `Argon2`), and post-quantum primitives (`ML-KEM`, `ML-DSA`).
 * **`certificate`:** X.509 certificates (`.pem`, `.crt`, `.der`) extracted from repositories or live endpoints, capturing the subject, signature algorithm, and public key size (e.g., whether a cert still uses RSA-2048 or SHA-1).
 * **`related-crypto-material`:** Private keys, public keys, Diffie-Hellman parameters, and keystores (PKCS#12 `.p12`, Java `.jks`) discovered in source trees or deployment bundles.
 * **`protocol`:** Transport and session protocols (`TLS`, `SSH`, `IPsec`) along with allowed protocol versions and cipher suites.

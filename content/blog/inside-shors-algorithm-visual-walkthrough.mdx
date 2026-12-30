@@ -1,0 +1,106 @@
+---
+title: "How Shor's Algorithm Breaks RSA Encryption (Step-by-Step Visual Guide)"
+date: "2026-12-29"
+author: "QuantaLabs Research"
+excerpt: "A complete, self-contained story: how RSA encryption locks data with two prime numbers, why scaling up stops normal supercomputers, and how Shor's algorithm finds the hidden rhythm to crack it."
+image: "/images/blog/shors-rsa-lock.jpg"
+---
+
+Every time you log into a bank, shop online, or open an encrypted message, your browser relies on a mathematical lock called **RSA encryption**.
+
+To understand why quantum computers threaten RSA, you do not need a physics degree or advanced math. You only need to understand one simple asymmetry: **multiplying is easy, un-multiplying is hard.**
+
+---
+
+### Part 1: How RSA Locks Your Data (In Plain English)
+
+Imagine you have two secret prime numbers: **3** and **5** *(remember, a prime number can only be divided evenly by 1 and itself)*.
+
+* **Locking the box (Easy):** Multiplying `3 × 5` takes a fraction of a second and gives **15**. You can publish `15` openly to the world as your **public lock**.
+* **Unlocking the box (Hard):** Anyone who wants to steal your secret key has to look at `15` and figure out which two prime numbers were multiplied together to make it.
+
+For `15`, that is obviously `3 × 5`. A human can do it in one second.
+
+#### Why Scaling Up Stops Every Classical Computer
+
+Now imagine instead of `3` and `5`, your browser picks **two secret 300-digit prime numbers** and multiplies them together to create a massive **600-digit public number** (that is what 2048-bit RSA actually is).
+
+* Multiplying two 300-digit numbers still takes your phone less than a millisecond.
+* **Un-multiplying** that 600-digit number by trying candidate divisors one by one on a normal computer (even the fastest classical supercomputer on Earth) would take **billions of years**, longer than the age of the universe.
+
+That gap between *"easy to multiply"* and *"impossible to un-multiply"* is what keeps RSA safe today.
+
+---
+
+### Part 2: Why a Quantum Computer Doesn't Just "Guess Everything at Once"
+
+You may have heard the popular myth: *"A qubit can be 0 and 1 at the same time, so a quantum computer just tries every number at once."*
+
+That is not how it works. Even if a quantum computer holds millions of candidate numbers in superposition, the moment you look at it to read the answer, quantum mechanics forces it to collapse to **just one random guess**, no better than flipping a coin.
+
+To break RSA, mathematician Peter Shor realized you have to stop trying to guess the answer directly, and instead **turn the problem into finding a repeating rhythm**.
+
+---
+
+### Part 3: Step-by-Step: How Shor's Algorithm Cracks the Lock
+
+Let's walk through how Shor's algorithm cracks our tiny example **`15`**, step by step, without skipping anything.
+
+#### Step 1: Pick a Random Starting Number and Line Up Two Rows
+Pick any smaller starting number that doesn't already share a factor with `15`, say **`7`**.
+
+Imagine two rows of boxes side by side:
+* **Row 1 (Steps):** `0, 1, 2, 3, 4, 5, 6, 7...`
+* **Row 2 (Leftovers):** At each step, multiply by `7`, divide by `15`, and keep only the **leftover** (remainder):
+  - Step `0`: start at **`1`**
+  - Step `1`: `1 × 7 = 7` → leftover is **`7`**
+  - Step `2`: `7 × 7 = 49` (`49 ÷ 15 = 3` with leftover **`4`**)
+  - Step `3`: `4 × 7 = 28` (`28 ÷ 15 = 1` with leftover **`13`**)
+  - Step `4`: `13 × 7 = 91` (`91 ÷ 15 = 6` with leftover **`1`**)
+  - Step `5`: `1 × 7 = 7` → leftover is **`7`**
+
+Look at Row 2: **`1, 7, 4, 13, 1, 7, 4, 13...`**
+
+It loops every **4 steps**. On a classical computer, you still wouldn't know the loop length without computing millions or trillions of steps for a 600-digit number.
+
+#### Step 2: Link the Two Rows Together
+A quantum computer prepares Row 1 in a superposition of *all* steps at once, and computes Row 2 alongside it so every step in Row 1 is linked to its leftover in Row 2.
+
+If we peek at Row 2 and see **`7`**, Row 1 instantly narrows down to *only* the steps that produced `7`:
+
+**Steps `1, 5, 9, 13...`**
+
+Every surviving step is spaced apart by the exact same repeat length: **4**.
+
+#### Step 3: Use Wave Interference to Hear the Beat
+If we measured Row 1 right now, we would still just get one random step (`1`, `5`, `9`, or `13`). We need the **spacing** between them.
+
+So the quantum computer passes Row 1 through a wave filter (called the **Quantum Fourier Transform**). Think of it like noise-canceling headphones:
+* Wrong spacings cancel each other out (**destructive interference**).
+* The true spacing, every **4 steps**, reinforces itself (**constructive interference**) and stands out clearly when measured.
+
+#### Step 4: Cut the Beat in Half to Open the Lock
+Once the quantum computer hands back the repeat length **4**, a regular laptop finishes in a microsecond:
+
+1. Cut the repeat length in half: `4 ÷ 2 = 2`.
+2. Look up the leftover at Step `2`: **`4`**.
+3. Check its two neighbors (`4 - 1 = 3` and `4 + 1 = 5`).
+4. Find the shared divisor with **`15`**:
+   - Largest shared divisor of `3` and `15` → **`3`**
+   - Largest shared divisor of `5` and `15` → **`5`**
+
+And just like that, the lock is broken: **`3 × 5 = 15`**.
+
+---
+
+### Part 4: Why This Breaks Real 600-Digit RSA Too
+
+On a classical computer, finding that repeating beat in a 600-digit number takes exponential time, billions of years.
+
+On a fault-tolerant quantum computer, wave interference finds the repeating beat in **polynomial time** (scaling smoothly with the number of digits). That is why organizations worldwide are migrating away from RSA and ECC to post-quantum cryptography standards like NIST **ML-KEM** and **ML-DSA** before large-scale fault-tolerant quantum hardware arrives.
+
+---
+
+### Try It Yourself
+
+You can step through this exact 4-step walkthrough interactively with different numbers on our [Courses](/courses) page.

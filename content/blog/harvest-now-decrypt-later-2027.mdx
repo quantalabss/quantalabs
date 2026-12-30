@@ -1,0 +1,44 @@
+---
+title: "What Is Harvest Now, Decrypt Later? Post-Quantum Risks for TLS, 5G, and Keys"
+date: "2026-12-29"
+author: "QuantaLabs Engineering"
+excerpt: "Not every system faces the same post-quantum deadline. A practical breakdown of what Harvest Now, Decrypt Later threatens today across TLS traffic, 5G roaming, and long-lived trust roots."
+image: "/images/blog/hndl-2027-security.jpg"
+---
+
+When engineering teams hear about **Harvest Now, Decrypt Later (HNDL)**, the hardest question is rarely *"is quantum computing real?"* The harder question is: **what actually needs to be migrated first, and why?**
+
+Treating every cryptographic key as an identical emergency wastes engineering time. Different protocols break on very different timelines.
+
+---
+
+### 1. Long-Lived Confidentiality: TLS, VPNs, and 5G Traffic
+
+Any encrypted session intercepted and archived today using classical ECDH or RSA key exchange can be decrypted retroactively once a cryptanalytically relevant quantum computer exists.
+
+* **TLS 1.3 and VPN Tunnels:** Regulated financial, healthcare, and government traffic with 7 to 20+ year confidentiality requirements is the highest-priority HNDL target. Migrating key exchange to hybrid `X25519 + ML-KEM-768` (NIST FIPS 203) closes the passive recording window immediately.
+* **5G Core & Roaming Interconnects:** Over-the-air subscriber identities (SUCI) and international N32 roaming traffic (SEPP) cross third-party transit networks, making them prime HNDL targets unless upgraded to post-quantum key encapsulation.
+
+---
+
+### 2. Long-Lived Trust Roots: Firmware, Root CAs, and Code Signing
+
+Unlike passive traffic capture, **digital signatures** (ECDSA, RSA) cannot be forged retroactively to alter past sessions. However, long-lived signing infrastructure carries a different risk: **migration lead time**.
+
+Embedded devices, IoT hardware, and offline industrial systems shipped today often stay in the field for 10 to 15 years with hardcoded root public keys. If those devices cannot verify NIST **FIPS 204 (`ML-DSA`)** or **FIPS 205 (`SLH-DSA`)** signatures, they will need hardware replacement rather than a software patch.
+
+---
+
+### 3. Short-Lived Authentication Tokens
+
+Short-lived OAuth2 access tokens or ephemeral session signatures expiring in minutes are *not* vulnerable to passive HNDL decryption of past traffic, because the token expires long before quantum hardware exists. Still, migrating internal identity providers and 5G SBA token gateways (NRF) early prevents last-minute breaking changes when signature sizes grow from 64 bytes to several kilobytes.
+
+---
+
+### Where to Start
+
+1. **Build a Cryptographic Inventory (CBOM):** Scan source code, dependencies, certificates, and live endpoints to find every RSA, ECDSA, and ECDH usage.
+2. **Prioritize HNDL Exposure:** Upgrade external TLS, VPNs, and sensitive data-at-rest wrapping to **FIPS 203 (`ML-KEM`)** or hybrid profiles first.
+3. **Test Packet & Header Budgets:** Validate hybrid TLS ClientHello sizes and larger PQC signatures in staging before rolling out to production.
+
+To test these workflows hands-on, explore [QuantaCipher](/pqc) or enroll in our free [Developer Program](/developer-program).

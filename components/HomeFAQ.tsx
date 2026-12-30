@@ -10,7 +10,7 @@ const homeFaqs = [
   },
   {
     q: "What is QSynx and what is your quantum error correction research?",
-    a: "QSynx is a Clifford+T circuit compiler written in Rust (releasing soon). Alongside QSynx, our Quantum Error Correction research focuses on decoding under noisy conditions.",
+    a: "QSynx is an open-source fault-tolerant quantum compiler written in Rust. Alongside QSynx, our Quantum Error Correction research focuses on decoding under noisy conditions.",
   },
   {
     q: "How does QuantaCipher work and can it run offline?",

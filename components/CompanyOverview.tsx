@@ -54,7 +54,7 @@ export default function CompanyOverview() {
                   </span>
                 </div>
                 <p className="text-sm text-[#4A4F44] leading-relaxed">
-                  Coimbatore, Tamil Nadu — engineering quantum software, cryptography research, and security tooling.
+                  Coimbatore, Tamil Nadu, engineering quantum software, cryptography research, and security tooling.
                 </p>
               </div>
             </div>

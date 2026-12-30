@@ -24,7 +24,7 @@ const PROOF_ITEMS = [
     metric: "8-Layer",
     label: "CBOM Discovery & Benchmark",
     detail:
-      "Cryptographic inventory across source, binaries, containers, TLS, and 5G—evaluated openly on our cbom-index benchmark.",
+      "Cryptographic inventory across source, binaries, containers, TLS, and 5G, evaluated openly on our cbom-index benchmark.",
     href: "https://quantalabss.github.io/cbom-index/",
     cta: "cbom-index",
     external: true,

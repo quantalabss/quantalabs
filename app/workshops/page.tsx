@@ -39,7 +39,7 @@ const AGENDA = [
 const OUTCOMES = [
   {
     title: "Real Migration Workflow",
-    desc: "See how cryptographic discovery (CBOM) and post-quantum migration actually work in real codebases—not just slides.",
+    desc: "See how cryptographic discovery (CBOM) and post-quantum migration actually work in real codebases, not just slides.",
   },
   {
     title: "Both Code & Cryptography Perspectives",
@@ -61,11 +61,8 @@ export default function WorkshopsPage() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Hero / Event Header */}
         <div className="mb-12 pb-10 border-b border-[#E4E8DA]">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white border border-[#E4E8DA] mb-6 shadow-xs">
-            <span className="w-1.5 h-1.5 bg-[#4E6300]" />
-            <span className="text-[11px] tracking-[0.2em] text-[#55534d] uppercase font-mono font-medium">
-              Free Live Virtual Event &bull; Jan&ndash;Feb 2027 (Dates TBA)
-            </span>
+          <div className="text-[11px] tracking-[0.2em] text-[#4E6300] uppercase font-mono font-semibold mb-4">
+            Free Live Virtual Event &bull; Jan&ndash;Feb 2027 (Dates TBA)
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.08] mb-5 max-w-4xl">
@@ -130,7 +127,7 @@ export default function WorkshopsPage() {
                     key={item.step}
                     className="pb-5 border-b border-[#E4E8DA] last:border-b-0 last:pb-0 flex items-start gap-4"
                   >
-                    <div className="shrink-0 w-12 text-center bg-white border border-[#E4E8DA] py-2">
+                    <div className="shrink-0 w-14 text-center rounded-2xl bg-[#F6F8F0] border border-[#E4E8DA] py-2.5">
                       <div className="text-xs font-mono font-bold text-[#4E6300]">{item.step}</div>
                       <div className="text-[10px] font-mono text-[#55534d]">{item.duration}</div>
                     </div>
@@ -179,24 +176,24 @@ export default function WorkshopsPage() {
 
           {/* Right: Registration Form */}
           <div className="lg:col-span-5 space-y-6 lg:sticky lg:top-32">
-            <div className="bg-white border border-[#E4E8DA] border-t-2 border-t-[#4E6300] p-8 shadow-sm">
+            <div className="bg-white rounded-3xl border border-[#E4E8DA] p-8 shadow-sm">
               <span className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold block mb-2">
                 Notify Me
               </span>
               <h2 className="text-2xl font-display font-light text-[#0D0F0C] mb-2">
                 Reserve Your Spot
               </h2>
-              <p className="text-sm text-[#4a4843] mb-6 leading-relaxed">
+              <p className="text-sm text-[#4A4F44] mb-6 leading-relaxed">
                 Leave your email below and we will send you the exact date and meeting link once the Jan&ndash;Feb 2027 session is finalized.
               </p>
               <WorkshopWaitlistForm />
             </div>
 
-            <div className="bg-[#0D0F0C] text-white border border-[#4E6300] p-6">
+            <div className="rounded-3xl bg-[#F6F8F0] border border-[#E4E8DA] p-7">
               <div className="text-[11px] font-mono uppercase tracking-widest text-[#4E6300] font-semibold mb-2">
                 Guest Speaker Format
               </div>
-              <p className="text-xs text-gray-300 leading-relaxed">
+              <p className="text-sm text-[#4A4F44] leading-relaxed">
                 We are pairing our engineering &amp; code walkthrough with an invited cryptography practitioner so attendees get both practical implementation skills and deep cryptographic context.
               </p>
             </div>

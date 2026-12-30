@@ -248,7 +248,7 @@ export default function WhoWeFor() {
             {STANDARD_LOGOS.map((item) => (
               <div
                 key={item.id}
-                title={`${item.name} — ${item.spec}`}
+                title={`${item.name}, ${item.spec}`}
                 aria-label={`${item.name} (${item.spec})`}
                 className="group relative flex flex-col items-center justify-center h-32 px-5 border-r border-b border-[#E4E8DA] hover:bg-[#F6F8F0] transition-colors duration-300 cursor-default"
               >
@@ -265,7 +265,7 @@ export default function WhoWeFor() {
           {/* Quantum & Verification Badges */}
           <div className="grid grid-cols-2 md:grid-cols-4 bg-white border-t border-[#E4E8DA]">
             {[
-              { label: "OpenQASM 2.0 / 3.0", sub: "Clifford+T IR & Parsing" },
+              { label: "OpenQASM 2.0 / 3.0", sub: "Fault-Tolerant IR & Parsing" },
               { label: "Rust + PyO3", sub: "QSynx & QuantaCipher Core" },
               { label: "26-Circuit Suite", sub: "Reproducible QSynx Benchmarks" },
               { label: "220 NIST ACVP Vectors", sub: "FIPS 203 / 204 Verification" },

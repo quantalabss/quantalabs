@@ -27,7 +27,7 @@ const SERVICES = [
   {
     eyebrow: "Free 3-Module Curriculum",
     title: "Developer Program",
-    desc: "Free post-quantum cryptography training for enterprise engineering teams and individual developers—using QuantaCipher or custom implementations.",
+    desc: "Free post-quantum cryptography training for enterprise engineering teams and individual developers, using QuantaCipher or custom implementations.",
     href: "/developer-program",
     cta: "Enroll Free",
     external: false,

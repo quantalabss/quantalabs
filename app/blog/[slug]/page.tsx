@@ -100,7 +100,7 @@ export default async function BlogPost(props: { params: Promise<{ slug: string }
                 Train your team for post-quantum migration.
               </h3>
               <p className="text-sm text-[#4a4843] leading-relaxed max-w-xl">
-                Learn CBOM auditing, NIST FIPS 203/204 integration, and zero-downtime rollout—using QuantaCipher or your own implementations.
+                Learn CBOM auditing, NIST FIPS 203/204 integration, and zero-downtime rollout, using QuantaCipher or your own implementations.
               </p>
             </div>
             <Link

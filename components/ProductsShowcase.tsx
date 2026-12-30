@@ -27,10 +27,10 @@ export default function ProductsShowcase() {
           </div>
 
           <Link
-            href="/tools"
+            href="/quantum"
             className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-white border border-[#E4E8DA] text-xs font-mono uppercase tracking-widest text-[#0D0F0C] hover:bg-[#D9F94C] hover:border-[#D9F94C] transition-colors shrink-0 self-start sm:self-auto"
           >
-            <span>View All Tools</span>
+            <span>Explore Quantum</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
@@ -58,7 +58,7 @@ export default function ProductsShowcase() {
                   QSynx &amp; QEC Research
                 </h3>
                 <p className="text-sm text-[#4A4F44] leading-relaxed">
-                  Rust Clifford+T circuit compiler &amp; noisy quantum error correction decoding.
+                  Fault-tolerant quantum compiler &amp; noisy error correction decoding.
                 </p>
               </div>
               <div className="mt-5 flex items-center gap-2 text-xs font-mono text-[#5E6457]">
@@ -127,10 +127,10 @@ export default function ProductsShowcase() {
                     </div>
 
                     <h3 className="text-3xl sm:text-4xl font-display font-light text-[#0D0F0C] mb-4 leading-tight">
-                      Logical Clifford+T compilation &amp; fault-tolerant decoding.
+                      Fault-tolerant quantum compilation &amp; error-correction decoding.
                     </h3>
                     <p className="text-base text-[#4A4F44] leading-relaxed mb-8 max-w-2xl">
-                      QSynx compiles OpenQASM 2.0/3.0 circuits into logical Clifford+T with Python bindings via PyO3, exact 3-CNOT <code className="font-mono text-xs text-[#0D0F0C]">XX+YY+ZZ</code> rewrites, and <code className="font-mono text-xs text-[#0D0F0C]">eps = 1e-3</code> unitary verification—paired with active QEC decoder research.
+                      QSynx compiles quantum programs for fault-tolerant execution with Python bindings, exact two-qubit rewrites, and built-in equivalence verification, paired with active QEC decoder research.
                     </p>
 
                     {/* Architectural Pipeline Strip */}
@@ -142,15 +142,15 @@ export default function ProductsShowcase() {
                         <span className="px-3.5 py-2 rounded-xl bg-white border border-[#E4E8DA]">
                           OpenQASM 2.0 / 3.0
                         </span>
-                        <span className="text-[#4E6300]">&rarr;</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-[#4E6300] shrink-0" />
                         <span className="px-3.5 py-2 rounded-xl bg-white border border-[#E4E8DA]">
                           qsynx-core IR &amp; Passes
                         </span>
-                        <span className="text-[#4E6300]">&rarr;</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-[#4E6300] shrink-0" />
                         <span className="px-3.5 py-2 rounded-xl bg-white border border-[#E4E8DA]">
-                          rsgridsynth Clifford+T
+                          Fault-Tolerant Synthesis
                         </span>
-                        <span className="text-[#4E6300]">&rarr;</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-[#4E6300] shrink-0" />
                         <span className="px-3.5 py-2 rounded-xl bg-[#D9F94C] font-semibold">
                           26-Circuit Verified
                         </span>
@@ -168,9 +168,10 @@ export default function ProductsShowcase() {
                     </Link>
                     <Link
                       href="/research"
-                      className="text-xs font-mono uppercase tracking-widest text-[#5E6457] hover:text-[#0D0F0C] transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#5E6457] hover:text-[#0D0F0C] transition-colors"
                     >
-                      QEC &amp; Research Notes &rarr;
+                      <span>QEC &amp; Research Notes</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
                 </motion.div>
@@ -197,7 +198,7 @@ export default function ProductsShowcase() {
                       Discover, migrate &amp; monitor cryptography across every layer.
                     </h3>
                     <p className="text-base text-[#4A4F44] leading-relaxed mb-8 max-w-2xl">
-                      QuantaCipher maps cryptographic assets across source, dependencies, binaries, TLS, and 5G—then upgrades systems to pure-Rust FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) with continuous CI/CD drift protection.
+                      QuantaCipher maps cryptographic assets across source, dependencies, binaries, TLS, and 5G, then upgrades systems to pure-Rust FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) with continuous CI/CD drift protection.
                     </p>
 
                     {/* Architectural Pipeline Strip */}
@@ -209,15 +210,15 @@ export default function ProductsShowcase() {
                         <span className="px-3.5 py-2 rounded-xl bg-white border border-[#E4E8DA]">
                           8-Layer CBOM
                         </span>
-                        <span className="text-[#4E6300]">&rarr;</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-[#4E6300] shrink-0" />
                         <span className="px-3.5 py-2 rounded-xl bg-white border border-[#E4E8DA]">
                           FIPS 203 / 204 SDKs
                         </span>
-                        <span className="text-[#4E6300]">&rarr;</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-[#4E6300] shrink-0" />
                         <span className="px-3.5 py-2 rounded-xl bg-white border border-[#E4E8DA]">
                           CI/CD PR Gates
                         </span>
-                        <span className="text-[#4E6300]">&rarr;</span>
+                        <ArrowRight className="w-3.5 h-3.5 text-[#4E6300] shrink-0" />
                         <span className="px-3.5 py-2 rounded-xl bg-[#D9F94C] font-semibold">
                           Audit-Ready
                         </span>
@@ -237,9 +238,10 @@ export default function ProductsShowcase() {
                     </a>
                     <Link
                       href="/pqc"
-                      className="text-xs font-mono uppercase tracking-widest text-[#5E6457] hover:text-[#0D0F0C] transition-colors"
+                      className="inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest text-[#5E6457] hover:text-[#0D0F0C] transition-colors"
                     >
-                      Explore PQC Practice &rarr;
+                      <span>Explore PQC Practice</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
                     </Link>
                   </div>
                 </motion.div>

@@ -10,7 +10,7 @@ const PILLARS = [
   {
     step: "02",
     title: "Noisy-Condition QEC Research",
-    body: "Quantum Error Correction (research): decoding under noisy conditions—focused on practical fault-tolerant decoding.",
+    body: "Quantum Error Correction (research): decoding under noisy conditions, focused on practical fault-tolerant decoding.",
     icon: FlaskConical,
   },
   {

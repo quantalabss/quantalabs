@@ -33,7 +33,7 @@ export default function WorkshopWaitlistForm() {
           company: formData.affiliation || "Workshop Subscriber",
           topic: "Quantum Security Workshop Waitlist",
           message: [
-            "Subscribed for Upcoming Quantum Security Workshop (Dates TBA — 2027).",
+            "Subscribed for Upcoming Quantum Security Workshop (Dates TBA, 2027).",
             `Affiliation / College / Role: ${formData.affiliation || "Not specified"}`,
           ].join("\n"),
           turnstileToken,
@@ -56,8 +56,8 @@ export default function WorkshopWaitlistForm() {
 
   if (status === "success") {
     return (
-      <div className="py-10 bg-white border border-[#4E6300]/40 p-8 shadow-xs">
-        <div className="w-12 h-12 bg-white border border-[#E4E8DA] flex items-center justify-center mb-5">
+      <div className="py-10 rounded-3xl bg-[#F6F8F0] border border-[#D9F94C] p-8 shadow-xs">
+        <div className="w-12 h-12 rounded-2xl bg-[#F4FAD2] border border-[#D9F94C] flex items-center justify-center mb-5">
           <CheckCircle2 className="w-6 h-6 text-[#4E6300]" />
         </div>
         <h3 className="text-2xl font-display font-light text-[#0D0F0C] mb-2">

@@ -2,8 +2,8 @@
 title: "SEBI CSCRF, RBI Q-SAFE & DoT/TEC: What Indian Enterprises Actually Need for Quantum-Safe Compliance"
 date: "2026-12-25"
 author: "QuantaLabs Engineering"
-excerpt: "A practical breakdown of India's post-quantum regulatory push — RBI's SETU framework, SEBI CSCRF cryptographic inventory mandates, DoT/TEC telecom guides, and how to build an audit-ready CBOM."
-image: "/images/blog/hybrid-hero.jpg"
+excerpt: "A practical breakdown of India's post-quantum regulatory push, RBI's SETU framework, SEBI CSCRF cryptographic inventory mandates, DoT/TEC telecom guides, and how to build an audit-ready CBOM."
+image: "/images/blog/india-compliance-qsafe.jpg"
 ---
 
 India's financial and telecom regulators have moved well past awareness papers on quantum computing. Between the **National Quantum Mission (NQM)**, the Reserve Bank of India's **Q-SAFE** committee, **SEBI's Cybersecurity and Cyber Resilience Framework (CSCRF)**, and the **Department of Telecommunications (DoT) / TEC** technical guides, regulated Indian enterprises are now expected to demonstrate concrete **quantum-safe readiness**.
@@ -26,13 +26,13 @@ Because replacing cryptographic roots across core banking and telecom networks t
 ## 2. The Indian Regulatory Landscape at a Glance
 
 ### RBI Q-SAFE and the SETU Framework
-The Reserve Bank of India's Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (**Q-SAFE**) introduced the **SETU** ("bridge") transition framework — structured around guiding principles, pillars, and concrete operational recommendations for banks and financial institutions. Key expectations include:
+The Reserve Bank of India's Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (**Q-SAFE**) introduced the **SETU** ("bridge") transition framework, structured around guiding principles, pillars, and concrete operational recommendations for banks and financial institutions. Key expectations include:
 * Establishing a baseline **Cryptographic Bill of Materials (CBOM)** across critical payment, core banking, and treasury systems.
 * Moving away from hardcoded algorithms toward **crypto-agile architectures** where key exchange and signature algorithms can be rotated without rewriting business logic.
 * Phased testing and hybrid migration toward full financial-sector alignment.
 
 ### SEBI CSCRF and IFSCA
-Under **SEBI CSCRF**, regulated entities — including stock exchanges, clearing corporations, depositories, brokers, and asset managers — must maintain visibility over cryptographic assets, identify weak or legacy primitives, and plan transitions for vulnerable asymmetric cryptography. **IFSCA** similarly enforces structured PQC readiness roadmaps for GIFT City market infrastructure.
+Under **SEBI CSCRF**, regulated entities, including stock exchanges, clearing corporations, depositories, brokers, and asset managers, must maintain visibility over cryptographic assets, identify weak or legacy primitives, and plan transitions for vulnerable asymmetric cryptography. **IFSCA** similarly enforces structured PQC readiness roadmaps for GIFT City market infrastructure.
 
 ### DoT, TEC, and Telecom Core Readiness
 Because telecom networks carry every digital payment and identity verification flow, the **Telecommunication Engineering Centre (TEC)** has published dedicated migration and test guides recommending **hybrid cryptography** (pairing classical algorithms with standardized post-quantum ML-KEM and ML-DSA) during transition, alongside indigenous quantum-safe telecom hardware and network encryptor initiatives from **C-DOT**.
@@ -48,7 +48,7 @@ When teams scramble to produce a CBOM before an audit, two mistakes happen repea
 
 An **audit-ready CBOM** must inspect four distinct layers and keep evidence verifiable:
 
-* **Package & Lockfile Dependencies:** Which libraries in Java, Node.js, Python, Go, Rust, or C/C++ pull in cryptography (such as BouncyCastle, OpenSSL, `jsonwebtoken`, or `cryptography`) — including transitive dependencies.
+* **Package & Lockfile Dependencies:** Which libraries in Java, Node.js, Python, Go, Rust, or C/C++ pull in cryptography (such as BouncyCastle, OpenSSL, `jsonwebtoken`, or `cryptography`), including transitive dependencies.
 * **AST-Verified Source Calls:** Abstract Syntax Tree parsing that resolves variable aliases, imported constants, and cross-file wrappers so only **active** cryptographic calls are marked confirmed, with exact file paths and line numbers.
 * **Configuration & Protocol Settings:** Hardcoded `TLSv1.0` / `TLSv1.1`, SSH key-exchange lists, nginx cipher suites, and JWT algorithm settings in YAML, JSON, `.env`, and `.properties` files.
 * **Certificates, Keys & Compiled Binaries:** X.509 PEM and DER certificates, PKCS#12 bundles, Java KeyStores (JKS), and compiled ELF/PE binaries that link against OpenSSL or crypto libraries.
@@ -60,7 +60,7 @@ An **audit-ready CBOM** must inspect four distinct layers and keep evidence veri
 If your organization falls under RBI, SEBI, IFSCA, or DoT/TEC oversight, start with a repeatable engineering workflow:
 
 1. **Inventory Your Highest-Risk Repositories First:** Begin with identity providers (OIDC/SAML), API gateways, payment connectors, and mobile backends. (For example, our public scan of [Keycloak](https://www.quantacipher.com/case-studies/keycloak) shows how quickly RSA/ECDSA token signing and embedded JKS keystores accumulate in real IAM stacks.)
-2. **Separate Immediate Classical Fixes from PQC Upgrades:** Fix broken classical primitives (`MD5`, `SHA-1`, `RC4`, `DES`, `TLS 1.0/1.1`) immediately — you don't need quantum computers to exploit those. Queue `RSA`, `ECDSA`, and `ECDH` for hybrid ML-KEM/ML-DSA migration.
+2. **Separate Immediate Classical Fixes from PQC Upgrades:** Fix broken classical primitives (`MD5`, `SHA-1`, `RC4`, `DES`, `TLS 1.0/1.1`) immediately, you don't need quantum computers to exploit those. Queue `RSA`, `ECDSA`, and `ECDH` for hybrid ML-KEM/ML-DSA migration.
 3. **Block Regressions in CI/CD:** Emit SARIF reports on pull requests so developers cannot accidentally introduce weak hashes or legacy TLS flags into reviewed branches.
 4. **Export Standardized Evidence:** Generate deterministic **CycloneDX JSON** and executive PDF summaries tied to your git commits so compliance teams have reproducible proof across re-scans.
 

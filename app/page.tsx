@@ -94,8 +94,10 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Hero />
-      <StartupPartners />
+      <div className="min-h-[100svh] flex flex-col justify-between pt-20">
+        <Hero />
+        <StartupPartners />
+      </div>
       <MotionReveal>
         <ProductsShowcase />
       </MotionReveal>

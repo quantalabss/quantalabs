@@ -7,34 +7,24 @@ import TurnstileWidget from "@/components/TurnstileWidget";
 
 const TOPIC_OPTIONS = [
   {
-    value: "Post-Quantum Cryptography Migration",
-    label: "Post-Quantum Cryptography Migration",
-    desc: "NIST FIPS 203/204 transition & QuantaCipher rollout",
+    value: "PQC Migration & QuantaCipher",
+    label: "PQC Migration & QuantaCipher",
+    desc: "CBOM discovery, NIST FIPS 203/204 migration & 5G telecom security",
   },
   {
-    value: "CBOM Discovery & Risk Audit",
-    label: "CBOM Discovery & Risk Audit",
-    desc: "Codebase, dependency, certificate & TLS inventory",
+    value: "Quantum Computing & Research",
+    label: "Quantum Computing & Research",
+    desc: "QSynx compiler, fault-tolerant tooling & research collaborations",
   },
   {
-    value: "Cloud Infrastructure & Security Hardening",
-    label: "Cloud Infrastructure & Security Hardening",
-    desc: "AWS, Azure, GCP & Cloudflare production setup",
+    value: "Workshops, Courses & Hackathons",
+    label: "Workshops, Courses & Hackathons",
+    desc: "Campus chapters, college hackathon co-hosting & training partnerships",
   },
   {
-    value: "5G PQC Suite & Telecom Security",
-    label: "5G PQC Suite & Telecom Security",
-    desc: "SUCI, SBA, SEPP & protocol engineering",
-  },
-  {
-    value: "Free PQC Developer Training",
-    label: "Free PQC Developer Training",
-    desc: "Enterprise team or individual PQC migration training",
-  },
-  {
-    value: "General / Partnership Inquiry",
-    label: "General / Partnership Inquiry",
-    desc: "Other questions or technical collaborations",
+    value: "Press, Advisory & General Inquiry",
+    label: "Press, Advisory & General Inquiry",
+    desc: "Media, speaking invitations & general business inquiries",
   },
 ];
 
