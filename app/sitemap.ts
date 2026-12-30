@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.quantalabs.cc'
-  const lastModified = new Date('2026-12-16T00:00:00Z')
+  const lastModified = new Date('2026-12-30T00:00:00Z')
 
   return [
     {
@@ -109,12 +109,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/company`,
-      lastModified,
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about`,
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.8,
