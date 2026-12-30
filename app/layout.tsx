@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     template: "%s | QuantaLabs",
   },
   description:
-    "We build quantum computing software, research quantum error correction, and help teams migrate to post-quantum cryptography with QuantaCipher.",
+    "QuantaLabs is a Quantum & AI Lab headquartered in Coimbatore, India. We build open-source quantum computing software, research quantum error correction under noisy conditions, and engineer post-quantum cryptography tooling to help organizations transition safely to quantum-resistant security.",
   keywords: [
     "Quantum & AI Lab",
     "Post-Quantum Cryptography",

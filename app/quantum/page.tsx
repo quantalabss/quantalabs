@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import QSynxPlayground from "@/components/QSynxPlayground";
 
 export const metadata: Metadata = {
   title: "Quantum Computing",
@@ -118,6 +119,11 @@ export default function QuantumPage() {
               </Link>
             </div>
           </div>
+        </div>
+
+        {/* Interactive QSynx Compilation Preview */}
+        <div className="mb-16">
+          <QSynxPlayground />
         </div>
 
         {/* How QSynx Works Overview */}

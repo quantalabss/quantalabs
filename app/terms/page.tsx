@@ -17,7 +17,7 @@ export default function TermsOfService() {
             <span className="w-1.5 h-1.5 bg-[#C4ED5F]"></span>
             <span className="text-[10px] tracking-[0.2em] text-gray-500 uppercase font-mono font-medium">Legal</span>
           </div>
-          <h1 className="text-5xl md:text-7xl font-display font-medium tracking-tight text-[#111111] leading-[1.05]">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.05] break-words">
             Terms of Service.
           </h1>
           <p className="mt-8 text-sm text-gray-500 font-mono uppercase tracking-widest font-medium">
