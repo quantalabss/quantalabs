@@ -99,20 +99,24 @@ export default function Footer() {
 
           {/* Links Col 1 */}
           <div>
-            <h4 className="text-xs uppercase font-mono tracking-[0.18em] text-[#5E6457] mb-5 font-semibold">Products</h4>
+            <h4 className="text-xs uppercase font-mono tracking-[0.18em] text-[#5E6457] mb-5 font-semibold">Practices</h4>
             <ul className="space-y-3">
               <li><Link href="/quantum" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Quantum Computing</Link></li>
+              <li><a href="https://github.com/quantalabss/qsynx" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">QSynx Compiler</a></li>
+              <li><Link href="/pqc" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Post-Quantum Security</Link></li>
               <li><a href="https://www.quantacipher.com" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">QuantaCipher</a></li>
               <li><a href="https://www.quantacipher.com/products/5g" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">5G PQC Suite</a></li>
             </ul>
           </div>
 
-          {/* Links Col 2: Programs */}
+          {/* Links Col 2: Learn */}
           <div>
-            <h4 className="text-xs uppercase font-mono tracking-[0.18em] text-[#5E6457] mb-5 font-semibold">Programs</h4>
+            <h4 className="text-xs uppercase font-mono tracking-[0.18em] text-[#5E6457] mb-5 font-semibold">Learn</h4>
             <ul className="space-y-3">
-              <li><Link href="/developer-program" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Developer Program</Link></li>
               <li><Link href="/workshops" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Workshops</Link></li>
+              <li><Link href="/developer-program" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Developer Program</Link></li>
+              <li><Link href="/courses" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Courses</Link></li>
+              <li><Link href="/hackathons" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Hackathons</Link></li>
               <li><a href="https://quantalabss.github.io/cbom-index/" target="_blank" rel="noopener noreferrer" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">cbom-index</a></li>
             </ul>
           </div>
@@ -122,12 +126,11 @@ export default function Footer() {
             <h4 className="text-xs uppercase font-mono tracking-[0.18em] text-[#5E6457] mb-5 font-semibold">Company</h4>
             <ul className="space-y-3">
               <li><Link href="/company" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">About Us</Link></li>
-              <li><Link href="/pqc" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">PQC Practice</Link></li>
               <li><Link href="/research" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Research</Link></li>
-              <li><Link href="/workshops" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Workshops</Link></li>
               <li><Link href="/blog" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Blog</Link></li>
               <li><Link href="/careers" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Careers</Link></li>
               <li><Link href="/press-kit" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Press Kit</Link></li>
+              <li><Link href="/contact" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Contact</Link></li>
             </ul>
           </div>
 
