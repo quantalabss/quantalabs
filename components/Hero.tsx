@@ -91,7 +91,7 @@ function AsciiWaveArt() {
 
 export default function Hero() {
   return (
-    <section className="relative bg-transparent text-[#0D0F0C] pt-24 sm:pt-32 lg:pt-36 pb-12 sm:pb-20 font-sans">
+    <section className="relative bg-transparent text-[#0D0F0C] pt-28 sm:pt-36 lg:pt-44 pb-16 sm:pb-24 font-sans">
       {/* Soft radial lemon glow positioned away from top edge */}
       <div className="absolute top-12 right-0 w-[min(600px,100vw)] h-[340px] bg-[#D9F94C]/18 rounded-full blur-3xl pointer-events-none"></div>
 

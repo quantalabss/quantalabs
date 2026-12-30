@@ -3,7 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 
 export default function ReadinessCTA() {
   return (
-    <section className="py-20 sm:py-24 bg-transparent">
+    <section className="py-24 sm:py-32 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-white border border-[#E4E8DA] rounded-3xl p-8 sm:p-14 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-10">
           <div className="max-w-2xl">

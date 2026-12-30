@@ -228,11 +228,11 @@ const STANDARD_LOGOS: StandardLogo[] = [
 
 export default function WhoWeFor() {
   return (
-    <section className="py-20 sm:py-24 bg-transparent relative">
+    <section className="py-24 sm:py-32 bg-transparent relative">
       <div className="absolute top-1/3 left-0 w-[min(520px,100vw)] h-[320px] bg-[#D9F94C]/10 rounded-full blur-3xl pointer-events-none" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
-        <div className="mb-12 max-w-2xl">
+        <div className="mb-14 sm:mb-16 max-w-2xl">
           <h2 className="text-3xl sm:text-5xl font-display font-light text-[#0D0F0C] leading-[1.12] tracking-tight mb-4">
             Aligned with sovereign{" "}
             <span className="text-[#4E6300]">cryptographic standards.</span>

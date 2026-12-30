@@ -3,9 +3,9 @@ import { ArrowUpRight } from "lucide-react";
 
 export default function ApproachSection() {
   return (
-    <section className="py-20 sm:py-24 bg-transparent text-[#0D0F0C] font-sans relative">
+    <section className="py-24 sm:py-32 bg-transparent text-[#0D0F0C] font-sans relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="max-w-2xl mb-12">
+        <div className="max-w-2xl mb-14 sm:mb-16">
           <h2 className="text-3xl sm:text-5xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.12] mb-4">
             Two sides of the quantum transition.
           </h2>
@@ -24,8 +24,8 @@ export default function ApproachSection() {
               <h3 className="text-2xl sm:text-3xl font-display font-light text-[#0D0F0C] mb-3 leading-snug">
                 Fault-tolerant quantum software &amp; verifiable cryptography under one roof.
               </h3>
-              <p className="text-base text-[#4A4F44] leading-relaxed max-w-xl mb-8">
-                Quantum hardware breakthroughs and post-quantum security are two halves of the same shift. We build logical Clifford+T compilers and QEC decoders while giving engineering teams deterministic visibility and migration paths for legacy RSA/ECC.
+              <p className="text-base sm:text-lg text-[#4A4F44] leading-relaxed max-w-xl mb-8">
+                Quantum hardware breakthroughs and post-quantum security are two halves of the same shift. We build logical circuit compilers and QEC decoders while giving teams clear visibility and migration paths for legacy cryptography.
               </p>
             </div>
 

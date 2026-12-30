@@ -30,10 +30,10 @@ export default function ResearchAndInsights() {
     posts?.[0];
 
   return (
-    <section className="py-20 sm:py-24 bg-transparent text-[#0D0F0C] font-sans relative">
+    <section className="py-24 sm:py-32 bg-transparent text-[#0D0F0C] font-sans relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-14 sm:mb-16">
           <div className="max-w-2xl">
             <h2 className="text-3xl sm:text-5xl font-display font-light tracking-tight text-[#0D0F0C] leading-[1.12]">
               Research &amp; articles.
