@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next'
+import { CASE_STUDIES } from '@/lib/case-studies'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.quantalabs.cc'
@@ -52,6 +53,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified,
       changeFrequency: 'monthly',
       priority: 0.5,
+    },
+    {
+      url: `${baseUrl}/case-studies`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
     },
     {
       url: `${baseUrl}/research`,
@@ -143,5 +150,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'yearly',
       priority: 0.3,
     },
+    ...CASE_STUDIES.map((cs) => ({
+      url: `${baseUrl}/case-studies/${cs.slug}`,
+      lastModified,
+      changeFrequency: 'monthly' as const,
+      priority: 0.75,
+    })),
   ]
 }

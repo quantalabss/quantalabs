@@ -126,6 +126,7 @@ export default function Footer() {
             <h4 className="text-xs uppercase font-mono tracking-[0.18em] text-[#5E6457] mb-5 font-semibold">Company</h4>
             <ul className="space-y-3">
               <li><Link href="/company" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">About Us</Link></li>
+              <li><Link href="/case-studies" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Case Studies</Link></li>
               <li><Link href="/research" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Research</Link></li>
               <li><Link href="/blog" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Blog</Link></li>
               <li><Link href="/careers" className="block text-sm text-[#4A4F44] hover:text-[#0D0F0C] transition-colors font-medium">Careers</Link></li>

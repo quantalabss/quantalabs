@@ -380,6 +380,13 @@ export default function CompanyPage() {
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link
+                    href="/case-studies"
+                    className="inline-flex items-center justify-between text-[#0D0F0C] hover:text-[#4E6300] transition-colors"
+                  >
+                    <span>Prior Systems &amp; Case Studies</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                  <Link
                     href="/careers"
                     className="inline-flex items-center justify-between text-[#0D0F0C] hover:text-[#4E6300] transition-colors"
                   >
